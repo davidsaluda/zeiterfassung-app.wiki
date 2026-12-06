@@ -145,9 +145,9 @@ Die Windows- und die Android-App fragen alle 30 Tage (nach einer Fehlantwort am 
 ![Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit Schalter „Alle 30 Tage nach einer neuen Version fragen“](bilder/neue-version-schalter.jpg)
 
 1. Gibt es eine neuere Version, steht in [Zu tun](Bedienung-Zu-tun) zum Beispiel „Version 20261201.0900 ist erschienen. Du hast 20261118.1825.“
-2. **Zum Download** öffnet die Release-Seite mit der neuen Version.
+2. **Jetzt aktualisieren** öffnet die Datei der neuen Version im Browser (Windows: `Zeiterfassung-Windows.zip`, Android: `Zeiterfassung-Android.apk`). Darunter steht kurz, wie du sie installierst.
 
-   ![Karte „Zu tun“: neue Version erschienen, Knopf „Zum Download“](bilder/neue-version-zutun.jpg)
+   ![Karte „Zu tun“: neue Version erschienen, Knopf „Jetzt aktualisieren“](bilder/neue-version-zutun.jpg)
 
 3. Installieren musst du sie selbst. Die App lädt nichts herunter und installiert nichts.
 

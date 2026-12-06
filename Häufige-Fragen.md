@@ -36,7 +36,7 @@ Unter **Daten → Sicherung** wählst du bei „Wiederherstellen“ die Sicherun
 
 ## Wie bekomme ich eine neue Version?
 
-Die Windows- und die Android-App fragen alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der neuesten Version und melden sie in „Zu tun“, installieren musst du sie selbst. Die Web-App holt neue Versionen von ihrer eigenen Adresse: Oben steht dann „Neue Version bereit“, und „Neu laden“ holt sie, vorher geht nichts verloren. Alle Versionen: [Neuigkeiten](Neuigkeiten).
+Die Windows- und die Android-App fragen alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der neuesten Version und melden sie in „Zu tun“ mit „Jetzt aktualisieren“, installieren musst du sie selbst. Die Web-App holt neue Versionen von ihrer eigenen Adresse: Oben steht dann „Neue Version bereit“, und „Neu laden“ holt sie, vorher geht nichts verloren. Alle Versionen: [Neuigkeiten](Neuigkeiten).
 
 ## Wie lösche ich alle meine Daten?
 

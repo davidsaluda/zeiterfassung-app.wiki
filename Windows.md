@@ -95,9 +95,9 @@ Welcher Weg passt, wann synchronisiert wird und was bei Konflikten passiert: [Sy
 
 Synchronisierst du, bring alle Geräte auf dieselbe Version.
 
-**Hinweis auf neue Versionen:** Die App fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version. Gibt es eine neuere, steht es unter **Zu tun**, mit dem Knopf **Zum Download**. Die App lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse deines Rechners, sonst nichts von dir. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Alle 30 Tage nach einer neuen Version fragen“.
+**Hinweis auf neue Versionen:** Die App fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version. Gibt es eine neuere, steht es unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Windows.zip` im Browser; installieren wie oben. Die App lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse deines Rechners, sonst nichts von dir. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Alle 30 Tage nach einer neuen Version fragen“.
 
-![Karte „Zu tun“ mit dem Hinweis auf eine neue Version und dem Knopf „Zum Download“](bilder/zutun-neue-version.jpg) ![Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit dem Schalter „Alle 30 Tage nach einer neuen Version fragen“](bilder/einstellungen-neue-version.jpg)
+![Karte „Zu tun“ mit dem Hinweis auf eine neue Version und dem Knopf „Jetzt aktualisieren“](bilder/zutun-neue-version.jpg) ![Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit dem Schalter „Alle 30 Tage nach einer neuen Version fragen“](bilder/einstellungen-neue-version.jpg)
 
 ## Wo die Daten liegen
 

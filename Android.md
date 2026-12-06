@@ -113,7 +113,7 @@ Das Sync-Passwort ist auf Android dasselbe wie das Passwort der Sicherung. Welch
 
 Synchronisierst du, bring alle Geräte auf dieselbe Version.
 
-**Hinweis auf neue Versionen:** Die App fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version. Gibt es eine neuere, steht es unter **Zu tun**, mit dem Knopf **Zum Download**. Die App lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse deines Geräts, sonst nichts von dir. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Alle 30 Tage nach einer neuen Version fragen“.
+**Hinweis auf neue Versionen:** Die App fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version. Gibt es eine neuere, steht es unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Android.apk` im Browser; installieren wie oben. Die App lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse deines Geräts, sonst nichts von dir. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Alle 30 Tage nach einer neuen Version fragen“.
 
 ![Handy: Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit Schalter](bilder/handy-einstellungen-neue-version.jpg)
 

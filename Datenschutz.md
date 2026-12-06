@@ -8,7 +8,7 @@ Die App spricht nur in diesen Fällen mit dem Internet oder anderen Geräten. Nu
 
 ![Hilfe: Liste der Verbindungen](bilder/datenschutz-hilfe-verbindungen.jpg)
 
-- **Update-Prüfung** (Windows, Android): Die App fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) nach der Nummer der neuesten Version. Siehe [Update-Prüfung](#update-prüfung).
+- **Update-Prüfung** (Windows, Android, Server (Docker) nur für Admins): Die App fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) nach der Nummer der neuesten Version. Siehe [Update-Prüfung](#update-prüfung).
 - **Synchronisieren über GitHub:** Die App spricht nur mit `api.github.com` und deinem eigenen Repo. Dorthin gehen nur verschlüsselte Sync-Dateien. GitHub sieht deine Zeiten nicht, wohl aber, wann ein Gerät synchronisiert. Das Token bleibt auf deinem Gerät. Siehe [Synchronisieren über GitHub](GitHub-Synchronisieren).
 - **Synchronisieren mit deinem eigenen Server:** nur mit der Adresse, die du einträgst. Bei einem Server mit Anmeldung holt die App mit Benutzername und Passwort einmal einen Schlüssel für dieses Gerät. Das Passwort speichert sie nicht. Siehe [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren).
 - **Ein Gerät als Speicherort** (Windows, Android): Andere Geräte im selben Netz erreichen dann nur die verschlüsselten Sync-Dateien, nicht die App. Siehe [Speicherort im eigenen Netz](Synchronisieren#speicherort-im-eigenen-netz).
@@ -18,8 +18,9 @@ In jeder Sync-Datei stehen, verschlüsselt wie deine Einträge, auch der Name di
 
 ## Update-Prüfung
 
-- Die Windows- und die Android-App fragen alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version. Nur `api.github.com`, ohne Anmeldung, ohne Token.
-- GitHub sieht dabei die IP-Adresse deines Geräts. Die App lädt nichts herunter, installiert nichts und sendet keine Daten von dir.
+- Die Windows- und die Android-App und der Server (Docker, nur für Admins) fragen alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version. Nur `api.github.com`, ohne Anmeldung, ohne Token.
+- GitHub sieht dabei die IP-Adresse deines Geräts (beim Server die des Servers). Die App lädt nichts herunter, installiert nichts und sendet keine Daten von dir.
+- **Jetzt aktualisieren** unter **Zu tun** öffnet die Datei der neuesten Version im Browser (`github.com`). Laden und installieren machen Browser und Gerät, erst wenn du tippst.
 - Die Abfrage ist ab Werk an. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte **Neue Version**, Schalter **Alle 30 Tage nach einer neuen Version fragen**.
 
   ![Am Handy: Karte „Neue Version“ mit dem Schalter für die Update-Prüfung alle 30 Tage](bilder/datenschutz-update-pruefung.jpg)

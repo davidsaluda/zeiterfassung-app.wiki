@@ -242,6 +242,8 @@ Eine neue Version des Servers meldet die App im Browser selbst mit dem Band **Ne
 
 ![Band „Neue Version bereit“](bilder/nas-neue-version-bereit.jpg)
 
+**Hinweis auf neue Versionen (nur Admins):** Der Server fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version, erst nachdem ein Admin die App geöffnet hat. Gibt es eine neuere, steht es für Admins unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Server-Docker.zip` im Browser; installieren wie unter [Neue Version installieren](#neue-version-installieren). Der Server lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse des Servers, sonst nichts. Abschalten (nur Admins): **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Alle 30 Tage nach einer neuen Version fragen“.
+
 Am iPhone die Adresse mit `/mobil/` am Ende zum Home-Bildschirm hinzufügen ([Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren#iphone-ipad-und-browser-am-server)).
 
 ## Sichern

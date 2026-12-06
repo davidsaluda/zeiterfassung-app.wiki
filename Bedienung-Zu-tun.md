@@ -35,8 +35,8 @@ Jeder Eintrag hat eine Stufe (rot = dringend, gelb = bald, Info = Hinweis), eine
 | gelb | Gleitzeit-Konto weit im Plus oder Minus (ab Werk 40 Stunden, änderbar unter Einstellungen → Arbeitszeit und Regeln) | **Woche ansehen** |
 | Info | „Urlaub 2027 planen“ (nur im Dezember, mit dem Folgejahr) | **Zur Planung** (siehe [Folgejahr ab 1. November](Bedienung-Urlaub#folgejahr-ab-1-november)). **Nicht mehr zeigen** blendet es aus. |
 | Info | Die Stempeluhr endet jetzt spätestens um 23:59 (einmal nach dem Update, nur wenn du schon über Mitternacht gestempelt hast) | **Einstellen** (siehe [Über Mitternacht](Bedienung-Zeiten-und-Stempeluhr#über-mitternacht)) |
-| Info | Neue Version ist erschienen (Windows- und Android-App) | **Zum Download** |
-| Info | Ein anderes Gerät nutzt schon eine neuere Version | **Aktualisieren** |
+| Info | Neue Version ist erschienen (Windows- und Android-App, Server (Docker) nur für Admins) | **Jetzt aktualisieren** (öffnet die Datei der neuen Version) |
+| Info | Ein anderes Gerät nutzt schon eine neuere Version | **Jetzt aktualisieren** (Windows- und Android-App), sonst **Aktualisieren** |
 | Info | Konten warten auf ein Passwort (nur Admins, Server (Docker)) | **Verwalten** führt zu **Einstellungen → Geräte und Anmeldung** |
 | Info | Einträge liegen im Papierkorb (nur Admins, Server (Docker)) | **Verwalten** führt zu **Einstellungen → Geräte und Anmeldung** |
 
