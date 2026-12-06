@@ -1,0 +1,143 @@
+# iPhone, iPad und Browser (Web-App)
+
+Für iPhone, iPad und jeden anderen Rechner gibt es die Zeiterfassung als **Web-App**. Eine eigene iPhone-App gibt es nicht. Die Web-App läuft ganz im Browser deines Geräts: Es gibt keinen Server, der deine Daten sieht. Nach dem ersten Start geht sie auch ohne Internet.
+
+Adresse: **https://davidsaluda.github.io/zeiterfassung-app/**
+
+Du brauchst Safari 17.2 oder neuer (iOS/iPadOS 17.2), Chrome oder Edge 125 oder neuer bzw. Firefox 121 oder neuer. Ein älterer Browser zeigt statt der App einen Hinweis zum Aktualisieren.
+
+## Installieren
+
+### iPhone und iPad
+
+1. In **Safari** die Adresse öffnen: **https://davidsaluda.github.io/zeiterfassung-app/**
+2. **Teilen** tippen (unten in der Leiste, bei neueren iOS-Versionen auch im Menü **…**).
+3. **Zum Home-Bildschirm** wählen, dann **Hinzufügen**.
+4. Die App ab jetzt **nur vom Home-Bildschirm** starten und erst dort Daten eintragen. Sie hat dort einen eigenen Speicher, getrennt von Safari, und nur diesen behält das Gerät auf Dauer.
+5. Der erste Start lädt rund 9 MB. Danach läuft die App auch ohne Verbindung.
+
+Öffnest du die Adresse in Safari, erinnert das Band „Als App ablegen“ an Schritt 2 und 3.
+
+![iPhone in Safari: Band „Als App ablegen“](bilder/handy-als-app-ablegen.jpg)
+
+### Anderer Rechner oder Browser
+
+1. Die Adresse im Browser öffnen: **https://davidsaluda.github.io/zeiterfassung-app/**
+2. Nicht im privaten Modus. Sonst sind die Daten beim Schließen weg.
+3. Immer denselben Browser auf demselben Gerät nehmen. Jeder Browser hat seinen eigenen Speicher.
+
+## Einrichten
+
+Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
+
+![Handy: leere Übersicht mit der Karte „Erster Start“ und „Mit Beispieldaten ausprobieren“](bilder/handy-erster-start.jpg)
+
+1. „Nutzt du die App schon auf einem anderen Gerät?“: **Nein, neu beginnen**. Hast du die App schon woanders, wähle **Ja, Daten holen**. Dann holst du alles per Synchronisieren (siehe [Synchronisieren](#synchronisieren)).
+2. „Wie arbeitest du?“ (nur wenn mindestens zwei Vorlagen eingeschaltet sind): **Nur Zeiterfassung**, **Mit Homeoffice-Grenze** oder **Büro + Homeoffice** wählen. Danach geht es von selbst weiter.
+
+   ![Startfrage „Wie arbeitest du?“ in einer neuen App](bilder/startfrage.jpg)
+
+3. Bundesland wählen (für die Feiertage).
+4. Stunden pro Woche und Arbeitstage eintragen.
+5. Nur bei „Mit Homeoffice-Grenze“: die Grenze in Prozent eintragen.
+6. Urlaubstage pro Jahr eintragen, dann **Fertig**.
+
+Mit **Weiter** und **Zurück** wechselst du die Schritte. **Überspringen** beendet die Einrichtung, dann gelten die Regeln der Vorlage. Alles lässt sich danach unter **Einstellungen** ändern.
+
+Erst ausprobieren? Auf der leeren Übersicht **Mit Beispieldaten ausprobieren**. **Demo beenden** führt zurück, deine Daten bleiben unberührt.
+
+Danach gleich das [Sichern](#sichern) einrichten. Gleitzeit-Stand, Urlaub und Regeln: [Erste Schritte](Bedienung-Erste-Schritte).
+
+## Bedienen
+
+- Die App startet mit der **Übersicht**. Welche Karten sie zeigt, legst du unter **Einstellungen → Aussehen** fest ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
+- **Stempeluhr** auf der Übersicht: Kommen und Gehen, die Pause im Blatt der Stempeluhr. Oder Tage im **Monat** von Hand eintragen.
+- **Hilfe:** Das runde **?** oben bei den Symbolen öffnet die Hilfe zu dieser Seite beim passenden Abschnitt. Es ist das erste der runden Symbole, vor der Lupe. Am iPhone steht es oben in der Leiste, auf dem iPad je nach Breite dort oder bei den runden Symbolen unter dem Logo in der Seitenleiste; oben in der Hilfe sucht ein Suchfeld über alles.
+
+  ![Handy: die Symbole oben mit dem runden „?“](bilder/handy-symbolleiste-hilfe.jpg)
+
+- **Schnell-Symbole** (am Handy oben in der Leiste, am Rechner links unter dem Namen der App, dort alle in einer Reihe): in dieser Reihenfolge **Hilfe** (?), **Tage suchen** (Lupe), wenn eingerichtet **Synchronisieren** (Wolke), **Hell oder dunkel** (Sonne/Mond) und **Heute** (öffnet den heutigen Tag). Sie stehen auf jeder Seite an denselben Plätzen.
+- **Zu tun** auf der Übersicht sagt, was fehlt.
+- Seiten, die du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab.
+
+Mehr dazu, in der Reihenfolge der Hilfe: [Erste Schritte](Bedienung-Erste-Schritte), [Zeiten und Stempeluhr](Bedienung-Zeiten-und-Stempeluhr), [Zu tun](Bedienung-Zu-tun), [Urlaub](Bedienung-Urlaub), [Krank](Bedienung-Krank), [Homeoffice-Quote](Bedienung-Homeoffice-Quote), [Exporte](Bedienung-Exporte), [Daten & Sync](Bedienung-Daten-und-Sync), [Einstellungen](Bedienung-Einstellungen).
+
+## Sichern
+
+**Das ist hier der wichtigste Teil.** Deine Daten liegen nur im Speicher des Browsers auf diesem Gerät. Das Gerät kann diesen Speicher leeren: bei Platzmangel, mit „Website-Daten löschen“ oder, im Safari-Tab, nach einigen Wochen ohne Besuch. Ohne Sicherung sind die Daten dann weg.
+
+Unter **Daten → Sicherung**:
+
+1. Karte „Passwort der Sicherung“: ein Passwort eintragen (mindestens 8 Zeichen), wiederholen, **Passwort festlegen**. Notiere es sicher, zum Beispiel im Passwort-Manager. Am iPhone nicht das „starke Passwort“ von Safari übernehmen.
+2. Karte „Verschlüsselte Sicherung“: **Sicherung erstellen** tippen.
+3. **Neueste Sicherung als Datei speichern** tippen.
+4. Die Datei außerhalb der App ablegen. Am iPhone und iPad: **In Dateien sichern**, zum Beispiel in deinen Cloud-Speicher.
+
+![Web-App am iPhone: Daten → Sicherung mit „Sicherung erstellen“, „Neueste Sicherung als Datei speichern“ und Wiederherstellen aus Datei](bilder/handy-sicherung-webapp.jpg)
+
+Erst die gespeicherte Datei schützt dich. Die Zeile „Zuletzt als Datei gespeichert“ zeigt, wann das war. Unter **Aufbewahren** stellst du ein, wie viele Sicherungen in der App bleiben (3, 7, 14 oder 30).
+
+**Erinnerung:** Sobald Einträge da sind, zeigt die App oben das Band „Noch nie gesichert“ und nach der eingestellten Zahl Tage ohne gespeicherte Sicherung (0 = 60; rot ab dem Dreifachen, mindestens 180) „Seit … Tagen nicht gesichert“, jeweils mit dem Knopf **Jetzt sichern**. Es zählt nur eine als Datei gespeicherte Sicherung (**Neueste Sicherung als Datei speichern**), nicht schon **Sicherung erstellen**. Mit eingerichtetem Synchronisieren fehlt das Band ganz; die App synchronisiert dann von selbst. Auf der Seite Sicherung selbst fehlt das Band, auf der Übersicht auch dann, wenn **Zu tun** die Sicherung schon meldet. Dazu kommt ohne Synchronisieren der Hinweis unter **Zu tun** (ab Werk gelb nach 60, rot nach 180 Tagen, änderbar unter **Einstellungen → Arbeitszeit und Regeln**).
+
+![Web-App am iPhone: Band „Noch nie gesichert“ mit dem Knopf „Jetzt sichern“](bilder/handy-sichern-erinnerung.jpg)
+
+**Wiederherstellen**, auch auf einem neuen Gerät oder nachdem der Speicher geleert wurde:
+
+1. Unter **Daten → Sicherung** zum Abschnitt „Aus einer Sicherungsdatei wiederherstellen“ gehen.
+2. **Datei auswählen** tippen und die gespeicherte Datei (`.zsich`) wählen.
+3. Das Passwort der Sicherung eingeben.
+4. **Aus Datei wiederherstellen …** tippen und bestätigen. Der jetzige Stand wird vorher gesichert.
+
+**Ohne das Passwort ist die Sicherung nicht lesbar.** Niemand kann es zurückholen. Synchronisierst du, ist es zugleich das Sync-Passwort: ein Passwort für Sicherung und Synchronisieren.
+
+Synchronisieren ersetzt die Sicherung nicht: Ein gelöschter Tag ist auf allen Geräten gelöscht ([warum](Synchronisieren#synchronisieren-ersetzt-keine-sicherung)).
+
+## Synchronisieren
+
+Unter **Daten → Synchronisieren**. Die Web-App synchronisiert nur, solange sie offen ist. Ein Browser lässt das Koppeln per Code, einen Cloud-Ordner und die direkte Verbindung zur Windows-App nicht zu. Diese Wege gehen:
+
+| Weg | Anleitung |
+|---|---|
+| GitHub (eigenes Repo, von überall) | [Synchronisieren über GitHub](GitHub-Synchronisieren) |
+| Eigener Server (Docker), der die Web-App selbst ausliefert | [iPhone, iPad und Browser am Server](Server-Docker-Synchronisieren#iphone-ipad-und-browser-am-server) |
+| Ohne Server: die Windows-App am iPhone bedienen, ohne Synchronisieren | [iPhone am Windows-Rechner bedienen](Synchronisieren#iphone-am-windows-rechner-bedienen) |
+
+Ohne GitHub und ohne Server kannst du die Sync-Dateien auch von Hand tauschen: **Jetzt synchronisieren**, dann **Meine Sync-Datei speichern** und die Datei in einen Ordner legen, den die anderen Geräte sehen. Die Datei eines anderen Geräts holst du mit **Datei eines anderen Geräts einlesen** ([so geht es](Synchronisieren#web-app-dateien-von-hand)).
+
+![Web-App am iPhone: „Meine Sync-Datei speichern“ und „Datei eines anderen Geräts einlesen“](bilder/handy-sync-dateien-von-hand.jpg)
+
+Das Sync-Passwort ist das Passwort der Sicherung (siehe oben). Auf allen Geräten muss es dasselbe sein. Mehr zu Konflikten und dazu, wann synchronisiert wird: [Synchronisieren](Synchronisieren).
+
+## Neue Version laden
+
+Die Web-App holt neue Versionen selbst. Sie schaut beim Zurückkehren in die App und alle 15 Minuten bei ihrer eigenen Adresse nach. Gibt es eine neue Version, meldet sie „Es gibt eine neue Version der App. Bitte neu laden.“, und oben steht das Band **Neue Version bereit**. Tippe auf **Neu laden**. Deine Daten bleiben. Mehr: [Neue Version (Web-App)](Bedienung-Daten-und-Sync#neue-version-web-app).
+
+![Web-App am Handy: Band „Neue Version bereit“ mit dem Knopf „Neu laden“](bilder/handy-neue-version-band.jpg)
+
+Synchronisierst du, bring auch die anderen Geräte auf dieselbe Version.
+
+Beim Start hält sich die App zurück: Synchronisieren und die Suche nach einer neuen Version beginnen erst, wenn die Übersicht steht, und ohne Netz gar nicht. Beim Zurückkehren in die App passiert das höchstens einmal je Minute. Antwortet das Netz nicht, bricht die App nach 15 Sekunden ab. Hängt der Start, erscheint nach kurzer Zeit der Knopf **Neu laden**. Beim ersten Laden steht dabei: „Das Laden dauert länger als üblich. Bei sehr langsamer Verbindung weiter warten, sonst neu laden.“
+
+## Wo die Daten liegen
+
+- Am iPhone und iPad: im Speicher der App vom Home-Bildschirm. Der Speicher von Safari ist davon getrennt.
+- Am Rechner: im Speicher des Browsers, nur für diese Adresse und diesen Browser.
+- Gerechnet und gespeichert wird nur auf deinem Gerät. Die Programmdateien kommen beim ersten Start und bei einer neuen Version von der Adresse oben. Deren Betreiber sieht dabei wie bei jeder Webseite deine IP-Adresse, aber keine Eingaben.
+- Die Seite hat eine eigene Datenschutzerklärung: [Datenschutzerklärung der Web-App](https://davidsaluda.github.io/zeiterfassung-app/datenschutz.html).
+- Unter **Daten → Sicherung** zeigt die Zeile „Speicher im Gerät“, ob das Gerät zugesagt hat, den Speicher nicht von selbst zu leeren („dauerhaft“) oder nicht („nicht zugesagt“).
+
+  ![Web-App am iPhone: Karte „Verschlüsselte Sicherung“ mit den Zeilen „Ziel: Speicher dieser App im Browser“, „Speicher im Gerät“ und „Zuletzt als Datei gespeichert“](bilder/handy-daten-im-geraet.jpg)
+
+## Fragen und Fehler
+
+**Auf dem iPhone sind meine Daten weg.** Du hast die App vermutlich in Safari statt vom Home-Bildschirm geöffnet (getrennter Speicher), oder das Gerät hat den Speicher geleert. Öffne die App vom Home-Bildschirm. Fehlen die Daten dort auch, spiele deine Sicherung ein (siehe [Sichern](#sichern)).
+
+**„Jetzt synchronisieren“ ist grau.** Es fehlt das Passwort oder der Speicherort. Erst unter **Daten → Sicherung** ein „Passwort der Sicherung“ festlegen, dann den Speicherort einrichten, zum Beispiel GitHub.
+
+**Jedes Gerät hat ein anderes Passwort.** Safari hat ein „starkes Passwort“ vorgeschlagen. Lege auf allen Geräten dasselbe Passwort fest.
+
+**„Nicht dauerhaft gespeichert: Der Speicher des Browsers ist voll oder gesperrt.“** Der Browser hat das Speichern abgelehnt. Deine Eingabe bleibt im Formular stehen. Schaffe Platz auf dem Gerät (oder erlaube der Seite das Speichern) und tippe noch einmal auf **Speichern**.
+
+**Ich nutze den Browser im privaten Modus.** Dann sind die Daten beim Schließen weg. Öffne die Adresse in einem normalen Fenster.
+
+Allgemeine Fragen (Gleitzeit-Stand, Passwort vergessen, fehlende Seiten): [Fragen und Fehler](Fragen-und-Fehler).

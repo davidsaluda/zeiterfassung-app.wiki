@@ -1,0 +1,94 @@
+# Server (Docker): Personen verwalten (Admin)
+
+Für Admins eines Servers mit Anmeldedienst ([Server (Docker)](Server-Docker)). Alles steht in der App im Browser unter **Einstellungen → Geräte und Anmeldung**, Karte **Personen verwalten**. Die Karte sehen nur Admins.
+
+Die zuerst angelegte Person ist Admin. Es bleibt immer mindestens ein Admin: Den letzten kannst du nicht herabstufen, sperren oder löschen.
+
+## Personen
+
+Jede Zeile zeigt Anzeigename und Benutzername, dazu „Admin“, „gesperrt“, „Passwort offen“ und die Zahl der Geräte. Höchstens 20 Personen.
+
+![Einstellungen, „Geräte und Anmeldung“ mit „Personen verwalten“](bilder/nas-geraete-und-anmeldung.jpg)
+
+| Knopf | Was passiert |
+|---|---|
+| **Sperren** / **Entsperren** | Gesperrt kann sich die Person nicht anmelden. Ihr Dienst stoppt, alle Sitzungen enden, ihre Geräte werden gelöscht. **Entsperren** startet den Dienst wieder. Die Geräte meldet die Person danach neu an. |
+| **Passwort zurücksetzen** | Du bekommst einen **Einmal-Code** (siehe unten). Alle Sitzungen und Geräte der Person werden abgemeldet. |
+| **Zum Admin machen** / **Admin-Recht nehmen** | Admin-Recht geben oder nehmen. |
+| **Löschen** | Der Dienst der Person stoppt sofort. Ihre Daten kommen in den **Papierkorb**, sie sind nicht weg. |
+
+### Passwort zurücksetzen mit Einmal-Code
+
+1. Bei der Person **Passwort zurücksetzen** wählen.
+2. Die App zeigt den Einmal-Code **einmal** mit Kopierknopf. Nach dem Schließen zeigt sie ihn nicht noch einmal.
+
+   ![Einmal-Code nach „Passwort zurücksetzen“](bilder/nas-einmal-code.jpg)
+
+3. Den Code der Person geben, am besten persönlich.
+4. Die Person wählt auf der Anmeldeseite ihren Namen und drückt **Anmelden**, ohne Passwort. Es erscheint das Formular. Dort trägt sie bei „Einmal-Code (bekommst du vom Admin)“ den Code ein, legt bei „Passwort (mindestens 8 Zeichen)“ und „Passwort wiederholen“ ein neues Passwort fest und wählt **Passwort festlegen und anmelden**.
+
+   ![Anmeldeseite: Passwort mit Einmal-Code festlegen](bilder/nas-passwort-mit-code.jpg)
+
+Ohne den Code geht es nicht. Falsche Codes zählen als Fehlversuche. Ist der Code verloren, setzt du noch einmal zurück: Der neue Code macht den alten ungültig.
+
+### „Neu anlegen“ freigeben oder sperren
+
+- Zeile „„Neu anlegen“ auf der Anmeldeseite“, Knopf **Freigeben** oder **Sperren**.
+
+  ![„Personen verwalten“: „Neu anlegen“ gesperrt mit Knopf „Freigeben“](bilder/nas-neu-anlegen-freigeben.jpg)
+
+- Solange es offen ist, legen sich Personen auf der Anmeldeseite selbst an. Die Karte zeigt dann: „Offen: Wer die Anmeldeseite erreicht, kann sich selbst anlegen. Sperre das, wenn alle Personen angelegt sind.“
+- Gibt es noch keine Person, ist es immer offen.
+- Ab Werk ist es nach dem ersten Admin gesperrt, änderbar mit **Freigeben**.
+
+## Papierkorb
+
+Unter der Liste der Personen. Jeder Eintrag zeigt Datum, Uhrzeit und Größe. Ist nichts drin, steht dort „Der Papierkorb ist leer.“
+
+- **Wiederherstellen:** Erst bei **Benutzername beim Wiederherstellen** einen neuen Benutzernamen eintragen, dann **Wiederherstellen** wählen. Der Eintrag wird als neue Person hergestellt. Du bekommst einen Einmal-Code für ihr erstes Passwort, wie oben.
+- **Endgültig löschen:** löscht den Eintrag nach einer Rückfrage für immer. Das lässt sich nicht rückgängig machen.
+
+  ![Papierkorb: Rückfrage vor dem endgültigen Löschen](bilder/nas-papierkorb-endgueltig-loeschen.jpg)
+
+Übernommene alte Datenordner bleiben, wo sie sind. Dann sagt die Meldung „Daten bleiben in“ mit dem Namen des Ordners.
+
+## Geräte
+
+Jede Person sieht ihre Geräte selbst unter **Einstellungen → Geräte und Anmeldung**, Karte **Meine Geräte**, und entfernt dort ein verlorenes. Höchstens 10 je Person, das älteste fällt weg. Mehr: [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren#geräte-verwalten).
+
+![Karte „Meine Geräte“: noch kein Gerät angemeldet](bilder/nas-meine-geraete-leer.jpg)
+
+## Sperre nach Fehlversuchen
+
+- Nach 5 Fehlversuchen je Person gibt es eine Sperre. Jede weitere Sperre dauert doppelt so lang, höchstens 1 Stunde.
+- Auch je Adresse wird gezählt. Steht ein Proxy davor, muss `PFOERTNER_PROXY` gesetzt sein ([Server (Docker): compose.yaml anpassen](Server-Docker#composeyaml-anpassen)). Sonst zählen alle Anfragen über den Proxy als eine Adresse.
+- Nach sehr vielen Fehlversuchen für eine Person (aus allen Adressen zusammen) kommt sie nur noch aus Netzen hinein, über die sie sich in den letzten 30 Tagen angemeldet hat, oder mit einem Browser, mit dem sie schon angemeldet war. Aus anderen Netzen (etwa unterwegs im Mobilnetz) erst nach der Wartezeit.
+- Hat eine Person noch kein Passwort („Passwort offen“), zählt auch die Anmeldung eines Geräts als Fehlversuch, genau wie ein falsches Passwort. Das Konto verrät sich dabei nicht: Meldung, Sperre und Rechenzeit sind bei jedem Konto gleich. Auch die Anmeldeseite zeigt ein offenes Konto nicht an: „Passwort festlegen“ erscheint erst nach dem gültigen Einmal-Code. Den gültigen Code hält keine Sperre auf; ein falscher Code zählt als Fehlversuch.
+- Das Anlegen vieler Personen von einer Adresse aus wird gebremst.
+- Neue Version, Sicherung des Servers und die Prüfpunkte danach: [Server (Docker): Neue Version installieren](Server-Docker#neue-version-installieren), [Server (Docker): Sichern](Server-Docker#sichern).
+
+## Alle Admins ausgesperrt
+
+Dann hilft nur das Terminal des Servers (Synology: per SSH). Die Befehle laufen im Container `zeiterfassung`:
+
+1. IDs anzeigen:
+
+   ```
+   docker exec -it zeiterfassung python /anmeldedienst/anmeldedienst.py liste
+   ```
+
+   Die Liste zeigt ID, Benutzername, Anzeigename, Datenordner und internen Anschluss.
+2. Eine Person zum Admin machen und ihre Sperre aufheben:
+
+   ```
+   docker exec -it zeiterfassung python /anmeldedienst/anmeldedienst.py admin-setzen <id oder benutzername>
+   ```
+
+3. Wenn nötig, ihr Passwort direkt neu setzen (fragt das neue Passwort im Terminal ab):
+
+   ```
+   docker exec -it zeiterfassung python /anmeldedienst/anmeldedienst.py passwort-setzen <id>
+   ```
+
+4. Den Container neu starten, damit die Aufhebung der Sperre wirkt (`docker restart zeiterfassung`, oder Projekt neu starten). `passwort-setzen` gilt dagegen sofort.
+5. Danach im Browser anmelden.

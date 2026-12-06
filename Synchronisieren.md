@@ -1,0 +1,285 @@
+# Synchronisieren: Überblick
+
+Synchronisieren heißt: Alle deine Geräte haben denselben Stand. Jedes Gerät legt seine Einträge als eine verschlüsselte Datei (`abgleich-….zsich`) an einem gemeinsamen **Speicherort** ab und liest die Dateien der anderen Geräte. Du richtest es in der App unter **Daten → Synchronisieren** ein.
+
+Wer die App nur auf einem Gerät nutzt, braucht das nicht. Sichern musst du trotzdem, siehe [Synchronisieren ersetzt keine Sicherung](#synchronisieren-ersetzt-keine-sicherung).
+
+## Welcher Weg passt zu mir?
+
+| Weg | Fassungen | Wann es passt | Anleitung |
+|---|---|---|---|
+| **GitHub** (eigenes privates Repo) | alle | Geräte an verschiedenen Orten, kein eigener Server | [Über GitHub](GitHub-Synchronisieren) |
+| **Eigener Server** | Windows, Android, Web-App vom eigenen Server | du hast einen eigenen Server mit der Zeiterfassung (Docker, zum Beispiel auf einer NAS) | [Mit dem eigenen Server](Server-Docker-Synchronisieren) |
+| **Cloud-Ordner** | Windows, Android | alle Geräte sehen denselben Ordner (zum Beispiel Google Drive, iCloud Drive, OneDrive) | [Cloud-Ordner](#cloud-ordner) |
+| **Per Code koppeln** | Windows, Android | beide Geräte im selben WLAN oder VPN, ohne Konto | [Koppeln per Code](#koppeln-per-code) |
+| **Dieses Gerät als Speicherort** | Windows, Android | die anderen Geräte im selben WLAN oder VPN synchronisieren direkt mit diesem | [Speicherort im eigenen Netz](#speicherort-im-eigenen-netz) |
+| **Sync-Dateien von Hand** | Web-App | ohne GitHub und ohne Server, Dateien selbst austauschen | [Web-App: Dateien von Hand](#web-app-dateien-von-hand) |
+
+- Die App zeigt oben auf der Seite unter „So synchronisiert diese Fassung“ nur die Wege, die es auf deinem Gerät gibt. Unter Windows und Android erscheint die Liste erst nach **Alle Einstellungen zeigen** oder nach dem Einrichten. Bei einer neuen Einrichtung siehst du vorher nur die Karte „Synchronisieren“.
+
+  ![Windows: „So synchronisiert diese Fassung“ mit Koppeln, Cloud-Ordner, eigenem Server, Speicherort, iPhone und GitHub](bilder/sync-wege-windows.jpg)
+
+- Mehrere Wege gleichzeitig gehen auch.
+- **Umzug auf ein anderes Gerät:** Unter **Einstellungen → Geräte und Anmeldung**, Karte **Auf ein anderes Gerät umziehen**, öffnet **Umzug starten** ein Blatt mit beiden Wegen. Sollen beide Geräte weiterlaufen, nimmst du Synchronisieren: am neuen Gerät denselben Speicherort mit demselben Sync-Passwort wählen oder per Code koppeln. Für einen einmaligen Umzug erstellst du am alten Gerät eine Sicherung und spielst sie am neuen mit **Wiederherstellen** ein (siehe [Sicherung](Bedienung-Daten-und-Sync#sicherung)). Beim ersten Start öffnet „Ja, Daten holen“ dasselbe Blatt.
+- Die Seite ist in Karten geteilt. Oben steht „Mit anderen Geräten synchronisieren“ mit der Liste der Wege, dem Passwort, dem Schalter „Automatisch synchronisieren“ und „Jetzt synchronisieren“. Darunter hat jedes Thema seine Karte: **Konflikte**, **Cloud-Ordner**, **Eigener Server als Speicherort**, **Im selben Netz**, **GitHub als Speicherort** und **Geräte koppeln**. Du siehst nur die Karten, die es in deiner Fassung gibt. Eine Meldung steht in der Karte, in der du etwas getan hast. Ein Fehler bei Adresse, Repo oder Ordner steht gleich unter dem Feld.
+- Ist noch kein Speicherort eingerichtet, stehen die Karten der Speicherorte (Cloud-Ordner, Server, Im selben Netz, GitHub) über der Hauptkarte: erst einrichten, dann synchronisieren. **Jetzt synchronisieren** ist bis dahin gesperrt, der Grund steht sichtbar darunter, zum Beispiel „Erst oben einen Speicherort einrichten.“ oder „Erst oben das Passwort festlegen.“
+- iPhone und iPad haben keine eigene App. Sie nutzen die [Web-App](iPhone-iPad-Browser) und synchronisieren über GitHub, über den eigenen Server, der die Web-App ausliefert, oder mit [Sync-Dateien von Hand](#web-app-dateien-von-hand). Koppeln per Code und Cloud-Ordner gehen dort nicht, das lässt der Browser nicht zu.
+- Ohne Server und ohne GitHub kann das iPhone auch die Windows-App bedienen: [iPhone am Windows-Rechner bedienen](#iphone-am-windows-rechner-bedienen).
+
+### Einrichten an Windows und Android
+
+Ist noch nichts eingerichtet, führt dich die App in vier Schritten:
+
+1. **Daten → Synchronisieren** öffnen und **Einrichten** wählen.
+
+   ![Karte „Synchronisieren“: Noch kein Gerät verbunden, Knopf „Einrichten“](bilder/sync-noch-kein-geraet.jpg)
+2. Schritt 1 „Wo sollen die Daten liegen?“: einen Weg antippen (**Cloud-Ordner**, **Eigener Server**, **Per Code mit einem anderen Gerät**, **Dieses Gerät als Speicherort** oder **GitHub**).
+
+   ![Schritt 1 von 4: „Wo sollen die Daten liegen?“](bilder/sync-einrichten-weg.jpg)
+3. Schritt 2: die Angaben des Wegs eintragen, dann **Weiter** (beim Koppeln: **Koppeln**).
+
+   ![Schritt 2 von 4 am Beispiel „Eigener Server“](bilder/sync-einrichten-server.jpg)
+4. Schritt 3 „Sync-Passwort festlegen“: Passwort zweimal eingeben, **Weiter**. Ist schon ein Passwort da (zum Beispiel vom Koppeln), fällt der Schritt weg.
+
+   ![Schritt 3 von 4: Sync-Passwort festlegen](bilder/sync-einrichten-passwort.jpg)
+5. Schritt 4 „Zum ersten Mal synchronisieren“: **Jetzt synchronisieren**, danach **Fertig**.
+
+   ![Schritt 4 von 4: Zum ersten Mal synchronisieren](bilder/sync-einrichten-erste.jpg)
+
+**Alle Einstellungen zeigen** zeigt statt der Schritte alle Wege und Schalter auf einmal. In Schritt 1 beendet **Abbrechen** die Schritte ohne Änderung. Ab Schritt 2 steht dort **Zurück**. Mit **Weiter** in Schritt 2 (beim Koppeln: **Koppeln**) sind Weg und Angaben gespeichert. **Zurück** nimmt das nicht zurück.
+
+In der Web-App und am eigenen Server gibt es diese Schritte nicht. Dort stehen die Felder direkt auf der Seite.
+
+## Sync-Passwort
+
+Das Sync-Passwort verschlüsselt die Sync-Dateien (AES-256). Es verlässt nie dein Gerät.
+
+- Mindestens 8 Zeichen.
+- **Auf allen Geräten dasselbe.** Sonst kann ein Gerät die Dateien der anderen nicht lesen.
+- Es ist nirgends gespeichert. **Niemand kann ein vergessenes Passwort auslesen.** Am besten im Passwort-Manager aufbewahren.
+- Wo du es festlegst:
+  - Windows: in Schritt 3 der Einrichtung oder auf der Seite unter „Passwort für Synchronisieren und Sicherung“, Knopf **Passwort festlegen**.
+  - Android: in Schritt 3 der Einrichtung oder unter **Daten → Sicherung**, Karte „Passwort der Sicherung“.
+  - Web-App (iPhone, iPad, Browser): unter **Daten → Sicherung**, Karte „Passwort der Sicherung“.
+  - Eigener Server: auf der Seite unter „Passwort für Synchronisieren und Sicherung“.
+- Auf Android und in der Web-App ist es zugleich das Passwort der verschlüsselten Sicherung.
+- Am iPhone schlägt Safari ein „starkes Passwort“ vor. **Nicht übernehmen.** Dein eigenes Passwort eintippen oder aus dem Passwort-Manager einsetzen.
+
+**Passwort ändern oder neu festlegen** (auch wenn das alte vergessen ist):
+
+1. Auf einem Gerät ein neues Passwort festlegen. Windows und Server: **Passwort neu festlegen (auch wenn das alte vergessen ist)** aufklappen, zweimal eingeben, **Neues Passwort festlegen**. Android und Web-App: unter „Passwort der Sicherung“ **Passwort ändern**.
+2. Danach auf **jedem** anderen Gerät dasselbe neue Passwort festlegen.
+
+![Aufgeklappt: „Passwort neu festlegen (auch wenn das alte vergessen ist)“](bilder/sync-passwort-neu.jpg)
+
+Deine Einträge bleiben dabei unberührt. Ältere Sicherungen öffnet weiter nur das alte Passwort.
+
+Kommt ein neues Gerät dazu, fragt die App einmal nach dem Passwort (Feld „Passwort (nur nötig, wenn ein neues Gerät dazukommt)“, Hinweis „Ein anderes Gerät wartet“).
+
+![Hinweis „Ein anderes Gerät wartet“ über dem Feld für das Passwort](bilder/sync-anderes-geraet-wartet.jpg)
+
+## Cloud-Ordner
+
+Jedes Gerät legt seine Sync-Datei in einen Ordner deines Cloud-Speichers. Das Übertragen macht das Programm des Cloud-Speichers, nicht die App.
+
+**Windows:**
+
+1. Den Ordner im Cloud-Speicher anlegen, zum Beispiel „Zeiterfassung“ in Google Drive, iCloud Drive oder OneDrive.
+2. In der App in der Karte „Cloud-Ordner“ im Feld „Ganzer Pfad“ den **ganzen Pfad** eintragen.
+3. **Ordner speichern** (in der Einrichtung: **Weiter**).
+
+   ![Windows: Karte „Cloud-Ordner“ mit dem Feld „Ganzer Pfad“ und dem Knopf „Ordner speichern“](bilder/sync-cloud-ordner-windows.jpg)
+
+**Android:**
+
+1. **Cloud-Ordner wählen** antippen. Es öffnet sich die Ordnerauswahl des Geräts.
+2. Einen Ordner in Google Drive (oder einen anderen Ordner) wählen. Die App darf nur in diesen einen Ordner schreiben.
+
+   ![Android: Cloud-Ordner als Speicherort](bilder/sync-cloud-ordner-android.jpg)
+
+Der Ordner ist auf Android derselbe wie für die [verschlüsselte Sicherung](Android#sichern).
+
+## Koppeln per Code
+
+Zwei Geräte (Windows oder Android) im selben WLAN oder VPN verbinden, ohne Adresse und Passwort zu tippen.
+
+1. Auf dem schon eingerichteten Gerät unter **Daten → Synchronisieren**, in der Karte **Geräte koppeln** **Code anzeigen** wählen. Dafür muss dort ein Sync-Passwort festgelegt sein.
+
+   ![Karte „Geräte koppeln“ mit QR-Code, Code und dem Hinweis, dass er 5 Minuten gilt](bilder/sync-koppeln-code.jpg)
+
+2. Auf dem neuen Gerät den Code unter „Code vom anderen Gerät“ eingeben. Android kann den Code auch mit **QR-Code scannen** lesen.
+3. **Koppeln**.
+
+- Der Code gilt **5 Minuten** und für genau ein Gerät. **Neuen Code anzeigen** macht einen neuen.
+- Das neue Gerät bekommt Passwort und Speicherort vom ersten, auch Repo und Token von GitHub.
+- Das erste Gerät bleibt danach Speicherort, aber nur in diesem Netz und ohne Anmeldung. In einem anderen Netz ist der Speicherort zu, zurück im Netz der Kopplung wieder offen.
+- Synchronisiert das neue Gerät schon mit einem eigenen Server, fragt die App nach. **Trotzdem koppeln** ersetzt diese Verbindung samt Anmeldung.
+
+  ![Rückfrage beim Koppeln, wenn das Gerät schon mit einem eigenen Server synchronisiert: „Trotzdem koppeln“](bilder/sync-koppeln-trotzdem.jpg)
+
+- In der Web-App und am eigenen Server gibt es kein Koppeln.
+
+## Speicherort im eigenen Netz
+
+Mit dem Schalter **Dieses Gerät als Speicherort** in der Karte **Im selben Netz** wird ein Windows-Rechner oder ein Android-Gerät selbst zum Speicherort. Die anderen Geräte im selben WLAN oder VPN synchronisieren direkt mit ihm, solange die App dort läuft.
+
+1. Ein Sync-Passwort festlegen. Ohne Passwort geht der Schalter nicht.
+2. Den Schalter **Dieses Gerät als Speicherort** einschalten.
+3. Die App zeigt die Adresse, zum Beispiel `http://192.0.2.10:8793`.
+
+   ![Schalter „Dieses Gerät als Speicherort“ eingeschaltet, mit Adresse](bilder/sync-speicherort-netz.jpg)
+4. Auf den anderen Geräten diese Adresse in der Karte „Eigener Server als Speicherort“ eintragen (die IP, keinen Gerätenamen) und **Adresse speichern**.
+
+- Erreichbar sind nur die verschlüsselten Sync-Dateien, nicht die App.
+- Schreiben darf nur ein Gerät, das den Schlüssel des Sync-Passworts kennt (also vorher gekoppelt wurde). Fremde im Netz bekommen eine Abweisung. Dazu gibt es Grenzen: höchstens 4 MB je Gerät und 64 MB für alle Sync-Dateien zusammen. Ist der Platz voll, meldet das Gerät, dass der Speicherort die Datei nicht annimmt; dann ein nicht mehr genutztes Gerät entfernen oder einen anderen Speicherort wählen.
+- Fragt Windows nach dem Netzzugriff: für private Netze erlauben.
+- Verlässt das Gerät das Netz, schließt sich der Speicherort nach etwa einer Minute von selbst. Steht „Pausiert“ da und bist du wieder im richtigen Netz, den Schalter einmal aus- und wieder einschalten.
+
+  ![Hinweis „Pausiert: Der Speicherort ist gerade zu.“ unter dem Schalter „Dieses Gerät als Speicherort“](bilder/sync-speicherort-pausiert.jpg)
+
+## iPhone am Windows-Rechner bedienen
+
+Ohne Server, ohne GitHub und ohne Synchronisieren: Das iPhone oder iPad öffnet im selben WLAN oder VPN die Oberfläche der Windows-App.
+
+1. In der Windows-App unter **Daten → Synchronisieren** in der Karte **Im selben Netz** den Schalter **Diese Zeiterfassung am iPhone oder iPad bedienen** einschalten.
+
+   ![Schalter „Diese Zeiterfassung am iPhone oder iPad bedienen“ eingeschaltet, mit QR-Code](bilder/sync-iphone-bedienen.jpg)
+
+2. Am iPhone die Kamera auf den QR-Code halten und den Link in Safari öffnen.
+3. Als Lesezeichen sichern oder über **Teilen → Zum Home-Bildschirm** ablegen.
+
+- Das Handy zeigt und ändert direkt die Daten des Rechners. Es gibt nichts zu synchronisieren.
+- Es geht nur, solange die App am Rechner läuft.
+- Der Zugang gilt am Handy 30 Tage. Danach den Code noch einmal scannen.
+- **Die Verbindung ist nicht verschlüsselt.** Nur im eigenen WLAN oder VPN nutzen. **Den Code niemandem zeigen:** Wer ihn hat, kann im selben Netz deine Zeiten lesen und ändern.
+- Aus- und wieder Einschalten macht den alten Code ungültig.
+
+## Web-App: Dateien von Hand
+
+Die Web-App von https://davidsaluda.github.io/zeiterfassung-app/ kann nicht selbst in einen Cloud-Ordner schreiben. Am einfachsten ist [GitHub](GitHub-Synchronisieren). Ohne GitHub tauschst du die Sync-Dateien von Hand aus:
+
+1. **Jetzt synchronisieren**, dann **Meine Sync-Datei speichern**.
+2. Die Datei in den Sync-Ordner der anderen Geräte legen (zum Beispiel in iCloud Drive). Eine ältere Datei dieses Geräts ersetzen.
+3. Aus demselben Ordner die Datei eines anderen Geräts wählen: **Datei eines anderen Geräts einlesen**.
+
+![Web-App am Handy: „Jetzt synchronisieren“, „Meine Sync-Datei speichern“ und „Datei eines anderen Geräts einlesen“](bilder/sync-webapp-dateien.jpg)
+
+## Wann synchronisiert wird
+
+Ist der Schalter **Automatisch synchronisieren** an, synchronisiert die App von selbst. So läuft es ab, wenn du nicht selbst **Jetzt synchronisieren** wählst:
+
+| Fassung | Beim Öffnen | Nach einer Änderung | Beim Zurückkehren in die App | Sonst |
+|---|---|---|---|---|
+| Windows | sofort | nach 1 bis 2 Minuten | sofort, höchstens einmal je Minute | alle 15 Minuten, solange die App läuft |
+| Android | sofort | nach 1 bis 2 Minuten | sofort, höchstens einmal je Minute | alle 15 Minuten, solange die App offen ist |
+| Web-App von GitHub Pages (iPhone, iPad, Browser) | sofort | 5 Sekunden nach der letzten Änderung, sobald Rückgängig weg ist | sofort | alle 15 Minuten, nur solange sie offen ist |
+| Web-App vom eigenen Server (`/mobil/`) | sofort | 5 Sekunden nach der letzten Änderung, sobald Rückgängig weg ist | sofort | alle 15 Minuten, nur solange sie offen ist |
+| Eigener Server | 1 Minute nach dem Start, beim Öffnen der Seite sofort | nach 1 bis 2 Minuten | sofort, höchstens einmal je Minute | alle 15 Minuten, rund um die Uhr |
+
+- **Warum 1 bis 2 Minuten:** Nach dem Speichern steht bis zu einer Minute **Rückgängig** bereit. So lange wartet das Synchronisieren, damit nichts hinausgeht, was du gleich zurücknimmst. Danach schaut die App jede Minute nach.
+- In der Web-App startet jede weitere Änderung die 5 Sekunden neu. Mehrere Änderungen hintereinander ergeben so einen Lauf. Steht noch **Rückgängig** bereit, wartet auch die Web-App, bis es weg ist.
+- Die Web-App vom eigenen Server synchronisiert mit dem Server und, wenn verbunden, auch mit GitHub.
+- iPhone und iPad lassen Web-Apps nicht im Hintergrund laufen. Auch Android kann eine App im Hintergrund anhalten.
+- Nachts synchronisiert nichts extra. Der Server macht nachts nur seine Sicherung.
+
+**Wenn es nicht klappt:**
+
+- Ist das Netz, der eigene Server, Google Drive oder GitHub gerade nicht erreichbar (zum Beispiel unterwegs), versucht es die App nach 1, 5 und 15 Minuten noch einmal, danach alle 15 Minuten. Das gilt auch, wenn „Jetzt synchronisieren“ daran scheitert. Kommt das Netz zurück, synchronisiert sie sofort. Auch nach der nächsten Änderung und beim Zurückkehren in die App versucht sie es wieder.
+- Lehnt GitHub das Token ab, erscheint die Warnung sofort, und die App wartet, bis du das Token erneuerst.
+- Die Warnung unter „Zu tun“ nennt den Speicherort, an dem es zuletzt nicht geklappt hat (zum Beispiel GitHub). Sie bleibt wie die rote Wolke oben, bis es genau dort wieder klappt, auch wenn ein anderer Speicherort inzwischen synchronisiert hat.
+- Ein nicht erreichbarer Server oder GitHub bleibt unter Windows, Android und am Server still.
+- Braucht der Fehler dich (falsches Passwort, Anmeldung nötig, Konflikt, Speicher voll), versucht es die App nicht schneller. Sie wartet, bis du es behebst.
+- Andere Fehler: Die Wolke oben wird rot. In „Zu tun“ steht sofort „Das letzte Synchronisieren ist fehlgeschlagen.“
+
+  ![„Zu tun“ meldet: Das letzte Synchronisieren ist fehlgeschlagen, mit Knopf „Ansehen“](bilder/sync-fehler-zutun.jpg)
+
+- Lag das letzte gelungene Synchronisieren 7 Tage oder länger zurück (zum Beispiel weil der Server die ganze Zeit nicht erreichbar war), steht in „Zu tun“ zum Beispiel „Seit 7 Tagen nicht synchronisiert (zuletzt am 15.11.2026).“
+
+**Jetzt synchronisieren** oder das Sync-Symbol (Wolke) oben synchronisiert sofort. Zusätzlich:
+
+- Es geht auch, wenn **Automatisch synchronisieren** aus ist.
+- Es synchronisiert mit allen eingerichteten Speicherorten auf einmal.
+- Es wartet nicht auf **Rückgängig**. Die letzte Änderung lässt sich danach nicht mehr zurücknehmen.
+- Es nimmt das Passwort aus dem Feld „Passwort (nur nötig, wenn ein neues Gerät dazukommt)“ mit.
+- Es meldet auch, wenn GitHub nicht erreichbar ist.
+
+**Wie lange es dauert:** Eine Änderung geht unter Windows, Android und am Server nach 1 bis 2 Minuten hinaus, in der Web-App nach 5 Sekunden. Das andere Gerät holt sie beim Öffnen oder Zurückkehren in die App sofort, sonst spätestens nach 15 Minuten, aber nur, solange die App dort läuft. Beim Cloud-Ordner kommt die Zeit dazu, die das Programm des Cloud-Speichers zum Übertragen braucht.
+
+Weitere Hinweise:
+
+- Das Sync-Symbol ist grün, wenn alles synchronisiert ist. Rot heißt: Fehler, Konflikt, Anmeldung oder Passwort nötig. Antippen führt dann zur Seite **Synchronisieren**.
+- Der Schalter **Automatisch synchronisieren** ist nach dem Einrichten an. Aus: nur noch von Hand mit **Jetzt synchronisieren** oder der Wolke.
+- Die Zeile **Zuletzt synchronisiert** zeigt Datum und Uhrzeit (zum Beispiel 22.11.2026, 14:05) und wie viele Geräte gelesen und Änderungen übernommen wurden.
+- Die Zeile **Geräte beim Synchronisieren** zählt die Geräte, dieses mitgezählt.
+
+  ![Schalter „Automatisch synchronisieren“ an](bilder/sync-automatisch.jpg)
+
+- Unter Windows, Android und am eigenen Server schaut eine offene Seite alle 2 Minuten bei der eigenen App nach, ob das Synchronisieren im Hintergrund etwas übernommen hat, und zeigt es dann an. Das ist kein Synchronisieren: Dabei geht nichts zu anderen Geräten.
+
+## Erstes Synchronisieren und Konflikte
+
+- Beginne mit dem Gerät, auf dem deine Einträge schon stehen.
+- Einträge, die nur auf einem Gerät stehen, kommen **ohne Rückfrage** auf alle anderen.
+- Vorher deshalb auf jedem Gerät nachsehen, dass dort nur echte Einträge stehen (keine Testeinträge, keine Beispieldaten).
+- Steht derselbe Tag auf zwei Geräten verschieden, erscheint er in der Karte **Konflikte**. Oben steht dann ein Band mit **Entscheiden**.
+  1. Je Eintrag **Dieses Gerät** oder **Anderes Gerät** wählen. Der neuere Eintrag ist hervorgehoben.
+  2. Oder für alle auf einmal: **Überall dieses Gerät** oder **Überall das andere Gerät**.
+  Bis du entscheidest, gilt der Eintrag dieses Geräts. Die App überschreibt nichts von selbst.
+
+  ![Karte „Konflikte“ mit „Dieses Gerät“ und „Anderes Gerät“](bilder/sync-konflikte.jpg)
+
+- Gelöschte Tage bleiben gelöscht.
+- **Alle Geräte brauchen dieselbe Version der App.** Schreibt ein Gerät ein neueres Sync-Format, meldet ein Gerät mit älterer Version „bitte aktualisieren“. Das jetzige Format 9 kam mit der Regel „Urlaub bei Elternzeit kürzen“. Meldet die App „Ein anderes Gerät benutzt eine neuere Version der App“, dieses Gerät aktualisieren.
+
+  ![Zuletzt synchronisiert mit dem Hinweis „2 Änderungen eines anderen Geräts nicht übernommen“](bilder/sync-uebersprungen.jpg)
+
+## Liste der Geräte
+
+Die Seite Synchronisieren und **Einstellungen → Geräte und Anmeldung** zeigen, welche Geräte beim Synchronisieren dabei sind: Name, Fassung, grob das Gerät, wann es zuletzt synchronisiert hat und seine Kennung. Den eigenen Namen legst du im Feld **Name dieses Geräts** fest. Die Angaben stehen verschlüsselt in der Sync-Datei des Geräts, nie im Dateinamen; eine Seriennummer oder IP-Adresse gehört nicht dazu ([Datenschutz](Datenschutz)). Ein altes Gerät entfernst du wie unten beschrieben.
+
+## Aus der Synchronisierung entfernen
+
+Jedes Gerät hat eine eigene Kennung. Wird die App neu installiert oder der Speicher des Browsers gelöscht (zum Beispiel die Web-App am iPhone), ist das ein **neues Gerät mit neuer Kennung**. Die Datei des alten Geräts bleibt am Speicherort und zählt unter „Geräte beim Synchronisieren“ weiter mit.
+
+1. **Daten → Synchronisieren** öffnen.
+2. Im Abschnitt **Geräte** steht zuerst dieses Gerät als „Name · dieses Gerät“ mit Kennung und dem Namen seiner Sync-Datei, auch wenn noch nichts eingerichtet ist. Im Feld **Name dieses Geräts** legst du den Namen fest, den deine anderen Geräte sehen (höchstens 40 Zeichen; leer gilt die Vorgabe aus Fassung und Gerät, getrennt durch einen Mittelpunkt). Darunter stehen alle anderen Geräte mit Name, Fassung, grob dem Gerät (Android: Hersteller und Modell, Web-App: Browser und System, Windows-App: Windows), letztem Stand („zuletzt …“) und der Kennung kurz. Ein Gerät mit älterer App-Version zeigt keine Angaben und heißt „Gerät mit älterer App-Version“. Entfernen geht nicht in der Oberfläche, mit der das iPhone den Windows-Rechner bedient: dort am Rechner oder in einer anderen Fassung entfernen. In der Web-App vom eigenen Server löscht die App die Datei zuerst in der Ablage des Servers, dafür braucht sie das Sync-Passwort. Hat ein Gerät seit über 30 Tagen nichts geschrieben, steht dabei „seit über 30 Tagen nichts Neues: entfernen?“. Die eigene Kennung findest du auch unter **Einstellungen → Geräte und Anmeldung**, Karte **Dieses Gerät**; ein Tipp darauf springt hierher und hebt den Eintrag hervor (siehe [Dieses Gerät](Bedienung-Einstellungen#dieses-gerät)).
+
+   ![Abschnitt „Geräte“: dieses Gerät hervorgehoben nach dem Sprung aus den Einstellungen](bilder/sync-dieses-geraet.jpg)
+
+   ![Liste der Geräte mit einem veralteten Gerät und „Gerät entfernen“](bilder/sync-andere-geraete.jpg)
+3. Beim alten Gerät **Gerät entfernen** wählen.
+4. Die Rückfrage mit **Entfernen** bestätigen.
+
+   ![Rückfrage vor dem Entfernen eines Geräts](bilder/sync-geraet-entfernen.jpg)
+
+- Gelöscht wird nur die Sync-Datei dieses Geräts am Speicherort (Cloud-Ordner, GitHub, eigener Server oder freigegebenes Gerät). **Deine Einträge bleiben auf allen Geräten.**
+- Das eigene Gerät lässt sich so nicht entfernen. Zum Aufhören: [Abschalten](#abschalten).
+- Synchronisiert ein entferntes Gerät später doch wieder, ist es wieder dabei.
+- Mit dem eigenen Server braucht **Gerät entfernen** das Sync-Passwort: vorher ins Feld „Passwort“ eintragen.
+
+## Abschalten
+
+1. **Einstellungen → Module und Profile** öffnen.
+2. In der Karte „Module“ unter „Daten“ den Schalter **Synchronisieren** ausschalten.
+
+![Einstellungen → Module und Profile, Karte „Module“ mit den Schaltern „Synchronisieren“ und „Synchronisieren über GitHub“](bilder/sync-abschalten-modul.jpg)
+
+- Das gilt nur für dieses Gerät. „Synchronisieren“ ist das einzige Modul, das nicht auf die anderen Geräte wandert.
+- Das Gerät meldet sich mit einem letzten Synchronisieren ab. Danach synchronisiert es nicht mehr: nicht von Hand, nicht automatisch und nicht als Speicherort für andere.
+- Die anderen Geräte zählen mit (Zeile „Geräte beim Synchronisieren“) und synchronisieren weiter, solange es mindestens zwei sind.
+- Ist ein Gerät allein übrig, schaltet es das Synchronisieren von selbst ab.
+- Wieder einschalten: auf jedem Gerät denselben Schalter einschalten. Das Gerät wartet dann, bis ein zweites wieder mitmacht.
+- Ohne GitHub oder ohne Koppeln: die Schalter **Synchronisieren über GitHub** und **Geräte koppeln** blenden nur diese Wege aus.
+
+## Synchronisieren ersetzt keine Sicherung
+
+Synchronisieren ist **keine Sicherung**. Löschst oder änderst du auf einem Gerät etwas aus Versehen, kommt der Fehler auf alle Geräte. Der Speicherort enthält nur verschlüsselte Dateien. Ist ein Gerät weg, holt ein neues dort den Stand. Gegen eigene Fehler hilft das nicht.
+
+Sichere deshalb auf jedem Gerät zusätzlich:
+
+- [Windows: Sichern](Windows#sichern)
+- [Android: Sichern](Android#sichern)
+- [iPhone, iPad und Browser: Sichern](iPhone-iPad-Browser#sichern)
+- [Server (Docker): Sichern](Server-Docker#sichern)
+
+Weiter: [Über GitHub](GitHub-Synchronisieren) · [Mit dem eigenen Server](Server-Docker-Synchronisieren) · [Fragen und Fehler](Fragen-und-Fehler)

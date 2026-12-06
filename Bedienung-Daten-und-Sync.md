@@ -1,0 +1,195 @@
+# Daten & Sync
+
+## Sicherung
+
+**Daten → Sicherung**
+
+![Daten → Sicherung: Karten „Sicherung“ und „Wiederherstellen“](bilder/sicherung.jpg)
+
+Was die App selbst sichert, hängt von der Fassung ab:
+
+| Fassung | Von selbst | Von Hand |
+|---|---|---|
+| Windows | beim ersten Start eines Tages eine Kopie im Datenordner, die letzten sieben bleiben | **Sicherung herunterladen** (Datenbank als Datei) |
+| Android | verschlüsselt in einen Ordner deiner Wahl (siehe [Verschlüsselte Sicherung](#verschlüsselte-sicherung-android-und-web-app)) | **Jetzt sichern**, **Sicherung herunterladen** |
+| iPhone, iPad und Browser | nichts außerhalb des Browsers | **Sicherung erstellen** und als Datei speichern ([Anleitung](iPhone-iPad-Browser#sichern)) |
+| Server (Docker) | jede Nacht um 03:10 Uhr je Person, die letzten sieben bleiben | **Sicherung herunterladen** |
+
+Eine Kopie auf demselben Gerät hilft nicht, wenn das Gerät kaputtgeht. Lege die heruntergeladene Datei darum woanders ab, zum Beispiel auf einem USB-Stick oder in deinem Cloud-Speicher.
+
+**Wenn die Sicherung scheitert** (Windows, Android, Server): Klappt die tägliche Sicherung nicht, zeigt die Seite **Sicherung** oben eine rote Meldung, zum Beispiel „Nachtsicherung am 30.11.2026, 03:10 fehlgeschlagen. Ordner „sicherung“ im Datenordner prüfen (Rechte, freier Platz).“, und „Zu tun“ meldet es sofort in Rot, auch mit Synchronisieren. Prüfe, ob der Ordner `sicherung` im Datenordner beschreibbar ist und ob genug Platz frei ist; beim Server (Docker) siehe [Fragen und Fehler](Server-Docker-Fragen-und-Fehler#server-und-container). Die App läuft trotzdem weiter und versucht es beim nächsten Start erneut. Lade bis dahin von Hand eine Sicherung herunter.
+
+**Wiederherstellen:** Schritt für Schritt unter [Wiederherstellen Schritt für Schritt](#wiederherstellen-schritt-für-schritt).
+
+**Erinnerung:**
+
+- Ohne Synchronisieren erinnert [Zu tun](Bedienung-Zu-tun): ab Werk gelb nach 60 Tagen ohne Sicherung, rot nach der dreifachen Zeit, frühestens nach 180 Tagen. Die Gelb-Grenze ist änderbar unter **Einstellungen → Arbeitszeit und Regeln** („Erinnerung an Sicherung nach … Tagen“). Hast du noch nie gesichert, kommt der Hinweis, sobald dein erster Eintrag so lange zurückliegt.
+
+  ![Übersicht mit der Karte „Zu tun“: Letzte Sicherung vor 61 Tagen, Knopf „Jetzt sichern“](bilder/sicherung-erinnerung-zutun.jpg)
+
+- In der Web-App zeigt die App zusätzlich oben das Band mit **Jetzt sichern**, sobald Einträge da sind: „Noch nie gesichert“, solange noch nie eine Sicherungsdatei gespeichert wurde, sonst „Seit … Tagen nicht gesichert“ nach der eingestellten Zahl Tage (0 = 60); rot ab dem Dreifachen, mindestens 180 Tage, wie unter Zu tun. Mit eingerichtetem Synchronisieren fehlt das Band; die App synchronisiert dann von selbst (beim Öffnen, nach Änderungen und regelmäßig). Auf der Übersicht fehlt das Band, wenn [Zu tun](Bedienung-Zu-tun) die Sicherung schon meldet.
+
+  ![Band oben in der Web-App: „Noch nie gesichert“ mit Knopf „Jetzt sichern“](bilder/sicherung-band-webapp.jpg)
+
+## Wiederherstellen Schritt für Schritt
+
+**Daten → Sicherung**, Karte „Wiederherstellen“
+
+1. **Sicherung herunterladen** tippen und die Datei aufheben. So hast du einen Weg zurück, den du selbst in der Hand hast.
+2. Bei „Wiederherstellen“ **Datei auswählen** tippen und die Sicherung wählen. Diese Karte nimmt nur `.db` an.
+3. **Wiederherstellen …** tippen und mit **Ersetzen** bestätigen. Alle Einträge und Einstellungen kommen dann aus der Sicherung.
+
+   ![Rückfrage vor dem Wiederherstellen: „Alle Einträge und Einstellungen durch „sicherung-2026-11-18.db“ ersetzen?“ mit „Ersetzen“ und „Abbrechen“](bilder/sicherung-wiederherstellen-rueckfrage.jpg)
+
+4. Die App prüft die Datei vorher. Ist sie beschädigt, abgeschnitten oder keine Sicherung dieser App, lehnt sie ab. Deine Daten bleiben dann, wie sie sind.
+5. Danach meldet die App, wie viele Tage sie eingespielt hat. Sieh dir einen bekannten Tag und die Seite **Jahr** an und starte [Daten prüfen](#daten-prüfen).
+6. Falsche Sicherung erwischt? Unter **Stand vor dem letzten Wiederherstellen** lädst du den Stand davor herunter und spielst ihn genauso wieder ein.
+
+**Üben:** Spiele die Sicherung aus Schritt 1 gleich wieder ein. Es ändert sich nichts, und du kennst den Weg, wenn es darauf ankommt. In der Demo und über die freigegebene Oberfläche gibt es das Wiederherstellen nicht.
+
+**Was die App annimmt:** Sicherungen aus jeder Version seit der ersten (15.11.2026); ältere Datenbanken stellt sie beim Einspielen selbst um. Eine Sicherung aus einer neueren App lässt sich nur mit einer gleich neuen oder neueren App wiederherstellen.
+
+**Was die App ablehnt:** Dateien anderer Programme (zum Beispiel Exporte als PDF, Excel oder CSV), beschädigte oder abgeschnittene Dateien, veränderte verschlüsselte Sicherungen (.zsich), Datenbanken mit fremden Tabellen oder Regeln und Tage mit unmöglichen Werten (mehr als 24 Stunden, Datum vor 1970 oder nach 2200). Den Grund nennt die Meldung in einfachen Worten.
+
+Eine verschlüsselte `.zsich`-Datei spielst du nur in der Web-App ein: Karte **Passwort der Sicherung**, unter **Aus einer Sicherungsdatei wiederherstellen** die Datei auswählen, das Passwort eingeben, dann **Aus Datei wiederherstellen …**. Die Android-App stellt nur aus dem gewählten Ordner wieder her (**Aus Sicherung wiederherstellen …**), eine Dateiauswahl für `.zsich` hat sie nicht.
+
+## Papierkorb
+
+Löschst du einen Tag oder einen Eintrag, legt die App ihn in den Papierkorb. Dort bleibt er **30 Tage**.
+
+**Daten → Sicherung**, Karte **Papierkorb**
+
+- Bei jedem Eintrag steht, wann er entfernt wird („wird am 28.12.2026 entfernt“).
+- **Wiederherstellen** holt den Tag zurück. Ist der Tag inzwischen neu belegt, ändert die App nichts und sagt es. Verstößt der alte Stand gegen eine Regel (zum Beispiel die Zahl der Gleittage), holt die App ihn nicht zurück.
+- Nach 30 Tagen räumt die App den Eintrag selbst weg. Sie räumt einmal am Tag auf, auch wenn du nichts änderst. Höchstens 500 Einträge bleiben.
+- Nach der Nachtsicherung verdichtet die App die Datenbank, wenn viel Platz frei geworden ist. Das gibt Speicher zurück und ändert keine Daten.
+- Der Papierkorb liegt nur auf diesem Gerät. Er wird nicht synchronisiert und kommt nicht mit einer eingespielten Sicherung. Das Wiederherstellen selbst ist eine normale Änderung und wird synchronisiert.
+- Ist das Modul Sicherung aus, fehlt auch der Papierkorb.
+
+**Alles zurücksetzen** (**Einstellungen → Module und Profile**) setzt die App auf Anfang. Auch dann sichert die App vorher.
+
+![Einstellungen → Module und Profile mit dem Knopf „Alles zurücksetzen“](bilder/alles-zuruecksetzen.jpg)
+
+Synchronisieren ersetzt die Sicherung nicht: Ein gelöschter Tag ist auf allen Geräten gelöscht ([warum](Synchronisieren#synchronisieren-ersetzt-keine-sicherung)).
+
+## Verschlüsselte Sicherung (Android und Web-App)
+
+Die Android-App und die Web-App ohne Server legen eine **verschlüsselte** Kopie aller Daten an (AES-256). Die Android-App legt sie in einen Ordner deiner Wahl, zum Beispiel in deinen Cloud-Speicher (Google Drive). Die Web-App erstellt sie mit **Sicherung erstellen**; mit **Neueste Sicherung als Datei speichern** legst du sie außerhalb der App ab, etwa in iCloud Drive.
+
+**Daten → Sicherung**, Karten „Verschlüsselte Sicherung“ und „Passwort der Sicherung“
+
+![Android: Karten „Verschlüsselte Sicherung“ und „Passwort der Sicherung“, automatisch sichern](bilder/sicherung-verschluesselt-android.jpg)
+
+1. **Cloud-Ordner wählen** antippen und in der Ordnerauswahl des Geräts einen Ordner wählen. Die App darf nur in diesen einen Ordner schreiben. Die Übertragung in die Cloud macht dein Gerät, nicht die App.
+2. Unter „Passwort der Sicherung“ ein Passwort eintragen (mindestens 8 Zeichen), wiederholen, **Passwort festlegen**. Notiere es an einem sicheren Ort. Synchronisierst du, ist es zugleich das Sync-Passwort.
+3. **Automatisch sichern** einschalten (geht erst mit Passwort) und unter **Wie oft** wählen: täglich, wöchentlich oder bei jeder Änderung. Hat sich nichts geändert, entsteht keine neue Datei.
+4. Unter **Aufbewahren** wählen, wie viele Sicherungen bleiben: 3, 7, 14 oder 30. Ältere löscht die App selbst, aber nur die dieses Geräts.
+
+**Jetzt sichern** sichert sofort. **Aus Sicherung wiederherstellen** ersetzt alle Daten durch den gewählten Stand. Der jetzige Stand wird vorher gesichert.
+
+**Ohne das Passwort ist die Sicherung nicht lesbar.** Es wird nirgends gespeichert. Niemand kann es zurücksetzen, auch nicht der Hersteller der App. Schlägt eine Sicherung fehl (kein Netz, Speicher voll), steht der Grund in der Karte. Die Daten in der App bleiben unverändert, und die App versucht es nach einer Viertelstunde wieder.
+
+Ein neues Handy und die Google-Sicherung: [Android: Sichern](Android#sichern) und [Datenschutz](Datenschutz#android-und-die-google-sicherung).
+
+## Daten prüfen
+
+**Daten → Sicherung** → **Daten prüfen**
+
+Der Knopf prüft alle deine Einträge. Er ändert nichts. Er sucht:
+
+- Gehen vor Kommen, oder nur Kommen ohne Gehen
+- doppelt belegte Tage: eine ganztägige Art und dazu Arbeitszeit, oder zwei Fassungen nach dem Synchronisieren
+- Arbeitszeit, Urlaub oder Gleittag an einem Feiertag oder eigenen freien Tag
+- mehr Urlaub als Anspruch und Übertrag, oder mehr Angesparter Urlaub als auf dem Konto
+
+Jeder Fund ist ein Link zum Tag oder zur Seite. Arbeit am Wochenende ist kein Fund, sie gehört aufs Freizeitkonto. Die App zeigt höchstens 500 Funde.
+
+![Ergebnis von „Daten prüfen“ mit fünf Funden, jeder als Link zum Tag oder zur Seite](bilder/daten-pruefen-funde.jpg)
+
+Solche Einträge kann die Eingabe nicht immer verhindern. Sie kommen zum Beispiel per Synchronisieren, einen Import oder eine alte Sicherung. Vor dem Sichern lohnt sich ein Blick.
+
+**Fund ausblenden:** Manche Funde sind gewollt, zum Beispiel ein alter Urlaubstag zu viel. Tippe daneben auf **Nicht mehr anzeigen**. Der Fund verschwindet aus der Liste.
+
+- Unter der Liste steht dann **1 ignoriert – anzeigen**. Tippe darauf, dann siehst du die ausgeblendeten Funde.
+- Mit **Wieder anzeigen** holst du einen Fund zurück in die Liste.
+- Das Ausblenden ist eine Einstellung. Sie gilt auf allen deinen Geräten und ist in der Sicherung dabei.
+- Ändert sich der Fund, zum Beispiel die Zahl der Urlaubstage, erscheint er wieder.
+- Sind alle Funde ausgeblendet, sagt die Karte das: „Keine offenen Auffälligkeiten“ und wie viele Funde ausgeblendet sind.
+
+## App prüfen
+
+**Daten → Sicherung**, ganz unten → **App prüfen**
+
+Die App rechnet einen festen Satz erfundener Tage durch und vergleicht mit Werten, die von Hand gerechnet sind. Stimmt alles, meldet sie: „Alle Werte stimmen.“
+
+![Karte „App prüfen“ mit dem Ergebnis „Alle Werte stimmen.“](bilder/app-pruefen-ok.jpg)
+
+Die Prüfung läuft in einer eigenen Datenbank nur im Speicher. Deine Daten fasst sie nicht an. Jede Fassung der App liefert dasselbe Ergebnis.
+
+## Fehlerprotokoll
+
+**Einstellungen → Über die App**
+
+Das Fehlerprotokoll zeigt die letzten 50 unerwarteten Fehler dieses Geräts, jeweils mit Zeit, Seite, kurzem Text, Version und Fassung.
+
+- Es bleibt auf diesem Gerät. Die App sendet nichts.
+- Zeiten, Daten, Pfade, Adressen und zitierte Texte fallen vorher weg.
+- **Kopieren** legt die Liste in die Zwischenablage, zum Beispiel für eine Fehlermeldung an den Entwickler. **Leeren** löscht sie nach einer Rückfrage.
+
+## Neue Version installieren (Windows und Android)
+
+Die Windows- und die Android-App fragen alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version. Ab Werk ist das an, änderbar unter:
+
+**Einstellungen → Geräte und Anmeldung**, Karte **Neue Version**, Schalter „Alle 30 Tage nach einer neuen Version fragen“
+
+![Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit Schalter „Alle 30 Tage nach einer neuen Version fragen“](bilder/neue-version-schalter.jpg)
+
+1. Gibt es eine neuere Version, steht in [Zu tun](Bedienung-Zu-tun) zum Beispiel „Version 20261201.0900 ist erschienen. Du hast 20261118.1825.“
+2. **Zum Download** öffnet die Release-Seite mit der neuen Version.
+
+   ![Karte „Zu tun“: neue Version erschienen, Knopf „Zum Download“](bilder/neue-version-zutun.jpg)
+
+3. Installieren musst du sie selbst. Die App lädt nichts herunter und installiert nichts.
+
+So installierst du:
+
+- **Windows:** App beenden, die neue `Zeiterfassung-Windows.zip` in einen eigenen, neuen Ordner in deinem Benutzerprofil entpacken und dort `Zeiterfassung.exe` starten. Nicht über die alte Fassung, nicht auf einen USB-Stick und nicht in einen Ordner, in den andere schreiben dürfen. Den alten Ordner danach löschen. Deine Daten bleiben erhalten ([Windows: Neue Version installieren](Windows#neue-version-installieren)).
+- **Android:** die neue `Zeiterfassung-Android.apk` öffnen und über die alte App installieren, nicht vorher deinstallieren ([Android: Neue Version installieren](Android#neue-version-installieren)).
+
+Nutzt ein anderes Gerät beim Synchronisieren schon eine neuere Version, sagt „Zu tun“ das auch. Dafür braucht die App keine Verbindung zu GitHub. Bring alle Geräte auf dieselbe Version.
+
+## Neue Version (Web-App)
+
+Die Web-App (iPhone, iPad, Browser) und die App am eigenen Server fragen nicht bei GitHub. Sie schauen nur bei ihrer eigenen Adresse nach: beim Zurückkehren in die App und alle 15 Minuten.
+
+1. Gibt es eine neue Version, meldet die App kurz „Es gibt eine neue Version der App. Bitte neu laden.“
+2. Oben über der Seite steht das Band **Neue Version bereit** · „In diesem Fenster läuft noch die alte Fassung“.
+
+   ![Web-App am Handy: Band „Neue Version bereit“ mit Knopf „Neu laden“](bilder/neue-version-webapp.jpg)
+
+3. **Neu laden** tippen. Die App wartet, bis alles gespeichert ist, und lädt dann die neue Version.
+
+Offene Eingaben und Blätter bleiben bis dahin stehen. Deine Daten bleiben. Installieren musst du nichts. Synchronisierst du, bring auch die anderen Geräte auf dieselbe Version.
+
+## Synchronisieren
+
+**Daten → Synchronisieren**
+
+![Daten → Synchronisieren: Liste „So synchronisiert diese Fassung“](bilder/synchronisieren.jpg)
+
+Synchronisieren heißt: Alle deine Geräte haben denselben Stand. Unter Windows und Android führt dich die App in vier Schritten durch die Einrichtung. In der Web-App und am Server (Docker) stehen die Felder direkt auf der Seite.
+
+1. **Speicherort wählen:** Cloud-Ordner, eigener Server, ein anderes Gerät per Code koppeln, dieses Gerät als Speicherort oder GitHub. Du siehst nur, was dein Gerät kann.
+2. **Angaben eintragen:** zum Beispiel den Ordner, die Adresse des Servers oder Repo und Token.
+3. **Sync-Passwort** festlegen: mindestens 8 Zeichen, auf allen Geräten dasselbe. Damit sind die Sync-Dateien verschlüsselt (AES-256).
+4. **Erster Lauf:** Die App synchronisiert und zeigt das Ergebnis.
+
+Die Seite hat oben die Karte „Mit anderen Geräten synchronisieren“ (Wege, Passwort, „Jetzt synchronisieren“) und darunter je Thema eine eigene Karte: Konflikte, Cloud-Ordner, Eigener Server als Speicherort, Im selben Netz, GitHub als Speicherort und Geräte koppeln. Ist noch kein Speicherort eingerichtet, stehen die Karten der Speicherorte über der Hauptkarte, und unter **Jetzt synchronisieren** steht der Grund, warum der Knopf noch gesperrt ist. Ein Fehler beim Speichern einer Angabe steht am Feld.
+
+Danach läuft es von selbst: nach Änderungen, beim Öffnen, beim Zurückkehren in die App und sonst alle 15 Minuten. Die Web-App synchronisiert nur, solange sie offen ist. Eilt es, tippe auf das Sync-Symbol oben oder auf **Jetzt synchronisieren**.
+
+Alles Schritt für Schritt:
+
+- [Synchronisieren: Überblick](Synchronisieren): welcher Weg, Konflikte, Gerät entfernen, abschalten
+- [Synchronisieren über GitHub](GitHub-Synchronisieren): für alle Fassungen, auch ohne eigenen Server
+- [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren): mit dem eigenen Server
