@@ -37,13 +37,15 @@ Eine Kopie auf demselben Gerät hilft nicht, wenn das Gerät kaputtgeht. Lege di
 
 1. **Sicherung herunterladen** tippen und die Datei aufheben. So hast du einen Weg zurück, den du selbst in der Hand hast.
 2. Bei „Wiederherstellen“ **Datei auswählen** tippen und die Sicherung wählen. Diese Karte nimmt nur `.db` an.
-3. **Wiederherstellen …** tippen und mit **Ersetzen** bestätigen. Alle Einträge und Einstellungen kommen dann aus der Sicherung.
+3. **Wiederherstellen …** tippen und mit **Alles ersetzen** bestätigen. Alle Einträge und Einstellungen kommen dann aus der Sicherung.
 
    ![Rückfrage vor dem Wiederherstellen: „Alle Einträge und Einstellungen durch „sicherung-2026-11-18.db“ ersetzen?“ mit „Ersetzen“ und „Abbrechen“](bilder/sicherung-wiederherstellen-rueckfrage.jpg)
 
 4. Die App prüft die Datei vorher. Ist sie beschädigt, abgeschnitten oder keine Sicherung dieser App, lehnt sie ab. Deine Daten bleiben dann, wie sie sind.
 5. Danach meldet die App, wie viele Tage sie eingespielt hat. Sieh dir einen bekannten Tag und die Seite **Jahr** an und starte [Daten prüfen](#daten-prüfen).
-6. Falsche Sicherung erwischt? Unter **Stand vor dem letzten Wiederherstellen** lädst du den Stand davor herunter und spielst ihn genauso wieder ein.
+6. Synchronisierst du, gilt der eingespielte Stand danach auf allen Geräten: Die anderen Geräte übernehmen ihn beim nächsten Synchronisieren, Tage, die es in der Sicherung nicht gibt, verschwinden auch dort. Hat ein anderes Gerät inzwischen etwas geändert, das dieses Gerät noch nicht kannte, erscheint das als Konflikt, und du entscheidest selbst. Eine laufende Stempeluhr endet beim Wiederherstellen, ohne die Zeit zu buchen.
+7. Lief gerade eine Stempeluhr, beendet das Wiederherstellen sie. Die App meldet dann: „Die laufende Stempeluhr (seit hh:mm Uhr) ist beendet. Bitte die Zeit seit dem Kommen nachtragen.“
+8. Falsche Sicherung erwischt? Unter **Stand vor dem letzten Wiederherstellen** lädst du den Stand davor herunter und spielst ihn genauso wieder ein.
 
 **Üben:** Spiele die Sicherung aus Schritt 1 gleich wieder ein. Es ändert sich nichts, und du kennst den Weg, wenn es darauf ankommt. In der Demo und über die freigegebene Oberfläche gibt es das Wiederherstellen nicht.
 
@@ -99,7 +101,9 @@ Der Knopf prüft alle deine Einträge. Er ändert nichts. Er sucht:
 
 - Gehen vor Kommen, oder nur Kommen ohne Gehen
 - doppelt belegte Tage: eine ganztägige Art und dazu Arbeitszeit, oder zwei Fassungen nach dem Synchronisieren
-- Arbeitszeit, Urlaub oder Gleittag an einem Feiertag oder eigenen freien Tag
+- Arbeitszeit, Urlaub, Gleittag oder Familientag an einem Feiertag oder eigenen freien Tag
+- Urlaub, Gleittag oder Familientag in einer Zeit ohne Stunden, etwa in der Elternzeit
+- Einträge, die sich mit der laufenden Stempeluhr überschneiden (kommen per Synchronisieren von einem anderen Gerät); ändere den Tag, sonst lehnt **Gehen** die doppelte Zeit ab
 - mehr Urlaub als Anspruch und Übertrag, oder mehr Angesparter Urlaub als auf dem Konto
 
 Jeder Fund ist ein Link zum Tag oder zur Seite. Arbeit am Wochenende ist kein Fund, sie gehört aufs Freizeitkonto. Die App zeigt höchstens 500 Funde.
@@ -138,23 +142,30 @@ Das Fehlerprotokoll zeigt die letzten 50 unerwarteten Fehler dieses Geräts, jew
 
 ## Neue Version installieren (Windows und Android)
 
-Die Windows- und die Android-App fragen alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version. Ab Werk ist das an, änderbar unter:
+Die Windows- und die Android-App aktualisieren sich selbst. Sie fragen bei GitHub nach der Nummer der neuesten Version: täglich, solange „Updates automatisch installieren“ an ist, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut). Beides ist ab Werk an, änderbar unter:
 
-**Einstellungen → Geräte und Anmeldung**, Karte **Neue Version**, Schalter „Alle 30 Tage nach einer neuen Version fragen“
+**Einstellungen → Geräte und Anmeldung**, Karte **Neue Version**, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“
 
-![Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit Schalter „Alle 30 Tage nach einer neuen Version fragen“](bilder/neue-version-schalter.jpg)
+![Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit den Schaltern „Nach einer neuen Version fragen“ und „Updates automatisch installieren“](bilder/neue-version-schalter.jpg)
 
-1. Gibt es eine neuere Version, steht in [Zu tun](Bedienung-Zu-tun) zum Beispiel „Version 20261201.0900 ist erschienen. Du hast 20261118.1825.“
-2. **Jetzt aktualisieren** öffnet die Datei der neuen Version im Browser (Windows: `Zeiterfassung-Windows.zip`, Android: `Zeiterfassung-Android.apk`). Darunter steht kurz, wie du sie installierst.
+1. Gibt es eine neuere Version, lädt die App sie still im Hintergrund, nur von GitHub und höchstens 64 MB.
+2. Vor dem Installieren prüft sie Größe, Prüfsumme und die Signatur des Entwicklers. Sie nimmt nur eine neuere Version, nie eine ältere.
+3. Beim nächsten Start installiert sie die neue Version. Danach steht einmal „Neue Version installiert“. Deine Daten bleiben.
+4. Nicht warten? In der Karte **Neue Version** steht „Version … ist geladen und geprüft.“ mit dem Knopf **Jetzt installieren**.
+
+So läuft es je Gerät:
+
+- **Windows:** Die App tauscht ihren Ordner beim Start aus. Startet die neue Version nicht, kehrt sie zur alten zurück. Ist der Ordner der App nicht beschreibbar, installiert sie nichts, dann gilt der Weg von Hand unten ([Windows: Neue Version installieren](Windows#neue-version-installieren)).
+- **Android:** Einmal erlaubst du der App „Unbekannte Apps installieren“. Fehlt die Erlaubnis, zeigt die App einen Hinweis mit **Einstellung öffnen**. Ab Android 12 läuft das Update danach ohne Rückfrage. Android 7 bis 11 fragt bei jedem Update mit einem Dialog; tippst du dort **Abbrechen**, bleibt die alte Version, und die App fragt für diese Version erst wieder mit **Jetzt installieren** ([Android: Neue Version installieren](Android#neue-version-installieren)).
+
+**Das erste Update von Hand:** Die Versionen 20261206.2055 und älter können sich noch nicht selbst aktualisieren. Das Update auf die erste Version mit Selbst-Update machst du einmal von Hand. Auch wenn „Updates automatisch installieren“ aus ist oder das Installieren nicht klappt, steht die neue Version in [Zu tun](Bedienung-Zu-tun), zum Beispiel „Version 20261201.0900 ist erschienen. Du hast 20261118.1825.“ Dann öffnet **Jetzt aktualisieren** die Datei der neuen Version im Browser (Windows: `Zeiterfassung-Windows.zip`, Android: `Zeiterfassung-Android.apk`).
 
    ![Karte „Zu tun“: neue Version erschienen, Knopf „Jetzt aktualisieren“](bilder/neue-version-zutun.jpg)
 
-3. Installieren musst du sie selbst. Die App lädt nichts herunter und installiert nichts.
+So installierst du von Hand:
 
-So installierst du:
-
-- **Windows:** App beenden, die neue `Zeiterfassung-Windows.zip` in einen eigenen, neuen Ordner in deinem Benutzerprofil entpacken und dort `Zeiterfassung.exe` starten. Nicht über die alte Fassung, nicht auf einen USB-Stick und nicht in einen Ordner, in den andere schreiben dürfen. Den alten Ordner danach löschen. Deine Daten bleiben erhalten ([Windows: Neue Version installieren](Windows#neue-version-installieren)).
-- **Android:** die neue `Zeiterfassung-Android.apk` öffnen und über die alte App installieren, nicht vorher deinstallieren ([Android: Neue Version installieren](Android#neue-version-installieren)).
+- **Windows:** App beenden, die neue `Zeiterfassung-Windows.zip` in einen eigenen, neuen Ordner in deinem Benutzerprofil entpacken und dort `Zeiterfassung.exe` starten. Nicht über die alte Fassung, nicht auf einen USB-Stick und nicht in einen Ordner, in den andere schreiben dürfen. Den alten Ordner danach löschen. Deine Daten bleiben erhalten.
+- **Android:** die neue `Zeiterfassung-Android.apk` öffnen und über die alte App installieren, nicht vorher deinstallieren.
 
 Nutzt ein anderes Gerät beim Synchronisieren schon eine neuere Version, sagt „Zu tun“ das auch. Dafür braucht die App keine Verbindung zu GitHub. Bring alle Geräte auf dieselbe Version.
 

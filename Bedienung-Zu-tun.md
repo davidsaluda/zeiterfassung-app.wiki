@@ -21,12 +21,12 @@ Jeder Eintrag hat eine Stufe (rot = dringend, gelb = bald, Info = Hinweis), eine
 | gelb | Seit 7 Tagen nicht synchronisiert | **Synchronisieren** |
 | gelb | Arbeitstage ohne Eintrag (bis 31 Tage zurück) | Bei mehreren Tagen steht je Tag ein Knopf („Mo 09.06.“), der den Tag zum Nachtragen öffnet. Sind es mehr als 8, stehen erst die letzten 8 da, **Alle Tage** zeigt alle. Bei einem Tag: **Nachtragen**. |
 | gelb | „Stempeluhr vergessen?“: Am letzten Arbeitstag ist nichts eingetragen | **Nachtragen** |
+| rot | Ein Eintrag überschneidet sich mit der laufenden Stempeluhr (kommt per Synchronisieren von einem anderen Gerät) | **Tag ändern**, sonst lehnt **Gehen** die doppelte Zeit ab |
 | rot | Die Stempeluhr läuft seit gestern oder über 10 Stunden | **Gehen nachtragen** (siehe [Gehen vergessen](Bedienung-Zeiten-und-Stempeluhr#gehen-vergessen)) |
 | rot | Krank länger als 3 Tage, Attest fehlt (auch für eine Phase aus dem Vorjahr) | **Attest eintragen** |
 | gelb, ab 14 Tagen rot | Angesparter Urlaub verfällt: Der Hinweis kommt 90 Tage vorher, nennt das Datum und die Resttage und gilt je Herkunftsjahr | **Urlaub planen** |
 | gelb, ab 2 Wochen rot | Resturlaub läuft bald ab (31.03. bei Angestellten, 30.06. bei Beamten Bayern, bei „Eigene Frist“ dein Tag), ab 6 Wochen vorher, auch über den Jahreswechsel | **Urlaub planen** (siehe [Resturlaub und Fristen](Bedienung-Urlaub#resturlaub-und-fristen)) |
 | gelb, ab 7 Tagen rot | Gleitzeit über der Grenze: in 4 Wochen wird gekappt | **Ansehen** (siehe [Kappung](Bedienung-Zeiten-und-Stempeluhr#kappung-wann-verfällt-gleitzeit)) |
-| gelb | Übertrag nach dem Ansparen noch prüfen | **Ansehen** |
 | Info | Nach der Frist des Resturlaubs: wie viel angespart wurde und wie viel verfallen ist (mindestens 6 Wochen lang) | **Ansehen** |
 | gelb | Mehr als 24 Stunden je Arbeitstag: Wochenstunden passen nicht zu den Arbeitstagen, in den Regeln oder in einem Abschnitt | **Ändern** führt zu **Einstellungen → Arbeitszeit und Regeln** |
 | rot | Homeoffice des Jahres schon über der Grenze | **Ansehen** |
@@ -69,7 +69,7 @@ Beides gilt nur für das Gerät, auf dem du klickst.
 
 ![Einstellungen „Arbeitszeit und Regeln“ mit „Erinnerung an Sicherung nach … Tagen“ und den Gleitzeit-Grenzen](bilder/zutun-regeln.jpg)
 
-Die Hinweise zur neuen Version kommen aus der Update-Prüfung. Sie läuft alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut), ab Werk an, änderbar unter **Einstellungen → Geräte und Anmeldung** (siehe [Neue Version installieren](Bedienung-Daten-und-Sync#neue-version-installieren-windows-und-android)).
+Die Hinweise zur neuen Version kommen aus der Update-Prüfung. Sie läuft alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut), mit „Updates automatisch installieren“ täglich, ab Werk an, änderbar unter **Einstellungen → Geräte und Anmeldung** (siehe [Neue Version installieren](Bedienung-Daten-und-Sync#neue-version-installieren-windows-und-android)).
 
 In welcher Folge die Karten der Übersicht stehen und ob „Zu tun“ dabei ist, legst du unter [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen) fest. Blendest du „Zu tun“ aus, ist es ganz aus: Die Übersicht zeigt dann keine Einträge, auch keine roten, und keine Zahl am Symbol.
 

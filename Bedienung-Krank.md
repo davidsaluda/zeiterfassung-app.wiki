@@ -14,7 +14,7 @@ Einen Kranktag trägst du im Tag mit dem Knopf **Krank** und **Speichern** ein. 
 
 - Oben zeigt die Karte „Kranktage“ mit dem Jahr die Zahlen: Kranktage, mit und ohne Attest, Krank im Dienst (kein Kranktag) und bei Startwerten die Tage „aus Startwerten“. Darunter stehen die Krankheitsphasen des Jahres.
 - Zusammenhängende Kranktage bilden eine **Phase**. Wochenenden und freie Tage unterbrechen sie nicht.
-- Bis 3 Tage geht es ohne Attest. Ab dem 4. Tag trägst du das **Attest-Datum** ein: Tag öffnen, **Krank** tippen, dann das Feld **Attest abgegeben am** darunter. Es gilt für alle zusammenhängenden Kranktage; ein gelöschtes Datum entfernt es für die ganze Folge. Beim Eintragen mehrerer Tage kannst du das Attest-Datum gleich mitgeben.
+- Bis 3 Tage geht es ohne Attest. Ab dem 4. Tag trägst du das **Attest-Datum** ein: Tag öffnen, **Krank** tippen, dann das Feld **Attest abgegeben am** darunter. Es gilt für alle zusammenhängenden Kranktage; ein gelöschtes Datum entfernt es für die ganze Folge. Beim Eintragen mehrerer Tage kannst du das Attest-Datum gleich mitgeben. Ein Tag mit der Art **Krank mit Attest** zählt auch ohne Datum als Attest.
 
 ![Tag-Blatt: „Art des Tages“ (①) und „Attest abgegeben am“ (②)](bilder/tag-krank-attest.jpg)
 

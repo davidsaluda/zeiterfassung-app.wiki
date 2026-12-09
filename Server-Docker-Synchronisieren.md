@@ -6,7 +6,7 @@ Du hast einen eigenen Server mit der Zeiterfassung ([Server (Docker)](Server-Doc
 
 ## Windows und Android mit dem Server verbinden
 
-1. Am Server im Browser anmelden. Neues Konto: dort zuerst das Passwort festlegen.
+1. Am Server im Browser anmelden. Neues Konto: dort zuerst das Passwort festlegen. Dann in der Server-Oberfläche unter **Daten → Synchronisieren** das **Sync-Passwort** festlegen (**Passwort festlegen**). Ohne dieses Passwort nimmt der Server keine Sync-Dateien an, das Gerät meldet „Der Server nimmt Sync-Dateien erst an, wenn dort ein Sync-Passwort festgelegt ist.“ Reihenfolge: erst am Server, dann am Gerät dasselbe Passwort. Ältere Windows- und Android-Versionen zeigen stattdessen die Passwortfrage.
 2. In der Windows- oder Android-App **Daten → Synchronisieren** öffnen. Ist noch nichts eingerichtet, zeigt die App die Karte „Synchronisieren“ mit „Noch kein Gerät verbunden.“ Dort **Einrichten** wählen. (**Alle Einstellungen zeigen** öffnet stattdessen die volle Karte „Mit anderen Geräten synchronisieren“, die Angaben sind dieselben.)
 3. Schritt „Wo sollen die Daten liegen?“: **Eigener Server** wählen.
 

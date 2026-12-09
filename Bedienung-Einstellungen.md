@@ -173,7 +173,7 @@ Bei Weg 3 brauchen alle gewählten Tage Stunden, höchstens 10 je Tag und 60 je 
 
 **Module** sind Teile der App. Was du abschaltest, erscheint nirgends mehr, auch nicht im Menü und in der Hilfe:
 
-- Jeder Reiter ist ein Modul. Die Schalter heißen: Zu tun; Woche, Monat, Stempeluhr, Gleitzeit-Konto, Freizeitkonto und Freizeitausgleich; Spielraum (nur mit HO-Grenze), Jahr; Urlaub, Gleittage, Familientage, Angesparter Urlaub, Urlaubsplanung, Krankmeldungen, Sonderurlaub, Kind krank; Monatsnachweis, Export, die Export-Formate (PDF; Excel und Word beim Monatsnachweis; CSV; Kalender), Homeoffice-Übersicht; Sicherung, Synchronisieren, Synchronisieren über GitHub, Geräte koppeln; Hilfe.
+- Jeder Reiter ist ein Modul. Die Schalter heißen: Zu tun; Woche, Monat, Stempeluhr, Gleitzeit-Konto, Freizeitkonto und Freizeitausgleich; Spielraum (nur mit HO-Grenze), Jahr; Urlaub, Gleittage, Familientage, Angesparter Urlaub, Urlaubsplanung, Krankmeldungen, Sonderurlaub, Kind krank, Dienstbefreiung; Monatsnachweis, Export, die Export-Formate (PDF; Excel und Word beim Monatsnachweis; CSV; Kalender), Homeoffice-Übersicht; Sicherung, Synchronisieren, Synchronisieren über GitHub, Geräte koppeln; Hilfe.
 - Nur **Übersicht**, **Tag** und **Einstellungen** bleiben immer.
 - Ab Werk sind alle Module an, außer deine Vorlage schaltet einzelne ab. Das Profil „Büro + Homeoffice“ schaltet wieder alles ein.
 - Die App rechnet unverändert weiter. Vorhandene Einträge bleiben erhalten und sind nach dem Einschalten wieder da. Ein Tag, der schon eine abgeschaltete Art hat (zum Beispiel Gleittag), behält sie.

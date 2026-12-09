@@ -88,6 +88,8 @@ Welcher Weg passt, wann synchronisiert wird und was bei Konflikten passiert: [Sy
 
 ## Neue Version installieren
 
+Die App aktualisiert sich selbst: Sie lädt eine neuere Version still im Hintergrund, prüft sie und tauscht ihren Ordner beim nächsten Start aus (Einzelheiten unter [Neue Version installieren](Bedienung-Daten-und-Sync#neue-version-installieren-windows-und-android)). Startet die neue Version nicht, läuft wieder die alte. Von Hand installierst du nur das erste Update von 20261206.2055 oder älter, mit ausgeschaltetem „Updates automatisch installieren“ oder wenn der Ordner der App nicht beschreibbar ist:
+
 1. App beenden.
 2. Die neue `Zeiterfassung-Windows.zip` aus den [Releases](https://github.com/davidsaluda/zeiterfassung-app/releases/latest) in einen eigenen, **neuen** Ordner entpacken, nicht über die alte Fassung.
 3. Dort `Zeiterfassung.exe` starten.
@@ -95,9 +97,9 @@ Welcher Weg passt, wann synchronisiert wird und was bei Konflikten passiert: [Sy
 
 Synchronisierst du, bring alle Geräte auf dieselbe Version.
 
-**Hinweis auf neue Versionen:** Die App fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version. Gibt es eine neuere, steht es unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Windows.zip` im Browser; installieren wie oben. Die App lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse deines Rechners, sonst nichts von dir. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Alle 30 Tage nach einer neuen Version fragen“.
+**Hinweis auf neue Versionen:** Die App fragt bei GitHub nach der Nummer der neuesten Version: täglich, solange „Updates automatisch installieren“ an ist, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut). Installiert sie nicht selbst, steht die neue Version unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Windows.zip` im Browser; installieren wie oben. GitHub sieht dabei die IP-Adresse deines Rechners, sonst nichts von dir. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“.
 
-![Karte „Zu tun“ mit dem Hinweis auf eine neue Version und dem Knopf „Jetzt aktualisieren“](bilder/zutun-neue-version.jpg) ![Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit dem Schalter „Alle 30 Tage nach einer neuen Version fragen“](bilder/einstellungen-neue-version.jpg)
+![Karte „Zu tun“ mit dem Hinweis auf eine neue Version und dem Knopf „Jetzt aktualisieren“](bilder/zutun-neue-version.jpg) ![Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit den Schaltern „Nach einer neuen Version fragen“ und „Updates automatisch installieren“](bilder/einstellungen-neue-version.jpg)
 
 ## Wo die Daten liegen
 

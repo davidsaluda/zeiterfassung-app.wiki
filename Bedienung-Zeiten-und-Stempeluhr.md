@@ -10,7 +10,7 @@ Mit der Stempeluhr buchst du deine Zeit, während du arbeitest: **Kommen** beim 
 
 1. **Kommen** öffnet das Blatt **Stempeluhr**.
 2. Dort wählst du den Ort (nur, wenn es bei dir Homeoffice und Büro gibt). Der Beginn ist mit „jetzt“ vorbelegt, du kannst ihn ändern.
-3. **Kommen** im Blatt startet die Uhr. Mit **Heute von Hand eintragen** daneben trägst du den Tag stattdessen von Hand ein. Solange sie läuft, steht oben ein Band mit Ort und Zeit, zum Beispiel „HO seit 07:30“ oder „Büro seit 07:30“ (nicht auf der Übersicht, dort zeigt die Karte **Heute** „Homeoffice seit 07:30 Uhr“ und „Läuft seit 05:12 Std.“, die Zeit zählt mit). Ein Tipp auf Ort oder Zeit im Band öffnet die [Korrektur des Beginns](#beginn-korrigieren), „Gehen ›“ im Band öffnet das Blatt der Stempeluhr. Darunter steht, wann du fertig bist: „Soll erreicht um 14:30 · 10-Stunden-Grenze um 16:30“ (auch in der Karte **Heute**). Der Name der Grenze folgt deiner Tagesgrenze, etwa „9-Stunden-Grenze“ oder „Grenze 9:15 Stunden“. Die App rechnet dafür die Pause, deine Teilzeit und schon gebuchte Einträge ein. Die laufende Uhr zählt nicht in den [Gleitzeit-Verlauf](#gleitzeit-verlauf).
+3. **Kommen** im Blatt startet die Uhr. Mit **Heute von Hand eintragen** daneben trägst du den Tag stattdessen von Hand ein. Solange sie läuft, steht oben ein Band mit Ort und Zeit, zum Beispiel „HO seit 07:30“ oder „Büro seit 07:30“ (nicht auf der Übersicht, dort zeigt die Karte **Heute** „Homeoffice seit 07:30 Uhr“ und „Läuft seit 05:12 Std.“, die Zeit zählt mit). Ein Tipp auf Ort oder Zeit im Band öffnet die [Korrektur des Beginns](#beginn-korrigieren), „Gehen ›“ im Band öffnet das Blatt der Stempeluhr. Darunter steht, wann du fertig bist: „Soll erreicht um 14:30 · 10-Stunden-Grenze um 16:30“ (auch in der Karte **Heute**). Der Name der Grenze folgt deiner Tagesgrenze, etwa „9-Stunden-Grenze“ oder „Tagesgrenze 9:15 h“; ist die Tagesgrenze abgeschaltet, steht keine Zeile. Die App rechnet dafür die Pause, deine Teilzeit und schon gebuchte Einträge ein. Die laufende Uhr zählt nicht in den [Gleitzeit-Verlauf](#gleitzeit-verlauf).
 
 ![Band oben bei laufender Stempeluhr](bilder/stempeluhr.jpg)
 
@@ -29,6 +29,7 @@ Die App rechnet **minutengenau und rundet nie**: Sekunden fallen bei Beginn und 
 - Beginn, Ende und Pause lassen sich im Blatt ändern.
 - Für eine Pause zwischendurch gibt es **Pause** und **Weiter** (siehe [Pause machen](#pause-machen)).
 - Gebucht wird immer auf den Tag des Beginns. Ab Werk geht Gehen bis 23:59 an diesem Tag. Wer über Mitternacht stempelt, schaltet unter **Einstellungen → Arbeitszeit und Regeln** „Stempeluhr über Mitternacht erlauben“ ein (siehe [Über Mitternacht](#über-mitternacht)).
+- Ein Eintrag darf nicht in der Zeit liegen, in der die Uhr schon läuft, sonst zählte die Zeit doppelt. Speichern, Import, Wiederherstellen aus dem Papierkorb und **Rückgängig** lehnen ihn ab („… überschneidet sich mit der laufenden Stempeluhr …“), deine Eingabe bleibt. Bringt das Synchronisieren so einen Tag von einem anderen Gerät, übernimmt die App ihn und meldet ihn unter **Zu tun** und in [Daten prüfen](Bedienung-Daten-und-Sync#daten-prüfen). Ändere dann den Tag, sonst lehnt **Gehen** die doppelte Zeit ab.
 - Ist die Stempeluhr abgeschaltet (Modul „Stempeluhr“), trägst du die Zeit im Tag ein (siehe [Tag schnell eintragen](#tag-schnell-eintragen)). **Heute eintragen** in der Übersicht öffnet den heutigen Tag.
 
 ![Karte „Heute“ ohne Stempeluhr mit dem Knopf „Heute eintragen“](bilder/stempeluhr-heute-eintragen.jpg)
@@ -313,7 +314,7 @@ Beispiele (mit 30 Minuten Pause):
 | wie eben, mit „Über 10 Stunden freigegeben“ | 0 | 10:30 |
 | Büro 06:00–21:00, ohne Freigabe | 4:30 (1:00 nach 20:00, 3:30 über 10:00 Std.) | 10:00 |
 
-Die Uhr zeigt dir vorher, wann es so weit ist: „10-Stunden-Grenze um 16:30“ bei Kommen 06:00. Bei einer anderen Tagesgrenze heißt es zum Beispiel „9-Stunden-Grenze“ (siehe [Stempeluhr](#stempeluhr)).
+Die Uhr zeigt dir vorher, wann es so weit ist: „10-Stunden-Grenze um 16:30“ bei Kommen 06:00. Bei einer anderen Tagesgrenze heißt es etwa „9-Stunden-Grenze“ oder „Tagesgrenze 9:15 h“; ist die Tagesgrenze abgeschaltet, steht keine Zeile (siehe [Stempeluhr](#stempeluhr)).
 
 ## Gleitzeit-Konto und Freizeitkonto
 

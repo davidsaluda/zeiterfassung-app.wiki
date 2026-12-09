@@ -107,13 +107,15 @@ Das Sync-Passwort ist auf Android dasselbe wie das Passwort der Sicherung. Welch
 
 ## Neue Version installieren
 
+Die App aktualisiert sich selbst, wenn du ihr einmal „Unbekannte Apps installieren“ erlaubst (fehlt die Erlaubnis, zeigt sie einen Hinweis mit **Einstellung öffnen**). Ab Android 12 installiert sie eine geprüfte neue Version danach beim nächsten Start ohne Rückfrage; Android 7 bis 11 zeigt bei jedem Update einen Dialog. Einzelheiten unter [Neue Version installieren](Bedienung-Daten-und-Sync#neue-version-installieren-windows-und-android). Von Hand installierst du nur das erste Update von 20261206.2055 oder älter oder wenn „Updates automatisch installieren“ aus ist:
+
 1. Die neue `Zeiterfassung-Android.apk` aus den [Releases](https://github.com/davidsaluda/zeiterfassung-app/releases/latest) laden.
 2. Datei öffnen und **Installieren** tippen. Die neue Version ersetzt die alte. Nicht vorher deinstallieren, sonst sind die Daten weg.
 3. Die Daten bleiben.
 
 Synchronisierst du, bring alle Geräte auf dieselbe Version.
 
-**Hinweis auf neue Versionen:** Die App fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version. Gibt es eine neuere, steht es unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Android.apk` im Browser; installieren wie oben. Die App lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse deines Geräts, sonst nichts von dir. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Alle 30 Tage nach einer neuen Version fragen“.
+**Hinweis auf neue Versionen:** Die App fragt bei GitHub nach der Nummer der neuesten Version: täglich, solange „Updates automatisch installieren“ an ist, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut). Installiert sie nicht selbst, steht die neue Version unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Android.apk` im Browser; installieren wie oben. GitHub sieht dabei die IP-Adresse deines Geräts, sonst nichts von dir. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“.
 
 ![Handy: Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit Schalter](bilder/handy-einstellungen-neue-version.jpg)
 
@@ -131,7 +133,7 @@ Die Android-App kann ich nicht auf echten Geräten testen, nur im Emulator. Fehl
 
 **Die Installation wird blockiert.** Android erlaubt Apps aus Dateien erst nach Zustimmung. In der Meldung **Einstellungen** tippen und für den Browser oder die Dateien-App „Apps installieren“ erlauben. Dann die APK erneut öffnen.
 
-**Das Update lässt sich nicht installieren.** Installiere nur APKs aus den [Releases](https://github.com/davidsaluda/zeiterfassung-app/releases/latest). Eine APK mit anderer Signatur nimmt Android nicht als Update an.
+**Das Update lässt sich nicht installieren.** Installiere nur APKs aus den [Releases](https://github.com/davidsaluda/zeiterfassung-app/releases/latest). Eine APK mit anderer Signatur nimmt Android nicht als Update an. Das Selbst-Update prüft das vorher und meldet dann „Android hat die Installation abgelehnt.“
 
 **Neues Handy oder App neu installiert.** Denselben Ordner wählen, das alte Passwort festlegen, **Aus Sicherung wiederherstellen**. Oder per Synchronisieren die Daten holen (**Ja, Daten holen** beim ersten Start).
 

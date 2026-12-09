@@ -118,6 +118,17 @@ Sonderurlaub und Unbezahlter Urlaub unterscheiden sich so:
 - **Sonderurlaub** ist eine Art für einen Tag, zum Beispiel für Sonderurlaub mit Bezügen. Du trägst ihn je Tag ein oder planst mehrere Tage auf einmal mit [Urlaub planen](#urlaub-planen). Der Tag gilt als erfüllt wie Urlaub, vom Erholungsurlaub geht nichts ab, er hat einen eigenen Zähler auf der Seite **Sondertage**.
 - **Unbezahlter Urlaub (0 Std.)** ist für einen längeren Zeitraum ohne Bezüge, als Abschnitt unter **Einstellungen → Arbeitszeit und Regeln**, Karte **Arbeitszeit-Abschnitte** (siehe [Teilzeit und Abschnitte](Bedienung-Einstellungen#teilzeit-und-abschnitte)). In diesem Zeitraum ist das Soll 0. Früher hieß diese Art „Sonderurlaub o. Bezüge (0 Std.)“, es ist dieselbe Art mit neuem Namen.
 
+## Dienstbefreiung
+
+**Tag → Mehr** (ganzer Tag) oder **Tag → Zeiten**, Feld **Dienstbefreiung** (stundenweise)
+
+Dienstbefreiung ist eine eigene Art für Zeit, in der du vom Dienst befreit bist, ohne dass Urlaub abgeht.
+
+- **Ganzer Tag:** Wähle am Tag unter **Mehr** die Art **Dienstbefreiung**. Der Tag gilt als erfüllt wie Sonderurlaub. Das geht nur an Arbeitstagen.
+- **Stundenweise**, zum Beispiel für einen Arzttermin: Trage die Stunden bei den Zeiten des Tages im Feld **Dienstbefreiung** ein. Sie zählen für Ist und Gleitzeit wie gearbeitet, aber nicht in die Homeoffice-Quote. Gezählt wird höchstens so viel, wie bis zum Tagessoll noch fehlt. Für Pause, Kappzeit und Tagesgrenze zählen die Stunden nicht.
+
+Dienstbefreiung geht weder vom Gleitzeit-Konto noch vom Freizeitkonto ab. Es gibt kein Limit. Tage und Stunden stehen auf der Seite **Sondertage** in der Karte **Dienstbefreiung** (auch mit 0), im Monatsnachweis und in den Exporten. Dienstbefreiung ist ein eigenes Modul wie Sonderurlaub und Kind krank, ab Werk an; unter **Einstellungen → Module** schaltest du es ab, dann verschwinden Art, Feld und Karte, gespeicherte Tage zählen weiter. „Daten prüfen“ meldet eine Dienstbefreiung an einem freien Tag.
+
 ## Urlaub planen
 
 Tage, die noch kommen, trägst du in einem Zug ein: Erholungsurlaub, Gleittage, Angesparten Urlaub, Familientage oder Sonderurlaub (nur Arten, deren Modul an ist).
@@ -237,4 +248,3 @@ Das Ansparen des Resturlaubs steht nicht mehr hier, es geschieht am 30.06. (sieh
 
 - Jeder Schritt erscheint nur, wenn sein Modul an ist. Die Homeoffice-Übersicht gibt es nur, wenn du Homeoffice nutzt.
 - Erledigte Schritte merkt sich die App auch auf deinen anderen Geräten. **Ausblenden** schließt die Karte. Ab dem 1. Februar ist sie weg.
-- Änderst du nach dem Ansparen am 30.06. noch das alte Jahr, fragt [Zu tun](Bedienung-Zu-tun), ob der Übertrag noch stimmt.

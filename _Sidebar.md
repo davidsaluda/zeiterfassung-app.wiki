@@ -1,6 +1,7 @@
 **[Zeiterfassung](Home)**
 
 **Neuigkeiten**
+- [Version 20261209.2010](Neu-in-20261209.2010)
 - [Version 20261206.2055](Neu-in-20261206.2055)
 - [Version 20261206.1600](Neu-in-20261206.1600)
 - [Alle Versionen](Neuigkeiten)

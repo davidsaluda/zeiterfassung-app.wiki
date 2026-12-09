@@ -36,7 +36,7 @@ Unter **Daten → Sicherung** wählst du bei „Wiederherstellen“ die Sicherun
 
 ## Wie bekomme ich eine neue Version?
 
-Die Windows- und die Android-App fragen alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der neuesten Version und melden sie in „Zu tun“ mit „Jetzt aktualisieren“, installieren musst du sie selbst. Die Web-App holt neue Versionen von ihrer eigenen Adresse: Oben steht dann „Neue Version bereit“, und „Neu laden“ holt sie, vorher geht nichts verloren. Alle Versionen: [Neuigkeiten](Neuigkeiten).
+Die Windows- und die Android-App laden eine neuere Version selbst und installieren sie beim nächsten Start (ab Werk an, abschaltbar unter Einstellungen → Geräte und Anmeldung). Sie fragen dafür täglich, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub. Android braucht einmal die Erlaubnis „Unbekannte Apps installieren“; ab Android 12 läuft das Update danach ohne Rückfrage, Android 7 bis 11 fragt jedes Mal. Das erste Update von 20261206.2055 oder älter machst du einmal von Hand ([so geht es](Bedienung-Daten-und-Sync#neue-version-installieren-windows-und-android)). Die Web-App holt neue Versionen von ihrer eigenen Adresse: Oben steht dann „Neue Version bereit“, und „Neu laden“ holt sie, vorher geht nichts verloren. Alle Versionen: [Neuigkeiten](Neuigkeiten).
 
 ## Wie lösche ich alle meine Daten?
 
