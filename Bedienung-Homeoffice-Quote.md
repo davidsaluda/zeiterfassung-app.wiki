@@ -4,30 +4,31 @@
 
 Was für dich gilt, stellst du hier ein:
 
-**Einstellungen → Arbeitszeit und Regeln**, Feld **Homeoffice**
+**Einstellungen → Arbeitszeit und Regeln**, Gruppe **Homeoffice**, Feld **Homeoffice**
 
 - **Mit Grenze:** Die App rechnet die Quote, zeigt die Grenze am Ring, zeigt die Quote-Ampeln für Monat und Jahr und zeigt den HO-Spielraum.
 - **Ohne Grenze:** Du trägst Homeoffice und Büro ein, die Quote steht nur zur Info da. Keine Warnungen, kein Spielraum.
 
-![Arbeitszeit und Regeln: Feld „Homeoffice“ auf „Ohne Grenze“, Feld HO-Grenze ausgeblendet](bilder/homeoffice-modus.jpg)
+![Arbeitszeit und Regeln: Feld „Homeoffice“ auf „ohne Grenze“, Feld HO-Grenze ausgeblendet](bilder/homeoffice-modus.jpg)
 
 - **Kein Homeoffice:** Nur ein Zeitfeld (Büro). Quote, Spielraum und Homeoffice-Übersicht sind ausgeblendet. Der Bereich Homeoffice heißt dann „Jahr“.
 - **Nur Homeoffice:** Nur ein Zeitfeld (Homeoffice), keine Quote und kein Spielraum. Die Homeoffice-Übersicht bleibt.
 
-Ab Werk gilt der Modus deiner Vorlage vom ersten Start: „Mit Grenze“ bei „Mit Homeoffice-Grenze“ und „Büro + Homeoffice“, „Ohne Grenze“ bei „Nur Zeiterfassung“. 100 % im Feld für die Grenze stellt auch auf „Ohne Grenze“, 0 % auf „Kein Homeoffice“.
+Ab Werk gilt der Modus deiner Vorlage vom ersten Start: „mit Grenze“ bei „Mit Homeoffice-Grenze“ und „Büro + Homeoffice“, „ohne Grenze“ bei „Nur Zeiterfassung“. 100 % im Feld für die Grenze stellt auch auf „ohne Grenze“, 0 % auf „kein Homeoffice“.
 
 Wie jede Regel gilt die Änderung ab heute, ab einem Datum oder rückwirkend (siehe [Ab wann Regeln gelten](Bedienung-Einstellungen#ab-wann-regeln-gelten)). Schon eingetragene Zeiten bleiben erhalten.
 
 ## So rechnet die App die Quote
 
 - **Quote** = Homeoffice-Zeit geteilt durch die ganze Arbeitszeit (Homeoffice plus Büro), minutengenau.
-- Die **Grenze** liegt ab Werk bei 80 %, änderbar unter **Einstellungen → Arbeitszeit und Regeln** („HO-Grenze“).
-- Genau auf der Grenze ist erlaubt. Rot am Ring wird es erst darüber. Der Pfeil am Ring zeigt die Grenze.
+- Die **Grenze** liegt ab Werk bei 80 %, änderbar unter **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Homeoffice** („HO-Grenze“).
+- Genau auf der Grenze ist erlaubt. Hat der Zeitraum eine [Quote-Ampel](#quote-ampel), hat der Ring ihre Farbe (grün, gelb oder rot); sonst wird er erst über der Grenze rot. Der Pfeil am Ring zeigt die Grenze.
 
-![Kachel des Monats mit rotem Ring und Quote-Ampel](bilder/quote-ueber-grenze.jpg)
+![Karte „Quote November“ mit 100 % Homeoffice: Der Ring hat die Farbe der Ampel (gelb)](bilder/quote-ueber-grenze.jpg)
 
 - Ein Tag mit Homeoffice und Büro zählt als **Büro-Tag**.
 - **Krank im Dienst:** Die geleistete Zeit zählt als Homeoffice oder Büro und in die Quote. Die fehlende Zeit bis zum Tagessoll füllt die App als „Krank im Dienst“ auf. Sie zählt für Soll, Ist und Gleitzeit, aber nicht in die Quote.
+- **Dienstbefreiung stundenweise:** Die Stunden zählen für Soll, Ist und Gleitzeit, aber weder als Homeoffice noch als Büro und nicht in die Quote (siehe [Dienstbefreiung](Bedienung-Urlaub#dienstbefreiung)).
 - Mitten im Jahr angefangen? Dann rechnet die Quote im ersten Jahr deine Startwerte mit ein (siehe [Mitten im Jahr anfangen](Bedienung-Erste-Schritte#mitten-im-jahr-anfangen)).
 
 Die Quote steht auf der Übersicht (Monat und Jahr), im Monat und auf der Seite [Jahr](#jahresrückblick).
@@ -39,9 +40,9 @@ Es gibt zwei Ampeln:
 - Die **Quote-Ampel Monat** zeigt, wie viel Büro-Zeit du bis Monatsende noch brauchst, damit die Quote des Monats nicht über der Grenze liegt.
 - Die **Quote-Ampel Jahr** zeigt dasselbe bis 31.12. für die Quote des Jahres.
 
-Jede Ampel steht direkt über ihrem Ring: auf der Übersicht (am Computer in zwei Spalten: links Quote-Ampel Monat über der Quote im Monat, rechts Quote-Ampel Jahr über der Quote im Jahr; am Handy alle vier untereinander), auf der Seite **Monat** und auf der Seite **Jahr**. Es gibt sie nur im Modus „Mit Grenze“ und nur für den laufenden oder einen künftigen Zeitraum, ein vergangener Monat oder ein vergangenes Jahr hat keine Ampel. Auf der Übersicht blendest du jede einzeln ein und aus (unter [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen): „Quote-Ampel Monat“ und „Quote-Ampel Jahr“).
+Jede Ampel steht neben ihrem Ring, unter dem Titel der Karte: auf der Übersicht in den Karten **Quote Monat** und **Quote Jahr** (am Computer links Monat, rechts Jahr; am Handy untereinander), auf der Seite **Monat** in der Karte **Monatsübersicht** und auf der Seite **Jahr**. Es gibt sie nur im Modus „mit Grenze“ und nur für den laufenden oder einen künftigen Zeitraum, ein vergangener Monat oder ein vergangenes Jahr hat keine Ampel. Auf der Übersicht blendest du jede Karte einzeln ein und aus (unter [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen): „Quote Monat“ und „Quote Jahr“).
 
-![Übersicht am Computer: links Quote-Ampel Monat über der Quote im Monat, rechts Quote-Ampel Jahr über der Quote im Jahr](bilder/quote-ampeln.jpg)
+![Übersicht am Computer: links die Karte „Quote November“, rechts „Quote 2026“, je Ring mit Ampel daneben](bilder/quote-ampeln.jpg)
 
 - **Grün, „Im Rahmen“:** Du brauchst keine Büro-Zeit mehr.
 - **Gelb, „Büro-Zeit nötig“:** Es ist noch Büro-Zeit nötig, damit die Quote am Ende des Zeitraums nicht über der Grenze liegt. Die App nennt die Stunden, die bis dahin noch im Büro nötig sind („Bis Monatsende noch 6:00 Std. im Büro nötig“). Mit dieser Büro-Zeit ist die Grenze noch zu halten.
@@ -57,7 +58,7 @@ Die frühere Warnkarte „Jahres-Prognose über … %“ auf der Übersicht gibt
 
 ![Karten „Monat“ und „Jahr“ im HO-Spielraum, oben je mit Ring](bilder/ho-spielraum.jpg)
 
-Der Spielraum zeigt, wie viel Homeoffice-Zeit du noch dazunehmen kannst, ohne über die Grenze zu kommen, wenn du an den restlichen Tagen wie geplant (Soll) arbeitest. Es gibt ihn nur im Modus „Mit Grenze“.
+Der Spielraum zeigt, wie viel Homeoffice-Zeit du noch dazunehmen kannst, ohne über die Grenze zu kommen, wenn du an den restlichen Tagen wie geplant (Soll) arbeitest. Es gibt ihn nur im Modus „mit Grenze“.
 
 Oben in der Karte für den Monat und in der Karte für das Jahr (Titel zum Beispiel **Jahr 2026**) zeigt ein Ring die Quote bis heute, mit der Grenze als Marke, wie auf der Übersicht. Über der Grenze ist der Ring rot. Neben dem Ring steht **Gearbeitet**: die Zeit im Homeoffice und im Büro, also die Basis der Quote.
 
@@ -72,7 +73,7 @@ Dazu gibt es die **Jahres-Prognose**:
 
 Im Monat zeigt ein Kasten **Prognose** oben das Etikett, darunter je Zeile eine Aussage, zum Beispiel „Bei diesem Tempo“. Die Jahres-Prognose steht dort eingeklappt, ein Tipp auf **Jahres-Prognose** klappt sie auf (ohne weiteres Etikett „Jahr“). Im HO-Spielraum trägt der Kasten oben das Etikett mit dem Jahr.
 
-Droht die Quote im Monat über die Grenze, sagt dir das auch [Zu tun](Bedienung-Zu-tun) und nennt die nötigen Büro-Tage.
+Droht die Quote im Monat über die Grenze, sagt dir das auch [Zu tun](Bedienung-Zu-tun) und nennt die nötigen Büro-Tage, außer die Karte **Quote Monat** der Übersicht warnt schon.
 
 ## Homeoffice-Übersicht
 
@@ -83,7 +84,7 @@ Droht die Quote im Monat über die Grenze, sagt dir das auch [Zu tun](Bedienung-
 Pro Jahr stehen dort:
 
 - immer die Quote, die Stunden im Homeoffice und im Büro, die reinen Homeoffice-Tage und die Büro-Tage
-- die Abwesenheiten (Erholungsurlaub, Angesparter Urlaub, Gleittage, Sonderurlaub, Kranktage, Kind krank, Krank im Dienst, Tage in Elternzeit) nur, wenn es sie im Jahr gibt und ihr Modul an ist. Trifft keine zu, fehlt die Karte „Abwesenheit“ ganz.
+- die Abwesenheiten (Erholungsurlaub, Angesparter Urlaub, Gleittage, Sonderurlaub, Kranktage, Kind krank, Dienstbefreiung ganztags und stundenweise, Krank im Dienst, Tage in Elternzeit) nur, wenn es sie im Jahr gibt und ihr Modul an ist. Trifft keine zu, fehlt die Karte „Abwesenheit“ ganz.
 - die Kranktage zusätzlich einzeln mit Attest-Datum, die Elternzeit als Zeitraum. Ohne Zeitraum fehlt die Karte.
 - darunter „davon vor Beginn der Erfassung“, nur wenn es solche Kranktage (Startwert) gibt
 - bei den Startwerten die Stunden immer, die Tage nur, wenn sie über 0 liegen
@@ -102,9 +103,9 @@ Die Übersicht ist für die Steuererklärung gedacht. Du bekommst sie als PDF un
 
 Die Seite zeigt dein ganzes Jahr auf einen Blick:
 
-1. **Oben** die Karte **Jahr 2026 – Ist** (mit dem gezeigten Jahr). Im laufenden oder einem künftigen Jahr steht über dem Ring die [Ampel Jahr](#quote-ampel). Darunter der Ring der Jahres-Quote, den Stunden im Homeoffice und im Büro und der Ist-Zeit des Jahres. Gibt es Tage „Krank im Dienst“, steht darunter „davon Krank im Dienst aufgefüllt“ mit der aufgefüllten Zeit; die Seite Monat zeigt das genauso. Darunter die Tage im Homeoffice, die Tage im Büro, Urlaub und Krank.
+1. **Oben** die Karte **Jahr 2026 – Ist** (mit dem gezeigten Jahr). Darin links der Ring der Jahres-Quote, daneben „2026 gesamt“ mit der [Ampel Jahr](#quote-ampel) (nur im laufenden oder einem künftigen Jahr), den Stunden im Homeoffice und im Büro und der Ist-Zeit des Jahres. Am Handy steht die Ampel Jahr oben in der Karte, über dem Ring. Gibt es Tage „Krank im Dienst“, steht darunter „davon Krank im Dienst aufgefüllt“ mit der aufgefüllten Zeit; die Seite Monat zeigt das genauso. Darunter die Tage im Homeoffice, die Tage im Büro, Urlaub und Krank.
 
-   ![Karte „Jahr 2026 – Ist“ am Handy: Ampel Jahr über dem Ring](bilder/jahr-ampel.jpg)
+   ![Karte „Jahr 2026 – Ist“ am Handy: Ampel Jahr oben, darunter Ring und „2026 gesamt“](bilder/jahr-ampel.jpg)
 
 ![Jahreskarte am Handy: Ring, Summen und schmale Säulen](bilder/handy-jahr.jpg)
 

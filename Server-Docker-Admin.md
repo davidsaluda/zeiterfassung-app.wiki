@@ -15,7 +15,7 @@ Jede Zeile zeigt Anzeigename und Benutzername, dazu „Admin“, „gesperrt“,
 | **Sperren** / **Entsperren** | Gesperrt kann sich die Person nicht anmelden. Ihr Dienst stoppt, alle Sitzungen enden, ihre Geräte werden gelöscht. **Entsperren** startet den Dienst wieder. Die Geräte meldet die Person danach neu an. |
 | **Passwort zurücksetzen** | Du bekommst einen **Einmal-Code** (siehe unten). Alle Sitzungen und Geräte der Person werden abgemeldet. |
 | **Zum Admin machen** / **Admin-Recht nehmen** | Admin-Recht geben oder nehmen. |
-| **Löschen** | Der Dienst der Person stoppt sofort. Ihre Daten kommen in den **Papierkorb**, sie sind nicht weg. |
+| **Löschen** | Nach der Rückfrage „\<Name\> löschen? …“ mit **Zugang löschen** stoppt der Dienst der Person sofort. Ihre Daten liegen danach unter **Gelöschte Personen**, sie sind nicht weg. |
 
 ### Passwort zurücksetzen mit Einmal-Code
 
@@ -25,11 +25,11 @@ Jede Zeile zeigt Anzeigename und Benutzername, dazu „Admin“, „gesperrt“,
    ![Einmal-Code nach „Passwort zurücksetzen“](bilder/nas-einmal-code.jpg)
 
 3. Den Code der Person geben, am besten persönlich.
-4. Die Person wählt auf der Anmeldeseite ihren Namen und drückt **Anmelden**, ohne Passwort. Es erscheint das Formular. Dort trägt sie bei „Einmal-Code (bekommst du vom Admin)“ den Code ein, legt bei „Passwort (mindestens 8 Zeichen)“ und „Passwort wiederholen“ ein neues Passwort fest und wählt **Passwort festlegen und anmelden**.
+4. Die Person wählt auf der Anmeldeseite ihren Namen, trägt den Einmal-Code in das Feld **Passwort** ein („Noch kein Passwort? Dann hier den Einmal-Code eingeben.“) und wählt **Anmelden**. Es erscheint „Für \<Name\> ist noch kein Passwort festgelegt. Bitte jetzt eines festlegen.“ Dort legt sie bei „Passwort (mindestens 8 Zeichen)“ und „Passwort wiederholen“ ein neues Passwort fest und wählt **Passwort festlegen und anmelden**.
 
    ![Anmeldeseite: Passwort mit Einmal-Code festlegen](bilder/nas-passwort-mit-code.jpg)
 
-Ohne den Code geht es nicht. Falsche Codes zählen als Fehlversuche. Ist der Code verloren, setzt du noch einmal zurück: Der neue Code macht den alten ungültig.
+Ohne den Code geht es nicht. Der Code gilt 72 Stunden. Ein falscher Code meldet „Das Passwort stimmt nicht.“ und zählt als Fehlversuch. Ist der Code verloren oder abgelaufen, setzt du noch einmal zurück: Der neue Code macht den alten ungültig.
 
 ### „Neu anlegen“ freigeben oder sperren
 
@@ -41,14 +41,14 @@ Ohne den Code geht es nicht. Falsche Codes zählen als Fehlversuche. Ist der Cod
 - Gibt es noch keine Person, ist es immer offen.
 - Ab Werk ist es nach dem ersten Admin gesperrt, änderbar mit **Freigeben**.
 
-## Papierkorb
+## Gelöschte Personen
 
-Unter der Liste der Personen. Jeder Eintrag zeigt Datum, Uhrzeit und Größe. Ist nichts drin, steht dort „Der Papierkorb ist leer.“
+Unter der Liste der Personen, Überschrift „Gelöschte Personen“ (der Papierkorb des Servers). Jeder Eintrag zeigt Datum, Uhrzeit und Größe. Ist nichts drin, steht dort „Keine gelöschten Personen.“
 
 - **Wiederherstellen:** Erst bei **Benutzername beim Wiederherstellen** einen neuen Benutzernamen eintragen, dann **Wiederherstellen** wählen. Der Eintrag wird als neue Person hergestellt. Du bekommst einen Einmal-Code für ihr erstes Passwort, wie oben.
 - **Endgültig löschen:** löscht den Eintrag nach einer Rückfrage für immer. Das lässt sich nicht rückgängig machen.
 
-  ![Papierkorb: Rückfrage vor dem endgültigen Löschen](bilder/nas-papierkorb-endgueltig-loeschen.jpg)
+  ![Gelöschte Personen: Rückfrage vor dem endgültigen Löschen](bilder/nas-papierkorb-endgueltig-loeschen.jpg)
 
 Übernommene alte Datenordner bleiben, wo sie sind. Dann sagt die Meldung „Daten bleiben in“ mit dem Namen des Ordners.
 
@@ -90,5 +90,5 @@ Dann hilft nur das Terminal des Servers (Synology: per SSH). Die Befehle laufen 
    docker exec -it zeiterfassung python /anmeldedienst/anmeldedienst.py passwort-setzen <id>
    ```
 
-4. Den Container neu starten, damit die Aufhebung der Sperre wirkt (`docker restart zeiterfassung`, oder Projekt neu starten). `passwort-setzen` gilt dagegen sofort.
+4. Den Container neu starten, damit Admin-Recht und Aufhebung der Sperre wirken (`docker restart zeiterfassung`, oder Projekt neu starten). `passwort-setzen` gilt dagegen sofort.
 5. Danach im Browser anmelden.

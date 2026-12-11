@@ -31,13 +31,15 @@ Auf derselben Seite stehen auch:
 
 - **Kacheln anpassen:** welche Karten die Übersicht zeigt und in welcher Folge (siehe [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
 
-![Karte „Kacheln anpassen“ mit Schalter und Pfeilen je Karte](bilder/einstellungen-uebersicht-anordnen.jpg)
+![Karte „Kacheln anpassen“ am Rechner: Griff zum Ziehen und Schalter je Karte, Knopf „Standard“](bilder/einstellungen-uebersicht-anordnen.jpg)
 
 - **Zeitformat** (siehe [Zeitformat](#zeitformat)).
 - **Neu in dieser Version:** Schalter „Nach einem Update zeigen“ (ab Werk an, gilt nur auf diesem Gerät). Nach einem Update zeigt die App einmal einen kurzen Hinweis mit dem Link auf die [Neuigkeiten](Neuigkeiten). Der Link **Neuigkeiten im Wiki** steht auch in der Karte (siehe [Neu in dieser Version](Bedienung-Erste-Schritte#neu-in-dieser-version)).
 - **Rückfrage:** „Vor dem Abmelden fragen“ (am Server) oder „Vor dem Beenden fragen“ (Windows). Ab Werk an, gilt nur auf diesem Gerät.
 
 ![Karte „Rückfrage“ mit dem Schalter „Vor dem Abmelden fragen“](bilder/einstellungen-rueckfrage.jpg)
+
+- **Tastenkürzel:** Kommen (K), Gehen (G), Pause oder Weiter (P) und Übersicht (?) an oder aus. Gilt nur auf diesem Gerät (siehe [Bedienung mit der Tastatur](Bedienung-Erste-Schritte#bedienung-mit-der-tastatur)).
 
 - **Browser für das Fenster der App** (nur Windows und nur, wenn die App kein eigenes Fenster öffnen kann): Microsoft Edge, Google Chrome, Firefox (je nachdem, was installiert ist) oder Standardbrowser (als Tab). Die Wahl gilt ab dem nächsten Start.
 
@@ -62,7 +64,7 @@ Gerechnet wird immer in Minuten. Die Kommazahl rundet kaufmännisch auf zwei Ste
 
 **Einstellungen → Arbeitszeit und Regeln**
 
-![Karte „Regeln“, oberer Teil mit Titel und Wahl des Homeoffice-Modus](bilder/einstellungen-arbeitszeit.jpg)
+![Einstellungen → Arbeitszeit und Regeln: Gruppen Arbeitszeit, Homeoffice, Urlaub und Gleittage, Kappung der Gleitzeit, Pause und Kappzeit, Hinweise](bilder/einstellungen-arbeitszeit.jpg)
 
 Hier stehen deine Regeln. Oben auf der Seite steht eine Jahr-Leiste (‹ 2026 ›). Dienstverhältnis, Kind krank, Feiertage und Übernahme folgen dem gewählten Jahr; ab dem 1. November kannst du das Folgejahr wählen. Dann steht ein Hinweis, dass deine Eingaben ab 1.1. dieses Jahres gelten (siehe [Folgejahr ab 1. November](Bedienung-Urlaub#folgejahr-ab-1-november)). Die Werte ab Werk:
 
@@ -72,6 +74,9 @@ Hier stehen deine Regeln. Oben auf der Seite steht eine Jahr-Leiste (‹ 2026 �
 | Wochenstunden | 40 |
 | Arbeitstage | Mo bis Fr |
 | Pausenregel | über 06:00 Std. 00:30 Pause |
+| Regelarbeitszeit | an, 06:00 bis 20:00 (Zeit davor und danach ist Kappzeit) |
+| Tagesgrenze (Stunden netto) | an, 10:00 |
+| Nach der Regelarbeitszeit an Gehen erinnern | an (nur mit dem Modul Stempeluhr) |
 | Homeoffice | nach deiner Vorlage (siehe [Homeoffice-Modus](Bedienung-Homeoffice-Quote#homeoffice-modus)), Grenze 80 % |
 | Urlaubstage pro Jahr | 30 |
 | Zusatzurlaub | keiner (siehe [Zusatzurlaub](Bedienung-Urlaub#zusatzurlaub-z-b-bei-schwerbehinderung)) |
@@ -85,13 +90,17 @@ Hier stehen deine Regeln. Oben auf der Seite steht eine Jahr-Leiste (‹ 2026 �
 | Hinweis ab Plus / ab Minus (Stunden) | 40 / 40 (0 bis 999; 0 heißt: kein Hinweis für diese Richtung) |
 | Kappung der Gleitzeit | „Dienstverhältnis“ (an bei Beamte Bayern, sonst aus), Stichtag 30.09., Grenze 50:00, erste Kappung 2027 (siehe [Kappung: Wann verfällt Gleitzeit?](Bedienung-Zeiten-und-Stempeluhr#kappung-wann-verfällt-gleitzeit)) |
 
+Die Karte **Regeln** ist in eingeklappte Gruppen geteilt, jede mit ihren Werten in der Kopfzeile: **Arbeitszeit**, **Homeoffice**, **Urlaub und Gleittage**, **Kappung der Gleitzeit** (nur mit dem Modul Gleitzeit-Konto), **Pause und Kappzeit** und **Hinweise** (nur mit dem Modul Zu tun).
+
 So änderst du eine Regel in der Karte **Regeln**:
 
-1. Den Wert ändern.
+1. Die Gruppe aufklappen und den Wert ändern.
 2. Unter „Wann soll die Änderung gelten?“ wählen, ab wann er gilt (siehe [Ab wann Regeln gelten](#ab-wann-regeln-gelten)).
-3. **Regeln speichern**.
+3. In der Leiste „Ungespeicherte Änderungen“, die nach der ersten Änderung erscheint, **Regeln speichern** tippen.
 
-Die HO-Grenze und die Höchstzahlen gelten für das Jahr, in dem du sie änderst, und für die folgenden. Die Karte **Regeln** hat ihren eigenen Knopf **Regeln speichern**. Darin stehen auch die Kappung der Gleitzeit und, unter der Überschrift **Zu tun** (nur mit dem Modul Zu tun), die Erinnerung an die Sicherung und die Gleitzeit-Grenzen. Vier Teile sind eigene Karten mit eigenem Speichern. Auf sie wirkt die Wahl „Wann soll die Änderung gelten?“ nicht, und ein Fehler beim Speichern steht gleich am Feld:
+**Voreinstellung laden** trägt die Werte der Voreinstellung in die Felder ein. Gespeichert wird erst mit **Regeln speichern**.
+
+Die HO-Grenze und die Höchstzahlen gelten für das Jahr, in dem du sie änderst, und für die folgenden. Die Karte **Regeln** hat ihren eigenen Knopf **Regeln speichern**. Darin stehen auch die Kappung der Gleitzeit und, in der Gruppe **Hinweise** (nur mit dem Modul Zu tun), die Erinnerung an die Sicherung und die Gleitzeit-Grenzen. Vier Teile sind eigene Karten mit eigenem Speichern. Auf sie wirkt die Wahl „Wann soll die Änderung gelten?“ nicht, und ein Fehler beim Speichern steht gleich am Feld:
 
 - **Dienstverhältnis**: „Angestellte und andere“, „Beamte Bayern“ oder „Eigene Frist“. Nur bei „Eigene Frist“ erscheinen das Feld für die Frist des Resturlaubs (TT.MM. im Folgejahr) und, mit dem Modul „Angesparter Urlaub“, der Schalter „Rest nach der Frist ansparen“. Knopf **Dienstverhältnis ab 2026 speichern** (mit dem gewählten Jahr); das gilt ab dem 1.1. des gewählten Jahres.
 
@@ -116,9 +125,9 @@ Eine geänderte Regel gilt ab Werk **ab heute**: Vergangene Tage, Gleitzeit-Kont
 
 Die Liste **Gültigkeit der Regeln** zeigt, was ab wann gilt. Löschst du eine Zeile, gilt wieder die Regel davor.
 
-![„Wann soll die Änderung gelten?“ mit „Ab diesem Datum“ gewählt, darunter die Liste „Gültigkeit der Regeln“](bilder/einstellungen-regeln-ab-datum.jpg)
+![„Wann soll die Änderung gelten?“ mit „Ab diesem Datum“ gewählt (01.01.2027)](bilder/einstellungen-regeln-ab-datum.jpg)
 
-Bei „Rückwirkend“ oder einem Datum in der Vergangenheit ändern sich Soll und Feiertage auch für vergangene Tage. Trage danach den Gleitzeit-Stand neu ein (siehe [Gleitzeit-Stand plötzlich anders](#gleitzeit-stand-plötzlich-anders)).
+Bei „Rückwirkend“ oder einem Datum in der Vergangenheit ändern sich Soll und Feiertage auch für vergangene Tage. Dann fragt die App vor dem Speichern nach. Sie nennt, an wie vielen Tagen bis heute sich die Gleitzeit ändert und um wie viel sich das Gleitzeit-Konto ändert. **Regeln rückwirkend speichern** bestätigt. Gespeicherte Zeiten bleiben, wie sie sind. Trage danach den Gleitzeit-Stand neu ein (siehe [Gleitzeit-Stand plötzlich anders](#gleitzeit-stand-plötzlich-anders)).
 
 ## Teilzeit und Abschnitte
 
@@ -158,29 +167,31 @@ Bei Weg 3 brauchen alle gewählten Tage Stunden, höchstens 10 je Tag und 60 je 
 |---|---|---|
 | **Nur Zeiterfassung** | ohne Homeoffice-Grenze, ohne Spielraum, Familientage und Angesparten Urlaub | zur Wahl |
 | **Mit Homeoffice-Grenze** | mit Quote und Spielraum, ohne Familientage und Angesparten Urlaub | zur Wahl |
-| **Büro + Homeoffice** | Blau, dunkel; Bayern mit Faschingsdienstag, Heiligabend und Silvester, alle Module an | zur Wahl |
-| **Nur Büro** | Blau, dunkel; 40,5 Stunden, 28 Urlaubstage, kein Homeoffice, weniger Seiten | ausgeblendet |
-| **Nur Homeoffice** | Blau, dunkel; ohne Büro-Tage, ohne HO-Spielraum, Gleittage, Familientage und Freizeitkonto | ausgeblendet |
+| **Büro + Homeoffice** | Blau, Hell oder Dunkel wie das Gerät; Bayern mit Faschingsdienstag, Heiligabend und Silvester, alle Module an | zur Wahl |
+| **Nur Büro** | Blau, Hell oder Dunkel wie das Gerät; 40,5 Stunden, 28 Urlaubstage, kein Homeoffice, weniger Seiten | ausgeblendet |
+| **Nur Homeoffice** | Blau, Hell oder Dunkel wie das Gerät; ohne Büro-Tage, ohne HO-Spielraum, Gleittage, Familientage und Freizeitkonto | ausgeblendet |
 
 - Mit dem Schalter in jeder Zeile blendest du ein Profil aus der Auswahl aus oder ein. Das gilt für dieses Gerät, schon angewendete Regeln bleiben.
 
-![Vorbelegung (Profile): mehrere Profile, eines mit dem Schalter ausgeblendet, ohne Knöpfe](bilder/einstellungen-profil-ausgeblendet.jpg)
+![Vorbelegung (Profile): ausgeblendete Profile ohne Knöpfe, mit dem Schalter in der Zeile](bilder/einstellungen-profil-ausgeblendet.jpg)
 
 - **Eigenes Profil:** Deine Regeln speicherst du als eigenes Profil. Eigene Profile kommen beim Synchronisieren auf deine anderen Geräte, auch das Löschen.
 - **Datei** lädt ein Profil herunter. **Profil aus Datei übernehmen** legt es als eigenes Profil an, zum Beispiel von einer Kollegin.
-- **Arbeitszeit-Vorlagen sind keine Profile:** Die Knöpfe Vollzeit 40 h, Vollzeit 40,5 h, Teilzeit 30 h und Teilzeit 20 h (beim ersten Start und unter **Arbeitszeit und Regeln**) setzen nur Wochenstunden und Arbeitstage (Montag bis Freitag). Dienstverhältnis, Urlaub und alle anderen Regeln bleiben, wie sie sind.
+- **Arbeitszeit-Vorlagen sind keine Profile:** Die Knöpfe Vollzeit 40 Std., Vollzeit 40,5 Std., Teilzeit 30 Std. und Teilzeit 20 Std. (beim ersten Start und unter **Arbeitszeit und Regeln**) setzen nur Wochenstunden und Arbeitstage (Montag bis Freitag). Dienstverhältnis, Urlaub und alle anderen Regeln bleiben, wie sie sind.
 - Weitere feste Profile kann der Betrieb als Datei in den Ordner „profile“ im Datenordner legen.
 
 **Module** sind Teile der App. Was du abschaltest, erscheint nirgends mehr, auch nicht im Menü und in der Hilfe:
 
 - Jeder Reiter ist ein Modul. Die Schalter heißen: Zu tun; Woche, Monat, Stempeluhr, Gleitzeit-Konto, Freizeitkonto und Freizeitausgleich; Spielraum (nur mit HO-Grenze), Jahr; Urlaub, Gleittage, Familientage, Angesparter Urlaub, Urlaubsplanung, Krankmeldungen, Sonderurlaub, Kind krank, Dienstbefreiung; Monatsnachweis, Export, die Export-Formate (PDF; Excel und Word beim Monatsnachweis; CSV; Kalender), Homeoffice-Übersicht; Sicherung, Synchronisieren, Synchronisieren über GitHub, Geräte koppeln; Hilfe.
+- Die Schalter stehen in eingeklappten Gruppen mit Zähler (etwa „6 von 9 an“): Übersicht, Zeit, Homeoffice, Abwesenheit, Auswertung, Dateiformate, Daten und Hilfe.
+- Oben stehen die Voreinstellungen **Einfach**, **Üblich** und **Alles**. Sie schalten nur, was die App zeigt, Einträge zählen weiter. **Einfach** schaltet Spielraum, Homeoffice-Übersicht und die Formate Excel und Word, CSV und Kalender ab, **Üblich** nur das Format Kalender, **Alles** schaltet alles ein. Synchronisieren, Synchronisieren über GitHub und Geräte koppeln behalten ihren Stand.
 - Nur **Übersicht**, **Tag** und **Einstellungen** bleiben immer.
 - Ab Werk sind alle Module an, außer deine Vorlage schaltet einzelne ab. Das Profil „Büro + Homeoffice“ schaltet wieder alles ein.
 - Die App rechnet unverändert weiter. Vorhandene Einträge bleiben erhalten und sind nach dem Einschalten wieder da. Ein Tag, der schon eine abgeschaltete Art hat (zum Beispiel Gleittag), behält sie.
 - Die Auswahl kommt beim Synchronisieren mit und wird in Profilen gespeichert.
 - **Synchronisieren** ist das einzige Modul, das nur für dieses Gerät gilt. Mehr dazu: [Synchronisieren: Abschalten](Synchronisieren#abschalten).
 
-Ganz unten steht **Alles zurücksetzen**. Es setzt die App auf Anfang und sichert vorher.
+Ganz unten steht die Karte **Werkseinstellungen** mit **Alles zurücksetzen**. Es setzt die App auf Anfang und sichert vorher. In der Demo fehlt die Karte.
 
 ## Gleitzeit-Stand plötzlich anders
 
@@ -200,11 +211,21 @@ So bringst du das Konto wieder in Ordnung:
 
 **Einstellungen → Geräte und Anmeldung**, Karte **Dieses Gerät** (steht immer oben)
 
-Die Karte nennt die Geräte-ID, den Namen und die Fassung dieses Geräts (Windows-App, Android-App, Web-App oder Server (Docker)). Ist das Gerät bei einem Server angemeldet, steht dort sein Name beim Server, sonst „Gerät“ mit der kurzen ID.
+Die Karte nennt die Geräte-ID, den Namen und die Fassung dieses Geräts (Windows-App, Android-App, Web-App oder Server (Docker); am Handy über die Freigabe „Windows-App, vom Handy bedient“). Als Name steht der Name, den du unter **Daten → Synchronisieren** vergeben hast, sonst der Name beim Server, sonst Fassung und Gerätemodell, sonst „Gerät“ mit der kurzen ID.
 
 Ein Tipp auf die ID führt zu **Daten → Synchronisieren**. Dort ist dieses Gerät in der Liste **Geräte** hervorgehoben (siehe [Synchronisieren: Geräte](Synchronisieren#aus-der-synchronisierung-entfernen)). Ist das Modul Synchronisieren aus, steht die ID ohne Link da.
 
 ![Karte „Dieses Gerät“: Geräte-ID als Knopf, Name und Fassung](bilder/einstellungen-dieses-geraet.jpg)
+
+## Über die App
+
+**Einstellungen → Über die App**
+
+Die Karte **Version** nennt Versionsnummer und Fassung.
+
+In der Karte **Neue Version** schaltest du **Nach einer neuen Version fragen** (Windows- und Android-App, am Server (Docker) nur für Admins). Die App fragt dann bei GitHub, alle 30 Tage, mit automatischer Installation täglich. Nur die Windows- und die Android-App haben den Schalter **Updates automatisch installieren**: Er lädt die neue Version, prüft ihre Signatur und installiert sie beim nächsten Start (siehe [Neue Version installieren](Bedienung-Daten-und-Sync#neue-version-installieren-windows-und-android)). Ist eine Version geladen, installiert **Jetzt installieren** sie sofort. **Jetzt auf Update prüfen** fragt sofort. In der Web-App gibt es nur diesen Knopf, er fragt die eigene Adresse der App.
+
+Darunter steht das [Fehlerprotokoll](Bedienung-Daten-und-Sync#fehlerprotokoll).
 
 ## Neu (Dezember 2026)
 
@@ -217,5 +238,5 @@ Ein Tipp auf die ID führt zu **Daten → Synchronisieren**. Dort ist dieses Ger
 - **Regeln rückwirkend ändern:** Vor dem Speichern zeigt die App eine Vorschau, was sich an den Tagen ändert.
 - **Ablage:** Die App zeigt einen Lese-Nachweis der Ablage.
 - **Sync-Passwort:** neue Passwörter haben mindestens 12 Zeichen. Ältere, kürzere Passwörter gelten weiter, wenn sie zu vorhandenen Sync-Dateien passen.
-- **„Ist das dein Heimnetz?“:** Frage beim Eintragen der Server-Adresse.
-- **Verbundene Handys:** Du kannst sie widerrufen.
+- **„Ist das dein Heimnetz?“:** Ist dieses Gerät Speicherort für deine anderen Geräte oder bedienst du die Windows-App am Handy, öffnet sich die Freigabe von selbst nur in einem Netz, das du einmal bestätigt hast. Die Frage steht unter **Daten → Synchronisieren**, Karte **Im selben Netz**. **Ja, mein Heimnetz** bestätigt.
+- **Verbundene Handys:** Bedienst du die Windows-App am iPhone oder iPad, listet die Karte **Im selben Netz** (**Daten → Synchronisieren**) die verbundenen Handys. **Handy abmelden** meldet eines ab.

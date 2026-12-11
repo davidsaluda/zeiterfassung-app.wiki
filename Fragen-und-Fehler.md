@@ -7,7 +7,7 @@ Hier stehen Fragen, die für alle Fassungen gelten. Fragen zu einer Fassung, zum
 **Mein Gleitzeit-Stand oder die Soll-Zeiten sind plötzlich anders.**
 Das passiert, wenn sich Regeln, Feiertage, freie Tage oder Abschnitte auch für vergangene Tage ändern (rückwirkend oder mit einem Datum in der Vergangenheit). Trage danach unter **Einstellungen → Person und Startwerte** den Gleitzeit-Stand mit Datum neu ein. Siehe [Gleitzeit-Stand plötzlich anders](Bedienung-Einstellungen#gleitzeit-stand-plötzlich-anders).
 
-![Einstellungen, Person und Startwerte mit Gleitzeit-Stand und Datum](bilder/fragen-gleitzeit-stand.jpg)
+![Einstellungen → Person und Startwerte, Karte „Gleitzeit-Konto“ mit Stand und Datum](bilder/fragen-gleitzeit-stand.jpg)
 
 **Ich habe das Passwort der Sicherung oder das Sync-Passwort vergessen.**
 Es lässt sich nicht zurückholen, von niemandem. Auf Android und in der Web-App ist es ein Passwort für beides. Unter Windows und auf dem Server hat die heruntergeladene Sicherung kein Passwort.

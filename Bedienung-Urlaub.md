@@ -6,7 +6,7 @@
 
 ![Abwesenheit → Urlaub mit Urlaubsplanung](bilder/urlaub.jpg)
 
-Im Menü und im Reiter heißt die Seite immer „Urlaub“, die Überschrift zeigt den Bereich „Abwesenheit“. „Urlaub & Gleittage“ ist nur der Name des Moduls unter **Einstellungen → Module und Profile**. Oben wählst du die Ansicht **Einfach** oder **Erweitert**.
+Im Menü und im Reiter heißt die Seite immer „Urlaub“, die Überschrift zeigt den Bereich „Abwesenheit“. Das Modul dazu heißt „Urlaub“ (**Einstellungen → Module und Profile**, Gruppe **Abwesenheit**). Oben wählst du die Ansicht **Einfach** oder **Erweitert**.
 
 - **Anspruch:** ab Werk 30 Urlaubstage im Jahr, änderbar unter **Einstellungen → Arbeitszeit und Regeln** („Urlaubstage pro Jahr“). Für ein einzelnes Jahr mit eigenem Wert trägst du ihn unter **Erweitert** ein. Dann gilt die Regel für dieses Jahr nicht.
 - **Übertrag:** Der Resturlaub geht automatisch ins nächste Jahr. Wie lange du ihn nehmen kannst, steht unter [Resturlaub und Fristen](#resturlaub-und-fristen). Unter **Erweitert** korrigierst du den Übertrag von Hand.
@@ -16,7 +16,7 @@ Im Menü und im Reiter heißt die Seite immer „Urlaub“, die Überschrift zei
 - **Im Minus:** Mehr Urlaub als verfügbar nimmt die App an, zum Beispiel als Vorgriff. Die Seite Urlaub und das Blatt des Tages zeigen dann „Im Minus: … mehr Urlaub eingetragen als verfügbar.“ Kläre das mit deinem Arbeitgeber.
 - **Zwei Konten:** **Erholungsurlaub** (Anspruch und Übertrag) und **Angesparter Urlaub** (Konten je Herkunftsjahr, nur mit dem Modul) sind getrennt. Die App zeigt je Konto, wie viele Tage bleiben.
 
-![Seite „Urlaub“, Ansicht „Erweitert“ mit Anspruch, Übertrag und Angespartem Urlaub](bilder/urlaub-erweitert.jpg)
+![Seite „Urlaub“, Ansicht „Erweitert“: Erholungsurlaub mit Jahresanspruch, Übertrag und Resturlaub](bilder/urlaub-erweitert.jpg)
 
 ## Angesparter Urlaub
 
@@ -67,7 +67,7 @@ In der Elternzeit brauchst du keinen Urlaub. Dasselbe gilt für jeden anderen Ab
 
 - **Eintragen geht nicht:** Erholungsurlaub, Angesparter Urlaub, Gleittage und Familientage lassen sich an Werktagen dieser Abschnitte nicht eintragen („In der Elternzeit wird kein Urlaub gebraucht.“, entsprechend „Im unbezahlten Urlaub wird kein Urlaub gebraucht.“ usw.). Das gilt auch beim Import. **Urlaub planen** lässt diese Tage aus.
 - **Ältere Einträge:** Einen solchen Eintrag aus der Zeit vor der Änderung zählt die App nicht mehr: kein Abzug vom Urlaub, von den Konten und vom Jahreslimit. Er bleibt stehen, auch nach Synchronisieren oder Wiederherstellen, und zeigt **Zählt nicht: Elternzeit (0 Std.). Bitte ändern oder leeren.** (in den anderen Abschnitten mit ihrer Art wie in der Auswahl, z. B. **Zählt nicht: Unbezahlter Urlaub (0 Std.). …**, bei Teilzeit oder Normal mit 0 Std. **Zählt nicht: Teilzeit (0 Std.). …**, bei Altersteilzeit (Arbeitsphase) mit 0 Std. **Zählt nicht: Altersteilzeit (Arbeitsphase, 0 Std.). …**). In Exporten steht nur „Zählt nicht: Elternzeit (0 Std.).“ (siehe [Formate](Bedienung-Exporte#formate)). Öffne ihn mit **Ändern oder leeren** (siehe [Woche und Monat](Bedienung-Zeiten-und-Stempeluhr#woche-und-monat)).
-- **Kürzen (§ 17 BEEG):** **Urlaub bei Elternzeit kürzen (§ 17 BEEG)** ist ab Werk aus. Schaltest du es ein (**Einstellungen → Arbeitszeit und Regeln**, Abschnitt Urlaub), sinkt der Anspruch an Erholungsurlaub je vollem Kalendermonat Elternzeit um 1/12. Die App rundet zu deinen Gunsten auf ganze Tage auf. Beispiel: 30 Tage, 3 Monate Elternzeit: 23 Tage. Zusatzurlaub und Elternteilzeit kürzt die App nicht. Wie jede Regel gilt der Schalter ab einem Datum, und die Seite „Urlaub“ zeigt eine Zeile **gekürzt wegen Elternzeit**.
+- **Kürzen (§ 17 BEEG):** **Urlaub bei Elternzeit kürzen (§ 17 BEEG)** ist ab Werk aus. Schaltest du es ein (**Einstellungen → Arbeitszeit und Regeln**, Karte **Regeln**, Gruppe **Urlaub und Gleittage**), sinkt der Anspruch an Erholungsurlaub je vollem Kalendermonat Elternzeit um 1/12. Die App rundet zu deinen Gunsten auf ganze Tage auf. Beispiel: 30 Tage, 3 Monate Elternzeit: 23 Tage. Zusatzurlaub und Elternteilzeit kürzt die App nicht. Wie jede Regel gilt der Schalter ab einem Datum, und die Seite „Urlaub“ zeigt eine Zeile **gekürzt wegen Elternzeit**.
 
 ## Gleittage
 
@@ -107,7 +107,7 @@ Beide sind eigene Arten für einen ganzen Tag ohne Arbeitszeit. Der Tag zählt w
 
 ![Einstellungen → Arbeitszeit und Regeln, Karte „Kind krank“ mit der Auswahl „Vorgabe“](bilder/einstellungen-kind-krank.jpg)
 
-Die Zähler und die restlichen Tage stehen auf der Seite **Sondertage**. Darunter steht die Karte **Freizeitkonto** mit dem Stand und den Listen „Geleistet“ und „Genommen“ (siehe [Gleitzeit-Konto und Freizeitkonto](Bedienung-Zeiten-und-Stempeluhr#gleitzeit-konto-und-freizeitkonto)). Den Reiter Sondertage gibt es, sobald eines der Module Sonderurlaub, Kind krank oder Freizeitkonto an ist. Karten zu abgeschalteten Modulen fehlen. Mit › erreichst du das Folgejahr, siehe [Folgejahr ab 1. November](#folgejahr-ab-1-november).
+Die Zähler und die restlichen Tage stehen auf der Seite **Sondertage**. Darunter steht die Karte **Freizeitkonto** mit dem Stand und den Listen „Geleistet“ und „Genommen“ (siehe [Gleitzeit-Konto und Freizeitkonto](Bedienung-Zeiten-und-Stempeluhr#gleitzeit-konto-und-freizeitkonto)). Den Reiter Sondertage gibt es, sobald eines der Module Sonderurlaub, Kind krank, Dienstbefreiung oder Freizeitkonto an ist. Karten zu abgeschalteten Modulen fehlen. Mit › erreichst du das Folgejahr, siehe [Folgejahr ab 1. November](#folgejahr-ab-1-november).
 
 ![Seite „Sondertage“ mit dem Hinweis, dass das Limit für Kind krank erreicht ist](bilder/sondertage-limit.jpg)
 
@@ -128,7 +128,7 @@ Dienstbefreiung ist bezahlte Freistellung vom Dienst, zum Beispiel für einen Ar
 - **Stundenweise**, zum Beispiel für einen Arzttermin: Trage die Stunden bei den Zeiten des Tages im Feld **Dienstbefreiung** ein. Sie zählen für Ist und Gleitzeit wie gearbeitet, aber nicht in die Homeoffice-Quote. Gezählt wird höchstens so viel, wie bis zum Tagessoll noch fehlt. Für Pause, Kappzeit und Tagesgrenze zählen die Stunden nicht.
   - **Beispiel Einsatz mitten am Tag:** Kommen 08:00, Gehen 10:30, Kommen 13:30, Gehen 16:00, Dienstbefreiung 3:00. Die Lücke von 10:30 bis 13:30 zählt als Pause.
 
-Dienstbefreiung geht weder vom Gleitzeit-Konto noch vom Freizeitkonto ab. Es gibt kein Limit. Tage und Stunden stehen auf der Seite **Sondertage** in der Karte **Dienstbefreiung** (auch mit 0), im Monatsnachweis und in den Exporten. Dienstbefreiung ist ein eigenes Modul wie Sonderurlaub und Kind krank, ab Werk an; unter **Einstellungen → Module** schaltest du es ab, dann verschwinden Art, Feld und Karte, gespeicherte Tage zählen weiter. „Daten prüfen“ meldet eine Dienstbefreiung an einem freien Tag.
+Dienstbefreiung geht weder vom Gleitzeit-Konto noch vom Freizeitkonto ab. Es gibt kein Limit. Tage und Stunden stehen auf der Seite **Sondertage** in der Karte **Dienstbefreiung** (auch mit 0), im Monatsnachweis und in den Exporten. Dienstbefreiung ist ein eigenes Modul wie Sonderurlaub und Kind krank, ab Werk an; unter **Einstellungen → Module und Profile** (Karte **Module**, Gruppe **Abwesenheit**) schaltest du es ab, dann verschwinden Art, Feld und Karte, gespeicherte Tage zählen weiter. „Daten prüfen“ meldet eine Dienstbefreiung an einem freien Tag.
 
 ## Urlaub planen
 
@@ -169,7 +169,7 @@ Die App schlägt dir Brückentage vor: Urlaubstage rund um einen Feiertag, die v
 
 **Abwesenheit → Urlaub**, Karte **Brückentage** mit dem gewählten Jahr.
 
-1. Oben stehen die 3 besten Vorschläge, möglichst ohne Überschneidung. Gibt es nicht genug davon, füllt die App mit den nächstbesten auf. Weniger als 3 stehen dort nur, wenn es weniger gibt. Darunter stehen eingeklappt unter **Alle Vorschläge** alle, nach Monat gruppiert (etwa „Dezember 2026“) und nach Datum. Jede Zeile nennt Name, Sterne, Zeitraum, „N Urlaubstage → M Tage frei“ und den Status. 3 Sterne gibt es ab 4 freien Tagen je Urlaubstag, 2 ab 3, sonst 1. Ist an einem seiner Urlaubstage schon Urlaub eingetragen oder geplant (auch nur an einem Tag), verschwindet der Vorschlag, oben wie unter **Alle Vorschläge**. Ein Ausrufezeichen heißt: mehr als dein Resturlaub (ohne Angesparten Urlaub); planen kannst du trotzdem.
+1. Oben stehen die 3 besten Vorschläge, möglichst ohne Überschneidung. Gibt es nicht genug davon, füllt die App mit den nächstbesten auf. Weniger als 3 stehen dort nur, wenn es weniger gibt. Darunter stehen eingeklappt unter **Alle … Vorschläge** (mit ihrer Zahl, etwa „Alle 12 Vorschläge“) alle, nach Monat gruppiert (etwa „Dezember 2026“) und nach Datum. Jede Zeile nennt Name, Sterne, Zeitraum, „N Urlaubstage → M Tage frei“ und den Status. 3 Sterne gibt es ab 4 freien Tagen je Urlaubstag, 2 ab 3, sonst 1. Ist an einem seiner Urlaubstage schon Urlaub eingetragen oder geplant (auch nur an einem Tag), verschwindet der Vorschlag, oben wie in der Liste darunter. Ein Ausrufezeichen heißt: mehr als dein Resturlaub (ohne Angesparten Urlaub); planen kannst du trotzdem.
 2. Ist die Urlaubsplanung an, tippst du auf einen Vorschlag. Dann öffnet sich das Blatt **Urlaub planen** mit genau diesen Tagen.
 
 ![Brückentage-Vorschlag angetippt: Blatt „Urlaub planen“ mit den vorgeschlagenen Tagen](bilder/urlaub-brueckentage.jpg)
@@ -182,11 +182,11 @@ So wählt die App die Vorschläge:
 - Ein Vorschlag kann mehrere Lücken überbrücken, zum Beispiel eine Woche um Ostern. Die freien Tage dazwischen zählen mit.
 - Im Zeitraum liegt mindestens ein Feiertag, der 24./31.12. (wenn frei) oder ein eigener freier Tag.
 - Je Urlaubstag gibt es mindestens 2 freie Tage. Eine Woche Urlaub ohne Feiertag wird nicht vorgeschlagen.
-- Oben stehen die Vorschläge mit den meisten freien Tagen je Urlaubstag. Unter „Alle Vorschläge“ stehen sie je Monat nach Datum, der früheste oben.
+- Oben stehen die Vorschläge mit den meisten freien Tagen je Urlaubstag. Unter „Alle … Vorschläge“ stehen sie je Monat nach Datum, der früheste oben.
 - Nur Tage ab heute und nur im gewählten Jahr, ohne Eintrag. Jeder Eintrag sperrt den Tag, auch Urlaub, Gleittag oder Arbeitszeit. Freie Tage über den Jahreswechsel zählen mit.
 - Deine Arbeitstage zählen: Bei Teilzeit sind deine freien Wochentage schon frei. Tage, an denen du ohnehin nicht arbeitest, zum Beispiel Elternzeit, zählen nicht als zusätzlich frei. In einem Abschnitt mit 0 Std. schlägt die App keinen Tag vor. Ein Vorschlag direkt davor oder danach ist möglich, etwa Ostern gleich nach der Elternzeit; „Tage frei“ zählt dann nur die Tage außerhalb des Abschnitts.
 
-![Karte „Brückentage“, aufgeklappt „Alle Vorschläge“: nach Monat und Datum, der früheste oben](bilder/brueckentage-nach-datum.jpg)
+![Karte „Brückentage“, aufgeklappt „Alle … Vorschläge“: nach Monat und Datum, der früheste oben](bilder/brueckentage-nach-datum.jpg)
 
 Gibt es keinen Vorschlag mehr, steht dort „Keine Brückentage mehr in“ mit dem Jahr der Karte. Ohne Urlaubsplanung siehst du die Vorschläge nur als Text und trägst die Tage selbst ein.
 
@@ -218,7 +218,7 @@ Eigene Feiertage oder freie Tage, zum Beispiel einen Brückentag, den deine Stel
 
 3. **Feiertag anlegen**.
 
-Ein eigener Feiertag wirkt wie ein gesetzlicher: kein Soll, Urlaub zählt dort nicht, Arbeit geht aufs Freizeitkonto. In der Liste der Karte stehen alle Feiertage des Jahres mit ihrer Art (gesetzlich, eigener jedes Jahr, eigener nur in diesem Jahr, abgewählt).
+Ein eigener Feiertag wirkt wie ein gesetzlicher: kein Soll, Urlaub zählt dort nicht, Arbeit geht aufs Freizeitkonto. In der Liste der Karte stehen alle Feiertage des Jahres mit ihrer Art („gesetzlicher Feiertag“, „eigener, jedes Jahr“, „eigener, nur in diesem Jahr“, „abgewählt, Arbeitstag“).
 
 - **Feiertag abwählen:** Schalter in der Zeile. Ein berechneter Feiertag wird dann ein normaler Arbeitstag.
 - Ein jährlicher Tag am 29.02. gilt nur in Schaltjahren.

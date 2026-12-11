@@ -26,7 +26,8 @@ Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
 3. Bundesland wählen (für die Feiertage).
 4. Stunden pro Woche und Arbeitstage eintragen.
 5. Nur bei „Mit Homeoffice-Grenze“: die Grenze in Prozent eintragen.
-6. Urlaubstage pro Jahr eintragen, dann **Fertig**.
+6. Urlaubstage pro Jahr eintragen.
+7. „Seit wann erfasst du hier?“: **Ab heute** oder **Seit Jahresbeginn** wählen, dann **Fertig**. **Fertig, dann zu den Startwerten** speichert und öffnet gleich die Startwerte (dein Stand dieses Jahres bis gestern).
 
 Mit **Weiter** und **Zurück** wechselst du die Schritte. **Überspringen** beendet die Einrichtung, dann gelten die Regeln der Vorlage. Alles lässt sich danach unter **Einstellungen** ändern.
 
@@ -55,18 +56,18 @@ Mehr dazu, in der Reihenfolge der Hilfe: [Erste Schritte](Bedienung-Erste-Schrit
 
 ## Sichern
 
-Die App legt eine **verschlüsselte** Kopie aller Daten (AES-256) in einen Ordner, den du wählst. Unter **Daten → Sicherung**, Karten „Verschlüsselte Sicherung“ und „Passwort der Sicherung“:
+Die App legt eine **verschlüsselte** Kopie aller Daten (AES-256) in einen Ordner, den du wählst. Unter **Daten → Sicherung**, Karte „Sichern“, Abschnitte „Verschlüsselte Sicherung“ und „Passwort der Sicherung“:
 
-![Android: Karte „Verschlüsselte Sicherung“](bilder/handy-sicherung-android.jpg)
+![Android: Abschnitt „Verschlüsselte Sicherung“ der Karte „Sichern“](bilder/handy-sicherung-android.jpg)
 
 1. **Cloud-Ordner wählen** antippen. Es öffnet sich die Ordnerauswahl des Geräts. Wähle einen Ordner in deinem Cloud-Speicher oder einen Ordner auf dem Gerät. Die App darf nur in diesen einen Ordner schreiben. Die Übertragung in die Cloud macht dein Gerät, nicht die App.
-2. Unter „Passwort der Sicherung“ ein Passwort eintragen (mindestens 8 Zeichen), wiederholen, **Passwort festlegen**. Notiere es sicher, getrennt vom Handy, zum Beispiel im Passwort-Manager. Synchronisierst du, ist es zugleich das Sync-Passwort.
+2. Unter „Passwort der Sicherung“ ein Passwort eintragen (mindestens 12 Zeichen), wiederholen, **Passwort festlegen**. Notiere es sicher, getrennt vom Handy, zum Beispiel im Passwort-Manager. Synchronisierst du, ist es zugleich das Sync-Passwort.
 3. **Automatisch sichern** einschalten (geht erst mit Passwort) und unter **Wie oft** wählen: täglich, wöchentlich oder bei jeder Änderung. Hat sich nichts geändert, entsteht keine neue Datei.
 4. Unter **Aufbewahren** wählen, wie viele Sicherungen bleiben: 3, 7, 14 oder 30.
 
 **Jetzt sichern** sichert sofort.
 
-**Wiederherstellen:** unter „Aus Sicherung wiederherstellen“ die Sicherung wählen, dann **Aus Sicherung wiederherstellen …**. Das Passwort brauchst du dort nur bei einer Sicherung von einem anderen Gerät oder mit einem älteren Passwort. Der jetzige Stand wird vorher gesichert.
+**Wiederherstellen:** in der Karte „Wiederherstellen“ unter „Sicherung aus dem Ziel“ die Sicherung wählen, dann **Aus Sicherung wiederherstellen …**. Das Passwort brauchst du dort nur bei einer Sicherung von einem anderen Gerät oder mit einem älteren Passwort. Der jetzige Stand wird vorher gesichert.
 
 **Neues Handy:** App installieren, denselben Ordner wählen, das **alte** Passwort festlegen und aus der Sicherung wiederherstellen. Nimmst du ein anderes Passwort, trage beim Wiederherstellen im Feld „Passwort der Sicherung“ das alte ein. Zum Synchronisieren brauchst du danach wieder das alte.
 
@@ -74,8 +75,8 @@ Die App legt eine **verschlüsselte** Kopie aller Daten (AES-256) in einen Ordne
 
 Weitere Wege:
 
-- **Sicherung herunterladen** (Karte „Sicherung“ auf derselben Seite) speichert die Datenbank unverschlüsselt als Datei.
-- Ist die Android-Sicherung im Google-Konto eingeschaltet, nimmt sie die Datenbank zusätzlich mit. Ab Android 9 geht das nur mit Bildschirmsperre, die Kopie ist dann verschlüsselt. Ohne Sperre gibt es keine Kopie, dann zählt die Sicherung im Ordner. Unter Android 7 und 8 sichert Google auch ohne Sperre.
+- **Sicherung herunterladen** (Karte „Sichern“, Abschnitt „Datenbank als Datei“) speichert die Datenbank unverschlüsselt als Datei.
+- Ist die Android-Sicherung im Google-Konto eingeschaltet, nimmt sie die Datenbank zusätzlich mit. Ab Android 9 geht das nur mit Bildschirmsperre, die Kopie ist dann verschlüsselt. Ohne Sperre gibt es keine Kopie, dann zählt die Sicherung im Ordner. Unter Android 7 und 8 sichert Google die App gar nicht, auch nicht beim Umzug per Kabel; dort zählt nur die Sicherung im Ordner.
 - **Zu tun** erinnert ohne Synchronisieren: gelb ab Werk nach 60 Tagen ohne Sicherung, rot nach dreimal so vielen Tagen, frühestens nach 180. Die Gelb-Grenze ist unter **Einstellungen → Arbeitszeit und Regeln** änderbar.
 - **Daten prüfen** sucht Fehler in deinen Einträgen und ändert nichts.
 
@@ -115,9 +116,9 @@ Die App aktualisiert sich selbst, wenn du ihr einmal „Unbekannte Apps installi
 
 Synchronisierst du, bring alle Geräte auf dieselbe Version.
 
-**Hinweis auf neue Versionen:** Die App fragt bei GitHub nach der Nummer der neuesten Version: täglich, solange „Updates automatisch installieren“ an ist, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut). Installiert sie nicht selbst, steht die neue Version unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Android.apk` im Browser; installieren wie oben. GitHub sieht dabei die IP-Adresse deines Geräts, sonst nichts von dir. Abschalten: **Einstellungen → Über die App**, Karte „Neue Version“, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“.
+**Hinweis auf neue Versionen:** Die App fragt bei GitHub nach der Nummer der neuesten Version: täglich, solange „Updates automatisch installieren“ an ist, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut). Installiert sie nicht selbst, steht die neue Version unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Android.apk` im Browser; installieren wie oben. GitHub sieht dabei die IP-Adresse deines Geräts, sonst nichts von dir. Abschalten: **Einstellungen → Über die App**, Karte „Neue Version“, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“. Dort fragt **Jetzt auf Update prüfen** sofort nach (höchstens einmal je Minute).
 
-![Handy: Einstellungen → Über die App, Karte „Neue Version“ mit Schalter](bilder/handy-einstellungen-neue-version.jpg)
+![Handy: Einstellungen → Über die App, Karte „Neue Version“ mit den Schaltern „Nach einer neuen Version fragen“ und „Updates automatisch installieren“](bilder/handy-einstellungen-neue-version.jpg)
 
 ## Wo die Daten liegen
 

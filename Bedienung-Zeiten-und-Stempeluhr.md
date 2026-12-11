@@ -18,17 +18,17 @@ Mit der Stempeluhr buchst du deine Zeit, während du arbeitest: **Kommen** beim 
 
 Die App rechnet **minutengenau und rundet nie**: Sekunden fallen bei Beginn und Ende weg. 08:00:50 bis 12:00:10 sind genau 4:00 Std. Das gilt für Tage ab 26.11.2026; ältere Tage rechnet die App nicht um.
 
-![Blatt „Gehen“ der Stempeluhr mit Ende und Pause](bilder/stempeluhr-gehen.jpg)
+![Blatt „Stempeluhr läuft“ mit Ort, Ende, Pause von Hand und dem Knopf „Gehen“](bilder/stempeluhr-gehen.jpg)
 
 5. Mit **Gehen** im Blatt ist der Tag gebucht. Die Meldung nennt wie beim Kommen die Uhrzeit, zum Beispiel „Gehen um 16:05 Uhr gebucht · 08:05 Std.“.
 
 - Kommen und Gehen lassen sich 15 Sekunden lang **rückgängig** machen. Machst du Gehen rückgängig, läuft die Uhr weiter. Machst du Kommen rückgängig, läuft keine Uhr und der Tag bleibt, wie er war. (Die Leiste bleibt länger, solange Maus oder Tastatur auf ihr ist.)
 
-![Leiste „Kommen um 08:00 Uhr gebucht“ mit Rückgängig](bilder/stempeluhr-kommen-rueckgaengig.jpg)
+![Leiste „Kommen um 10:30 Uhr gebucht · Homeoffice.“ mit Rückgängig](bilder/stempeluhr-kommen-rueckgaengig.jpg)
 
 - Beginn, Ende und Pause lassen sich im Blatt ändern.
 - Für eine Pause zwischendurch gibt es **Pause** und **Weiter** (siehe [Pause machen](#pause-machen)).
-- Gebucht wird immer auf den Tag des Beginns. Ab Werk geht Gehen bis 23:59 an diesem Tag. Wer über Mitternacht stempelt, schaltet unter **Einstellungen → Arbeitszeit und Regeln** „Stempeluhr über Mitternacht erlauben“ ein (siehe [Über Mitternacht](#über-mitternacht)).
+- Gebucht wird immer auf den Tag des Beginns. Ab Werk geht Gehen bis 23:59 an diesem Tag. Wer über Mitternacht stempelt, schaltet unter **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Pause und Kappzeit**, „Stempeluhr über Mitternacht erlauben“ ein (siehe [Über Mitternacht](#über-mitternacht)).
 - Ein Eintrag darf nicht in der Zeit liegen, in der die Uhr schon läuft, sonst zählte die Zeit doppelt. Speichern, Import, Wiederherstellen aus dem Papierkorb und **Rückgängig** lehnen ihn ab („… überschneidet sich mit der laufenden Stempeluhr …“), deine Eingabe bleibt. Bringt das Synchronisieren so einen Tag von einem anderen Gerät, übernimmt die App ihn und meldet ihn unter **Zu tun** und in [Daten prüfen](Bedienung-Daten-und-Sync#daten-prüfen). Ändere dann den Tag, sonst lehnt **Gehen** die doppelte Zeit ab.
 - Ist die Stempeluhr abgeschaltet (Modul „Stempeluhr“), trägst du die Zeit im Tag ein (siehe [Tag schnell eintragen](#tag-schnell-eintragen)). **Heute eintragen** in der Übersicht öffnet den heutigen Tag.
 
@@ -42,6 +42,7 @@ Willst du zwischendurch pausieren und danach weitermachen, nimm **Pause** und da
 - **Weiter** bucht **Kommen**: Ein neuer Eintrag beginnt. Der Ort ist mit dem davor vorbelegt, bei Homeoffice und Büro kannst du ihn wählen.
 - Die Lücke dazwischen ist deine Pause. Sie zählt auf die Mindestpause an (siehe [Pause](#pause)).
 - Hast du „Pause“ gedrückt und nie „Weiter“, bleibt das Gehen gebucht. Beim Start der App an einem späteren Tag fragt ein Blatt, zum Beispiel „Pause seit 10:00 Uhr am 27.11.2026 nicht beendet. Nachtragen?“. **Nachtragen** öffnet den Tag, **Nicht mehr zeigen** blendet den Hinweis aus. In der Demo kommt er nicht.
+- „Weiter“ siehst du in jeder Oberfläche, die mit denselben Daten arbeitet, etwa auf der Seite des Servers in einem anderen Browser. Über Synchronisieren kommt eine Pause nicht mit.
 
 ## Beginn korrigieren
 
@@ -59,7 +60,7 @@ Am Handy steht die **Stempel-Taste** in der Mitte der unteren Leiste. Ihr Symbol
 
 ![Handy: laufende Stempeluhr, die Stempel-Taste zeigt das Symbol für Gehen](bilder/stempel-taste-gehen.jpg)
 
-- **Kommen:** Gibt es bei dir Homeoffice und Büro, zeigt der erste Tipp kurz die Wahl Homeoffice oder Büro, der zweite Tipp stempelt. Mit nur einem Ort stempelt schon der erste Tipp.
+- **Kommen:** Gibt es bei dir Homeoffice und Büro, öffnet der erste Tipp das Blatt **Kommen** mit **Homeoffice** und **Büro**, der zweite Tipp stempelt mit Beginn jetzt. **Beginn ändern oder nachtragen** öffnet das ausführliche Blatt der Stempeluhr. Mit nur einem Ort stempelt schon der erste Tipp.
 
 ![Handy: Wahl Homeoffice oder Büro nach dem ersten Tipp auf die Stempel-Taste](bilder/stempel-taste-kommen.jpg)
 
@@ -67,7 +68,7 @@ Am Handy steht die **Stempel-Taste** in der Mitte der unteren Leiste. Ihr Symbol
 
 ![Handy: nach Gehen mit der Stempel-Taste die Leiste „Gehen um … Uhr gebucht · … Std.“ mit Rückgängig](bilder/stempel-taste-rueckgaengig.jpg)
 
-- **Läuft die Uhr seit gestern**, bucht die Taste nicht mit „jetzt“, sondern öffnet das Blatt der Stempeluhr; läuft sie schon über 10 Stunden, mit dem Hinweis „„Gehen“ vergessen?“. Dort trägst du ein, wann du aufgehört hast (siehe [Gehen vergessen](#gehen-vergessen)).
+- **Läuft die Uhr seit gestern**, bucht die Taste nicht mit „jetzt“, sondern öffnet das Blatt der Stempeluhr mit dem Hinweis „„Gehen“ vergessen?“ (mit „Stempeluhr über Mitternacht erlauben“ erst, wenn sie über 10 Stunden läuft). Dort trägst du ein, wann du aufgehört hast (siehe [Gehen vergessen](#gehen-vergessen)).
 - **Pause von heute:** Die Taste bucht **Weiter**, nicht ein neues Kommen. Der Ort vor der Pause bleibt (siehe [Pause machen](#pause-machen)).
 - **Stempeluhr aus:** Die Taste öffnet „Heute eintragen“.
 
@@ -75,7 +76,7 @@ Am Rechner stempelst du mit **Kommen** und **Gehen** in der Karte **Heute** der 
 
 ## Gehen vergessen
 
-Hast du vergessen, **Gehen** zu drücken, fragt die App nach. Das passiert, wenn die Uhr seit einem früheren Tag läuft, seit mehr als 10 Stunden oder nach dem Ende der Regelarbeitszeit (ab Werk 20:00), wenn sie vor diesem Ende begann. Kommst du erst nach 20:00, fragt die App nicht; die Zeit danach zählt als Kappzeit. Dann steht im Blatt „Nach 20:00 Uhr (Ende der Regelarbeitszeit) zählt jede weitere Minute als Kappzeit.“ Abschalten kannst du diese Erinnerung unter **Einstellungen → Arbeitszeit und Regeln** mit **Nach der Regelarbeitszeit an Gehen erinnern**. Die Frage kommt beim Öffnen der App und bei jedem Zurückkehren in die App, bis du gebucht oder **Später** gewählt hast. Über einem anderen offenen Blatt erscheint sie nicht.
+Hast du vergessen, **Gehen** zu drücken, fragt die App nach. Das passiert, wenn die Uhr seit einem früheren Tag läuft, seit mehr als 10 Stunden oder nach dem Ende der Regelarbeitszeit (ab Werk 20:00), wenn sie vor diesem Ende begann. Kommst du erst nach 20:00, fragt die App nicht; die Zeit danach zählt als Kappzeit. Dann steht im Blatt „Nach 20:00 Uhr (Ende der Regelarbeitszeit) zählt jede weitere Minute als Kappzeit.“ Abschalten kannst du diese Erinnerung unter **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Pause und Kappzeit**, mit **Nach der Regelarbeitszeit an Gehen erinnern**. Die Frage kommt beim Öffnen der App und bei jedem Zurückkehren in die App, bis du gebucht oder **Später** gewählt hast. Über einem anderen offenen Blatt erscheint sie nicht.
 
 So trägst du die echte Zeit nach:
 
@@ -95,7 +96,7 @@ Ein leeres Feld nimmt die App nicht an, sonst würde sie bis „jetzt“ buchen.
 
 ## Über Mitternacht
 
-Die Einstellung **Stempeluhr über Mitternacht erlauben** steht unter **Einstellungen → Arbeitszeit und Regeln**. Ab Werk ist sie aus.
+Die Einstellung **Stempeluhr über Mitternacht erlauben** steht unter **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Pause und Kappzeit**. Ab Werk ist sie aus.
 
 - **Aus:** Das Ende liegt spätestens um 23:59 am Tag des Beginns. Läuft die Uhr über 0 Uhr, fragt die App beim nächsten Öffnen „Gehen vergessen?“. Du trägst dann das Ende ein (höchstens 23:59), automatisch bucht die App nichts. **Beginn korrigieren** geht nur, wenn die Uhr heute gestartet ist.
 - **An:** wie bisher. Du kannst nach Mitternacht gehen, gebucht wird auf den Tag des Beginns. Die Korrektur bezieht sich auf den Tag des Beginns.
@@ -128,7 +129,7 @@ Die Android-App erinnert dich auch bei geschlossener App: Läuft die Stempeluhr 
 
 - **Tippen** öffnet die App. Dort trägst du im Blatt **Gehen vergessen?** die echte Zeit nach.
 - **Erlauben:** Ab Android 13 fragt Android beim ersten Kommen, ob die App Benachrichtigungen zeigen darf. Lehnst du ab, kommt keine Benachrichtigung; die Frage im Blatt bleibt. Erlaubst du, während die Erinnerung schon fällig ist, kommt sie sofort. Später erlauben: Android-Einstellungen → Apps → Zeiterfassung → Benachrichtigungen.
-- **Abschalten:** **Einstellungen → Arbeitszeit und Regeln**, Schalter **Nach der Regelarbeitszeit an Gehen erinnern**. Nach **Gehen** verschwindet eine offene Benachrichtigung.
+- **Abschalten:** **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Pause und Kappzeit**, Schalter **Nach der Regelarbeitszeit an Gehen erinnern**. Nach **Gehen** verschwindet eine offene Benachrichtigung.
 - **Ungefähr pünktlich:** Ohne das Recht für genaue Wecker (das die App nicht anfragt) kann die Benachrichtigung bis zu etwa 10 Minuten nach dem Ende kommen. Bis Android 11 kommt sie genau.
 - **Neustart des Handys:** Die Erinnerung kommt trotzdem. Android startet die App dafür kurz im Hintergrund.
 - **Anderes Gerät:** Hast du dort „Gehen“ gebucht, kommt keine Erinnerung. Ist der Sync ohne Eingabe eingerichtet (Automatik an, Passwort gemerkt), synchronisiert das Handy vorher kurz, auch bei geschlossener App.
@@ -159,13 +160,13 @@ Das Blatt hat zwei Karten:
 
 1. **Art des Tages:** Knöpfe **Homeoffice**, **Büro**, **Krank** und **Mehr**. **Mehr** klappt das Feld **Weitere Arten** auf, dort stehen Urlaub, Gleittag und alle übrigen Arten. Du siehst nur Arten, die deine Regeln und Module kennen. „–“ nimmt eine Art wieder weg.
    Ein Tipp füllt das Blatt nur vor: Homeoffice oder Büro mit deinem Tagessoll, Krank und ganze Tage wie Urlaub ohne Stunden und Uhrzeiten. Gespeichert wird erst mit **Speichern**, danach geht **Rückgängig**. **Schließen** lässt den Tag, wie er war.
-2. **Zeiten:** Der Aufklapper **Tageserfassung** (offen) hat die Stunden Homeoffice und Büro. Die **Einzelerfassung** hat Kommen, Gehen und Pause (nach Regel, änderbar), den gemischten Tag mit Homeoffice und Büro und die Blöcke des Tages (**+ Block** fügt einen hinzu); hat der Tag schon Uhrzeiten, ist sie offen. Darunter steht die **Anmerkung**. Die Lücke zwischen zwei Einträgen zählt auf die Mindestpause an (siehe [Pause](#pause)).
+2. **Zeiten:** Der Aufklapper **Tageserfassung** (offen) hat die Stunden Homeoffice und Büro. Die **Einzelerfassung** hat Kommen, Gehen und Pause (nach Regel, änderbar), den gemischten Tag mit Homeoffice und Büro und die Blöcke des Tages (**+ Block** fügt einen hinzu); hat der Tag schon Uhrzeiten, ist sie offen. Darunter steht das Feld **Dienstbefreiung** für Stunden, zum Beispiel einen Arzttermin (nur mit dem Modul Dienstbefreiung, siehe [Dienstbefreiung](Bedienung-Urlaub#dienstbefreiung)), danach die **Anmerkung**. Die Lücke zwischen zwei Einträgen zählt auf die Mindestpause an (siehe [Pause](#pause)).
 
 **Über 10 Stunden freigegeben** erscheint erst, wenn die Stunden die Tagesgrenze erreichen. Bei einer anderen Tagesgrenze heißt der Haken zum Beispiel „Über 9:30 Stunden freigegeben“.
 
-![Karte „Zeiten“: Tageserfassung, Einzelerfassung und Anmerkung](bilder/tag-zeiten.jpg)
+![Karte „Zeiten“: Tageserfassung, Einzelerfassung, Dienstbefreiung und Anmerkung](bilder/tag-zeiten.jpg)
 
-Am Rechner steht der Tag auf der Seite Tag rechts daneben. Hast du etwas geändert und wählst einen anderen Tag, fragt die App zum Beispiel: „Änderungen am 18.11. verwerfen?“ **Änderungen verwerfen** wechselt den Tag, **Weiter bearbeiten** lässt deine Eingaben stehen. Der Knopf **Änderungen verwerfen** unter dem Tag setzt ihn nach derselben Rückfrage auf den gespeicherten Stand zurück. **Tag leeren** steht abgesetzt darunter, danach geht **Rückgängig**. **Enter** speichert, die Taste **N** trägt heute ein.
+Am Rechner steht der Tag auf der Seite Tag rechts daneben. Hast du etwas geändert und wählst einen anderen Tag, fragt die App zum Beispiel: „Änderungen am 18.11. verwerfen?“ **Änderungen verwerfen** wechselt den Tag, **Weiter bearbeiten** lässt deine Eingaben stehen. Der Knopf **Änderungen verwerfen** unter dem Tag setzt ihn nach derselben Rückfrage auf den gespeicherten Stand zurück. **Tag leeren** steht abgesetzt darunter, danach geht **Rückgängig**. Im Blatt eines Tages springt **Enter** zum nächsten Feld und speichert im letzten, **Strg+Enter** speichert immer. Die Taste **N** trägt heute ein.
 
 ## Woche und Monat
 
@@ -187,6 +188,7 @@ Am Rechner steht der Tag auf der Seite Tag rechts daneben. Hast du etwas geände
 ![Anfang der Liste nach dem Schalter Raster | Liste](bilder/monat-liste.jpg)
 
 - Der Monat öffnet immer oben, auch beim Blättern. Nur **Heute** springt zum heutigen Tag.
+- Neben dem Kalender stehen die Karten **Monatsübersicht** (Quote mit Ring), **Prognose** (nur mit HO-Grenze) und **Im Monat** mit den Zahlen des Monats. Im Kopf von **Im Monat** lädt **Monats-PDF** den Monat als PDF. Darunter öffnen **Monatsnachweis** den Nachweis dieses Monats und **Stempeluhr** das Blatt der Stempeluhr (jeweils nur, wenn das Modul an ist).
 - Ein Tipp auf einen Tag öffnet die Seite Tag (siehe [Tag schnell eintragen](#tag-schnell-eintragen)). Eine eigene Spalte daneben gibt es in Woche und Monat nicht mehr.
 
 - **Alte Einträge ohne Werktag:** Erholungsurlaub, Angesparter Urlaub, Gleittage und Familientage zählen nur an Werktagen. Ein älterer Eintrag an einem Wochenende, Feiertag, freien Tag oder in einem Abschnitt mit 0 Std. (z. B. Elternzeit) bleibt stehen, zählt aber nirgends. Die Seite Tag, die Liste und das Formular zeigen **Zählt nicht: kein Werktag. Bitte ändern oder leeren.** (in der Elternzeit: **Zählt nicht: Elternzeit (0 Std.). …**, in den anderen Abschnitten mit 0 Std. mit ihrer Art wie in der Auswahl, bei Teilzeit **Teilzeit (0 Std.)**). Im Raster ist der Tag rot umrandet, hinter dem Buchstaben steht ein **!**, die Legende nennt den Grund; das Blatt **Urlaub planen** markiert ihn genauso. **Ändern oder leeren** öffnet den Tag: Wähle eine andere Art, zum Beispiel Krank, oder **Tag leeren**.
@@ -197,14 +199,16 @@ Blättern: mit ‹ und ›, mit den Pfeiltasten oder am Handy durch Wischen. **H
 
 **Lupe** oben rechts (neben **Synchronisieren**) oder **Zeit → Suche**
 
-Suche und Synchronisieren stehen auf jeder Seite oben rechts an denselben Plätzen. Nur in der Fassung mit Abmelden-Knopf (Server mit Anmeldung) fehlt am Handy die Lupe. Dann gehst du über **Zeit → Suche**.
+Suche und Synchronisieren stehen auf jeder Seite oben rechts an denselben Plätzen, am Handy neben dem **Menü**. Die Suche erreichst du auch über **Zeit → Suche**.
 
 Hier findest du einen Tag wieder:
 
-1. **Text:** ein Wort aus der Anmerkung.
+1. **Text in der Anmerkung:** ein Wort aus der Anmerkung.
 2. **Art:** Arbeitstag oder eine Art deiner eingeschalteten Module, zum Beispiel Urlaub oder Krank.
 3. **Ort:** Alle, Homeoffice oder Büro (nur, wenn es bei dir beide gibt). Ein Tag mit Homeoffice und Büro gilt als Büro-Tag.
-4. **Von** und **Bis:** der Zeitraum, ab Werk das laufende Jahr.
+4. **Zeitraum:** Schnellwahl **Dieses Jahr**, **Letzte 12 Monate** (ab Werk) oder **Alle Jahre**, oder eigene Daten unter **Von** und **Bis**.
+
+Die Suche startet beim Tippen und bei jeder Wahl von selbst. Hast du Von oder Bis selbst geändert, tippe **Suchen**.
 
 Die Treffer stehen in einer Karte „N Tage gefunden“, nach Monaten gruppiert. Je Tag steht eine Zeile wie in Woche und Monat: Datum, Art oder Ort, Gesamtzeit rechts und ein Ausschnitt der Anmerkung. Ein Tipp öffnet den Tag. Kommst du vom Tag zurück, stehen deine Angaben und das Ergebnis noch da. Die Liste zeigt höchstens 500 Tage, die neuesten zuerst.
 
@@ -246,13 +250,13 @@ Vergessene Tage trägst du im Monat oder in der Woche nach:
 
 4. Speichern.
 
-**Heute eintragen** in der Übersicht öffnet gleich den heutigen Tag. Arbeitstage ohne Eintrag der letzten 31 Tage meldet [Zu tun](Bedienung-Zu-tun) mit **Nachtragen**.
+**Heute eintragen** in der Übersicht öffnet gleich den heutigen Tag. Arbeitstage ohne Eintrag der letzten 31 Tage meldet [Zu tun](Bedienung-Zu-tun) mit **Nachtragen**. Öffnest du einen fehlenden Tag aus Zu tun, steht neben **Speichern** der Knopf **Speichern und nächster fehlender Tag** mit der Zahl der übrigen Tage, zum Beispiel „(noch 3)“. Er speichert und öffnet gleich den nächsten Tag ohne Eintrag. Beim letzten Tag fehlt er.
 
 ## Pause
 
 Arbeitszeit = Gehen minus Kommen minus Pause.
 
-- Die **Pausenregel** schreibt eine Mindestpause vor. Ab Werk gilt: über 06:00 Std. mindestens 30 Minuten, auch bei langen Tagen nur diese eine Stufe. Änderbar unter **Einstellungen → Arbeitszeit und Regeln**; die Hilfe in der App nennt deine Regel.
+- Die **Pausenregel** schreibt eine Mindestpause vor. Ab Werk gilt: über 06:00 Std. mindestens 30 Minuten, auch bei langen Tagen nur diese eine Stufe. Änderbar unter **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Pause und Kappzeit**; die Hilfe in der App nennt deine Regel.
 
 ![Einstellungen „Arbeitszeit und Regeln“ mit der Pausenregel](bilder/pausenregel.jpg)
 
@@ -295,7 +299,7 @@ Je nach Gehen am selben Tag (ein Eintrag ab 06:00):
 
 ## Kappzeit
 
-**Einstellungen → Arbeitszeit und Regeln**
+**Einstellungen → Arbeitszeit und Regeln**, Gruppe **Pause und Kappzeit**
 
 - Die **Regelarbeitszeit** geht ab Werk von 06:00 bis 20:00. Zeit davor und danach ist **Kappzeit**: Sie verfällt und zählt nicht auf die Pflichtpause an. Das gilt auch mit Genehmigung.
 - Die Pflichtpause wird nur auf die Zeit innerhalb der Regelarbeitszeit gerechnet. Liegt die ganze Zeit eines Tages außerhalb der Regelarbeitszeit, gibt es keine Pflichtpause. Liegt nur ein Teil innerhalb, zählt nur dieser Teil.
@@ -318,7 +322,7 @@ Die Uhr zeigt dir vorher, wann es so weit ist: „10-Stunden-Grenze um 16:30“ 
 
 ## Gleitzeit-Konto und Freizeitkonto
 
-- **Gleitzeit-Konto:** Ist minus Soll über alle Tage plus dein Anfangsstand. Du siehst es auf der Übersicht (Kachel **Gleitzeit** mit der Linie des Jahres), als Verlauf in der Woche. Stimmt der Stand nicht, trägst du unter **Einstellungen → Person und Startwerte** den richtigen Stand mit Datum ein. Die App rechnet ab dort weiter.
+- **Gleitzeit-Konto:** Ist minus Soll über alle Tage plus dein Anfangsstand. Du siehst es auf der Übersicht (Kachel **Gleitzeit** mit dem Verlauf der letzten 3 Wochen) und als Verlauf in der Woche. Stimmt der Stand nicht, trägst du unter **Einstellungen → Person und Startwerte** den richtigen Stand mit Datum ein. Die App rechnet ab dort weiter.
 - **Freizeitkonto:** Arbeit am Samstag, Sonntag oder Feiertag zählt nicht zur Gleitzeit, sondern hierhin. Du trägst die Zeit wie gewohnt im Tag ein. Abgebaut wird das Konto mit der Art **Freizeitausgleich** an einem Arbeitstag: Das Tagessoll geht vom Freizeitkonto ab, die Gleitzeit bleibt unberührt. Den Stand siehst du unter **Abwesenheit → Sondertage**, Karte **Freizeitkonto**: Stand heute, darunter seit Beginn der Konten jeder Tag, an dem du Zeit aufgebaut („Geleistet“) oder genommen hast, mit Summen. Lange Listen kürzt die App auf 20 Zeilen, **Alle zeigen** klappt den Rest auf. Die Kachel **Freizeitkonto** der Übersicht führt dorthin. Den Startstand legst du weiter unter **Einstellungen → Person und Startwerte** fest (Knopf **Stand festlegen** in der Karte). Früher stand das Freizeitkonto nur dort (geändert am 29.11.2026).
 
 ![Karte „Freizeitkonto“ unter Sondertage: Stand, Startsaldo, Listen „Geleistet“ und „Genommen“](bilder/sondertage-freizeitkonto.jpg)
@@ -329,7 +333,7 @@ Gleittage sind etwas anderes: ganze freie Tage (siehe [Urlaub](Bedienung-Urlaub#
 
 ## Kappung: Wann verfällt Gleitzeit?
 
-**Einstellungen → Arbeitszeit und Regeln**, Karte **Regeln**, Abschnitt „Kappung der Gleitzeit“; die Übernahme steht in der Karte **Übernahme der Gleitzeit**
+**Einstellungen → Arbeitszeit und Regeln**, Karte **Regeln**, Gruppe **Kappung der Gleitzeit**; die Übernahme steht in der Karte **Übernahme der Gleitzeit**
 
 Mit der Kappung verfällt am Stichtag das Plus, das über der Grenze liegt. Minus verfällt nie. Das Freizeitkonto wird nicht gekappt.
 
@@ -346,12 +350,12 @@ Beispiel: Am Stichtag stehen 57:30 Std. auf dem Konto, die Grenze ist 50:00. Das
 
 **Zeit → Woche**, Karte **Gleitzeit-Verlauf** (auch auf den Seiten Tag, Monat und Jahr)
 
-![Karte „Gleitzeit-Verlauf“ mit der Linie über das Jahr](bilder/gleitzeit-verlauf.jpg)
+![Karte „Gleitzeit-Verlauf“ in der Woche mit der Linie der letzten 3 Wochen und den Grenzen](bilder/gleitzeit-verlauf.jpg)
 
 - Die Linie zeigt den Stand deines Gleitzeit-Kontos. Die Karte zeigt auf der Seite **Tag** die letzten **10 Tage**, in der **Woche** die letzten **3 Wochen**, im **Monat** die letzten **3 Monate** und auf der Seite **Jahr** das ganze Jahr. Künftige Tage fehlen. Liegt der ganze Zeitraum noch in der Zukunft (etwa ein späterer Monat), steht dort „Dieser Zeitraum liegt noch in der Zukunft.“ Die laufende Uhr zählt nicht mit. Beschriftet sind die zwei gestrichelten Grenzen (zum Beispiel „Grenze +40:00“ und „Grenze −40:00“) und die Achse mit Tagen, Kalenderwochen oder Monaten. Die Linie bei 0 hat keine Beschriftung.
 - Unter **Werte als Tabelle** stehen die Zahlen je Woche. Jede Zeile nennt die Kalenderwoche und ihren Zeitraum von Montag bis Sonntag, zum Beispiel „KW 1 · 29.12.2025–04.01.2026“.
 - Die Kachel **Gleitzeit** der Übersicht zeigt denselben Verlauf der letzten 3 Wochen. Ein Tipp darauf öffnet die Karte in der Woche. Mini-Balken in den Kacheln „Heute“ und „Diese Woche“ gibt es nicht mehr.
 
-Die Grenzen liegen ab Werk bei 40 Stunden Plus und 40 Stunden Minus, änderbar von 0 bis 999 unter **Einstellungen → Arbeitszeit und Regeln** („Hinweis ab Plus (Stunden)“ und „Hinweis ab Minus (Stunden)“). 0 heißt: kein Hinweis für diese Richtung und keine Grenzlinie im Gleitzeit-Verlauf. Einen alten Wert Minus 0 hat die App auf den Plus-Wert umgestellt. Liegt das Konto über der Plus- oder unter der Minus-Grenze, steht ein Hinweis in [Zu tun](Bedienung-Zu-tun). Genau auf der Grenze gibt es keinen.
+Die Grenzen liegen ab Werk bei 40 Stunden Plus und 40 Stunden Minus, änderbar von 0 bis 999 unter **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Hinweise** („Hinweis ab Plus (Stunden)“ und „Hinweis ab Minus (Stunden)“). 0 heißt: kein Hinweis für diese Richtung und keine Grenzlinie im Gleitzeit-Verlauf. Einen alten Wert Minus 0 hat die App auf den Plus-Wert umgestellt. Liegt das Konto über der Plus- oder unter der Minus-Grenze, steht ein Hinweis in [Zu tun](Bedienung-Zu-tun). Genau auf der Grenze gibt es keinen.
 
 ![Einstellungen mit „Hinweis ab Plus (Stunden)“ und „Hinweis ab Minus (Stunden)“](bilder/gleitzeit-grenzen.jpg)

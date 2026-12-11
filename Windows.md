@@ -30,7 +30,8 @@ Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
 3. Bundesland wählen (für die Feiertage).
 4. Stunden pro Woche und Arbeitstage eintragen.
 5. Nur bei „Mit Homeoffice-Grenze“: die Grenze in Prozent eintragen.
-6. Urlaubstage pro Jahr eintragen, dann **Fertig**.
+6. Urlaubstage pro Jahr eintragen.
+7. „Seit wann erfasst du hier?“: **Ab heute** oder **Seit Jahresbeginn** wählen, dann **Fertig**. **Fertig, dann zu den Startwerten** speichert und öffnet gleich die Startwerte (dein Stand dieses Jahres bis gestern).
 
 Mit **Weiter** und **Zurück** wechselst du die Schritte. **Überspringen** beendet die Einrichtung, dann gelten die Regeln der Vorlage. Alles lässt sich danach unter **Einstellungen** ändern.
 
@@ -97,9 +98,9 @@ Die App aktualisiert sich selbst: Sie lädt eine neuere Version still im Hinterg
 
 Synchronisierst du, bring alle Geräte auf dieselbe Version.
 
-**Hinweis auf neue Versionen:** Die App fragt bei GitHub nach der Nummer der neuesten Version: täglich, solange „Updates automatisch installieren“ an ist, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut). Installiert sie nicht selbst, steht die neue Version unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Windows.zip` im Browser; installieren wie oben. GitHub sieht dabei die IP-Adresse deines Rechners, sonst nichts von dir. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“.
+**Hinweis auf neue Versionen:** Die App fragt bei GitHub nach der Nummer der neuesten Version: täglich, solange „Updates automatisch installieren“ an ist, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut). Installiert sie nicht selbst, steht die neue Version unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Windows.zip` im Browser; installieren wie oben. GitHub sieht dabei die IP-Adresse deines Rechners, sonst nichts von dir. Abschalten: **Einstellungen → Über die App**, Karte „Neue Version“, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“. Dort fragt **Jetzt auf Update prüfen** sofort nach (höchstens einmal je Minute).
 
-![Karte „Zu tun“ mit dem Hinweis auf eine neue Version und dem Knopf „Jetzt aktualisieren“](bilder/zutun-neue-version.jpg) ![Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit den Schaltern „Nach einer neuen Version fragen“ und „Updates automatisch installieren“](bilder/einstellungen-neue-version.jpg)
+![Karte „Zu tun“ mit dem Hinweis auf eine neue Version und dem Knopf „Jetzt aktualisieren“](bilder/zutun-neue-version.jpg) ![Einstellungen → Über die App, Karte „Neue Version“ mit den Schaltern „Nach einer neuen Version fragen“ und „Updates automatisch installieren“](bilder/einstellungen-neue-version.jpg)
 
 ## Wo die Daten liegen
 

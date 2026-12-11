@@ -36,10 +36,10 @@ Eine Kopie auf demselben Gerät hilft nicht, wenn das Gerät kaputtgeht. Lege di
 **Daten → Sicherung**, Karte „Wiederherstellen“
 
 1. **Sicherung herunterladen** tippen und die Datei aufheben. So hast du einen Weg zurück, den du selbst in der Hand hast.
-2. Bei „Wiederherstellen“ **Datei auswählen** tippen und die Sicherung wählen. Diese Karte nimmt nur `.db` an.
+2. Bei „Wiederherstellen“ **Datei auswählen** tippen und die Sicherung wählen. Windows und Server nehmen hier `.db`, die Android-App und die Web-App auch die verschlüsselte Sicherung `.zsich`.
 3. **Wiederherstellen …** tippen und mit **Alles ersetzen** bestätigen. Alle Einträge und Einstellungen kommen dann aus der Sicherung.
 
-   ![Rückfrage vor dem Wiederherstellen: „Alle Einträge und Einstellungen durch „sicherung-2026-11-18.db“ ersetzen?“ mit „Ersetzen“ und „Abbrechen“](bilder/sicherung-wiederherstellen-rueckfrage.jpg)
+   ![Rückfrage vor dem Wiederherstellen: „Alle Einträge und Einstellungen ersetzen?“ mit Dateiname, „Alles ersetzen“ und „Abbrechen“](bilder/sicherung-wiederherstellen-rueckfrage.jpg)
 
 4. Die App prüft die Datei vorher. Ist sie beschädigt, abgeschnitten oder keine Sicherung dieser App, lehnt sie ab. Deine Daten bleiben dann, wie sie sind.
 5. Danach meldet die App, wie viele Tage sie eingespielt hat. Sieh dir einen bekannten Tag und die Seite **Jahr** an und starte [Daten prüfen](#daten-prüfen).
@@ -53,13 +53,13 @@ Eine Kopie auf demselben Gerät hilft nicht, wenn das Gerät kaputtgeht. Lege di
 
 **Was die App ablehnt:** Dateien anderer Programme (zum Beispiel Exporte als PDF, Excel oder CSV), beschädigte oder abgeschnittene Dateien, veränderte verschlüsselte Sicherungen (.zsich), Datenbanken mit fremden Tabellen oder Regeln und Tage mit unmöglichen Werten (mehr als 24 Stunden, Datum vor 1970 oder nach 2200). Den Grund nennt die Meldung in einfachen Worten.
 
-Eine verschlüsselte `.zsich`-Datei spielst du nur in der Web-App ein: Karte **Passwort der Sicherung**, unter **Aus einer Sicherungsdatei wiederherstellen** die Datei auswählen, das Passwort eingeben, dann **Aus Datei wiederherstellen …**. Die Android-App stellt nur aus dem gewählten Ordner wieder her (**Aus Sicherung wiederherstellen …**), eine Dateiauswahl für `.zsich` hat sie nicht.
+Eine verschlüsselte `.zsich`-Datei spielst du in der Android-App und in der Web-App genauso ein: in der Karte **Wiederherstellen** mit **Datei auswählen** die Datei wählen, im Feld „Passwort der Sicherung“ das Passwort eingeben, dann **Wiederherstellen …**. Die Android-App stellt außerdem aus dem gewählten Ordner wieder her (Abschnitt „Sicherung aus dem Ziel“, **Aus Sicherung wiederherstellen …**).
 
 ## Papierkorb
 
 Löschst du einen Tag oder einen Eintrag, legt die App ihn in den Papierkorb. Dort bleibt er **30 Tage**.
 
-**Daten → Sicherung**, Karte **Gelöschte Tage (Papierkorb)**
+**Daten → Sicherung**, Karte **Prüfen**, Abschnitt **Gelöschte Tage (Papierkorb)**
 
 - Bei jedem Eintrag steht, wann er entfernt wird („wird am 28.12.2026 entfernt“).
 - **Wiederherstellen** holt den Tag zurück. Ist der Tag inzwischen neu belegt, ändert die App nichts und sagt es. Verstößt der alte Stand gegen eine Regel (zum Beispiel die Zahl der Gleittage), holt die App ihn nicht zurück.
@@ -83,7 +83,7 @@ Die Android-App und die Web-App ohne Server legen eine **verschlüsselte** Kopie
 ![Android: Karte „Sichern“ mit „Verschlüsselte Sicherung“ und „Passwort der Sicherung“, automatisch sichern](bilder/sicherung-verschluesselt-android.jpg)
 
 1. **Cloud-Ordner wählen** antippen und in der Ordnerauswahl des Geräts einen Ordner wählen. Die App darf nur in diesen einen Ordner schreiben. Die Übertragung in die Cloud macht dein Gerät, nicht die App.
-2. Unter „Passwort der Sicherung“ ein Passwort eintragen (mindestens 8 Zeichen), wiederholen, **Passwort festlegen**. Notiere es an einem sicheren Ort. Synchronisierst du, ist es zugleich das Sync-Passwort.
+2. Unter „Passwort der Sicherung“ ein Passwort eintragen (mindestens 12 Zeichen), wiederholen, **Passwort festlegen**. Ein älteres, kürzeres Passwort (ab 8 Zeichen) gilt weiter, wenn es zu deinen vorhandenen Sync-Dateien passt. Notiere es an einem sicheren Ort. Synchronisierst du, ist es zugleich das Sync-Passwort.
 3. **Automatisch sichern** einschalten (geht erst mit Passwort) und unter **Wie oft** wählen: täglich, wöchentlich oder bei jeder Änderung. Hat sich nichts geändert, entsteht keine neue Datei.
 4. Unter **Aufbewahren** wählen, wie viele Sicherungen bleiben: 3, 7, 14 oder 30. Ältere löscht die App selbst, aber nur die dieses Geräts.
 
@@ -95,7 +95,7 @@ Ein neues Handy und die Google-Sicherung: [Android: Sichern](Android#sichern) un
 
 ## Daten prüfen
 
-**Daten → Sicherung** → **Daten prüfen**
+**Daten → Sicherung**, Karte **Prüfen** → **Daten prüfen**
 
 Der Knopf prüft alle deine Einträge. Er ändert nichts. Er sucht:
 
@@ -103,6 +103,7 @@ Der Knopf prüft alle deine Einträge. Er ändert nichts. Er sucht:
 - doppelt belegte Tage: eine ganztägige Art und dazu Arbeitszeit, oder zwei Fassungen nach dem Synchronisieren
 - Arbeitszeit, Urlaub, Gleittag oder Familientag an einem Feiertag oder eigenen freien Tag
 - Urlaub, Gleittag oder Familientag in einer Zeit ohne Stunden, etwa in der Elternzeit
+- Dienstbefreiung an einem freien Tag, stundenweise Dienstbefreiung an einem Tag mit ganztägiger Art, oder mehr stundenweise Dienstbefreiung als Tagessoll minus gearbeitete Zeit
 - Einträge, die sich mit der laufenden Stempeluhr überschneiden (kommen per Synchronisieren von einem anderen Gerät); ändere den Tag, sonst lehnt **Gehen** die doppelte Zeit ab
 - mehr Urlaub als Anspruch und Übertrag, oder mehr Angesparter Urlaub als auf dem Konto
 
@@ -122,11 +123,11 @@ Solche Einträge kann die Eingabe nicht immer verhindern. Sie kommen zum Beispie
 
 ## App prüfen
 
-**Daten → Sicherung**, ganz unten → **App prüfen**
+**Daten → Sicherung**, Karte **Prüfen**, **Erweitert** aufklappen → **App prüfen**
 
 Die App rechnet einen festen Satz erfundener Tage durch und vergleicht mit Werten, die von Hand gerechnet sind. Stimmt alles, meldet sie: „Alle Werte stimmen.“
 
-![Karte „App prüfen“ mit dem Ergebnis „Alle Werte stimmen.“](bilder/app-pruefen-ok.jpg)
+![„App prüfen“ mit dem Ergebnis „Alle Werte stimmen.“](bilder/app-pruefen-ok.jpg)
 
 Die Prüfung läuft in einer eigenen Datenbank nur im Speicher. Deine Daten fasst sie nicht an. Jede Fassung der App liefert dasselbe Ergebnis.
 
@@ -171,7 +172,7 @@ Nutzt ein anderes Gerät beim Synchronisieren schon eine neuere Version, sagt �
 
 ## Neue Version (Web-App)
 
-Die Web-App (iPhone, iPad, Browser) und die App am eigenen Server fragen nicht bei GitHub. Sie schauen nur bei ihrer eigenen Adresse nach: beim Zurückkehren in die App und alle 15 Minuten.
+Die Web-App (iPhone, iPad, Browser) und die App am eigenen Server schauen bei ihrer eigenen Adresse nach: beim Zurückkehren in die App und alle 15 Minuten. Die Web-App fragt nicht bei GitHub. Am eigenen Server (Docker) fragt nur ein Admin zusätzlich bei GitHub nach der neuesten Version (alle 30 Tage oder mit **Jetzt auf Update prüfen**). Installieren macht der Server nichts: **Jetzt aktualisieren** öffnet die Datei `Zeiterfassung-Server-Docker.zip`.
 
 1. Gibt es eine neue Version, meldet die App kurz „Es gibt eine neue Version der App. Bitte neu laden.“
 2. Oben über der Seite steht das Band **Neue Version bereit** · „In diesem Fenster läuft noch die alte Fassung“.
@@ -186,21 +187,21 @@ Offene Eingaben und Blätter bleiben bis dahin stehen. Deine Daten bleiben. Inst
 
 **Daten → Synchronisieren**
 
-![Daten → Synchronisieren: Liste „So synchronisiert diese Fassung“](bilder/synchronisieren.jpg)
+![Daten → Synchronisieren, aufgeklappt „Anderen Speicherort einrichten“: Liste „So synchronisiert diese Fassung“ (Server)](bilder/synchronisieren.jpg)
 
 Synchronisieren heißt: Alle deine Geräte haben denselben Stand. Unter Windows und Android führt dich die App in vier Schritten durch die Einrichtung. In der Web-App und am Server (Docker) stehen die Felder direkt auf der Seite.
 
 1. **Speicherort wählen:** Cloud-Ordner, eigener Server, ein anderes Gerät per Code koppeln, dieses Gerät als Speicherort oder GitHub. Du siehst nur, was dein Gerät kann.
 2. **Angaben eintragen:** zum Beispiel den Ordner, die Adresse des Servers oder Repo und Token.
-3. **Sync-Passwort** festlegen: mindestens 8 Zeichen, auf allen Geräten dasselbe. Damit sind die Sync-Dateien verschlüsselt (AES-256).
+3. **Sync-Passwort** festlegen: mindestens 12 Zeichen, auf allen Geräten dasselbe. Damit sind die Sync-Dateien verschlüsselt (AES-256).
 4. **Erster Lauf:** Die App synchronisiert und zeigt das Ergebnis.
 
-Die Seite hat oben die Karte „Mit anderen Geräten synchronisieren“ (Wege, Passwort, „Jetzt synchronisieren“) und darunter je Thema eine eigene Karte: Konflikte, Cloud-Ordner, Eigener Server als Speicherort, Im selben Netz, GitHub als Speicherort und Geräte koppeln. Ist noch kein Speicherort eingerichtet, stehen die Karten der Speicherorte über der Hauptkarte, und unter **Jetzt synchronisieren** steht der Grund, warum der Knopf noch gesperrt ist. Ein Fehler beim Speichern einer Angabe steht am Feld.
+Die Seite hat oben die Karte „Mit anderen Geräten synchronisieren“ (Wege, Passwort, „Jetzt synchronisieren“) und darunter je Thema eine eigene Karte: Konflikte, Cloud-Ordner, Eigener Server als Speicherort, Im selben Netz, GitHub als Speicherort und Geräte koppeln. Ist noch kein Speicherort eingerichtet, stehen die Karten der Speicherorte über der Hauptkarte, und unter **Jetzt synchronisieren** steht der Grund, warum der Knopf noch gesperrt ist. Ein Fehler beim Speichern einer Angabe steht am Feld. Ist ein Speicherort eingerichtet, steht oben die Statuszeile mit **Jetzt synchronisieren**, darunter die eingerichteten Speicherorte. Die Liste der Wege und die übrigen Speicherorte findest du dann unter **Anderen Speicherort einrichten**.
 
 Danach läuft es von selbst: nach Änderungen, beim Öffnen, beim Zurückkehren in die App und sonst alle 15 Minuten. Die Web-App synchronisiert nur, solange sie offen ist. Eilt es, tippe auf das Sync-Symbol oben oder auf **Jetzt synchronisieren**.
 
 Alles Schritt für Schritt:
 
 - [Synchronisieren: Überblick](Synchronisieren): welcher Weg, Konflikte, Gerät entfernen, abschalten
-- [Synchronisieren über GitHub](GitHub-Synchronisieren): für alle Fassungen, auch ohne eigenen Server
+- [Synchronisieren über GitHub](GitHub-Synchronisieren): für Windows, Android, die Web-App von GitHub Pages und den Server (Docker); einen eigenen Server brauchst du dafür nicht
 - [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren): mit dem eigenen Server

@@ -14,11 +14,11 @@ Einen Kranktag trägst du im Tag mit dem Knopf **Krank** und **Speichern** ein. 
 
 - Oben zeigt die Karte „Kranktage“ mit dem Jahr die Zahlen: Kranktage, mit und ohne Attest, Krank im Dienst (kein Kranktag) und bei Startwerten die Tage „aus Startwerten“. Darunter stehen die Krankheitsphasen des Jahres.
 - Zusammenhängende Kranktage bilden eine **Phase**. Wochenenden und freie Tage unterbrechen sie nicht.
-- Bis 3 Tage geht es ohne Attest. Ab dem 4. Tag trägst du das **Attest-Datum** ein: Tag öffnen, **Krank** tippen, dann das Feld **Attest abgegeben am** darunter. Es gilt für alle zusammenhängenden Kranktage; ein gelöschtes Datum entfernt es für die ganze Folge. Beim Eintragen mehrerer Tage kannst du das Attest-Datum gleich mitgeben. Ein Tag mit der Art **Krank mit Attest** zählt auch ohne Datum als Attest.
+- Bis 3 Tage geht es ohne Attest. Ab dem 4. Tag trägst du das **Attest-Datum** ein: auf der Seite **Krank** mit **Attest-Datum eintragen** an der Phase, oder im Tag: **Krank** tippen, dann das Feld **Attest abgegeben am** darunter. Es gilt für alle zusammenhängenden Kranktage; ein gelöschtes Datum entfernt es für die ganze Folge. Beim Eintragen mehrerer Tage kannst du das Attest-Datum gleich mitgeben. Ein Tag mit der Art **Krank mit Attest** zählt auch ohne Datum als Attest.
 
 ![Tag-Blatt: „Art des Tages“ (①) und „Attest abgegeben am“ (②)](bilder/tag-krank-attest.jpg)
 
-- Fehlt das Attest, steht ein Hinweis in [Zu tun](Bedienung-Zu-tun) mit **Attest eintragen**. Der Knopf führt nur zur Seite **Krank**, eintragen musst du es im Tag. Eine Phase, die im Vorjahr begann und noch läuft, zählt mit. Für abgeschlossene vergangene Phasen warnt die App nicht.
+- Fehlt das Attest, steht ein Hinweis in [Zu tun](Bedienung-Zu-tun) mit **Attest eintragen**. Er führt zur Seite **Krank**. Dort springt **Zur Phase …** zur ersten Phase ohne Attest. **Attest-Datum eintragen** öffnet ein Blatt mit dem Feld **Attest abgegeben am**; **Speichern** trägt es für alle Tage der Phase ein. Den Knopf gibt es an jeder Phase mit „Attest fehlt“ oder „ohne Attest“. Eine Phase, die im Vorjahr begann und noch läuft, zählt mit. Für abgeschlossene vergangene Phasen warnt die App nicht.
 
 ![Karte „Zu tun“: „4 Tage krank ohne Attest“ mit Knopf zur Seite Krank](bilder/zutun-attest-fehlt.jpg)
 
@@ -36,7 +36,7 @@ Sonderurlaub und Kind krank sind eigene Arten, keine Kranktage (siehe [Sonderurl
 
 Fehlt die Seite **Krank**, ist das Modul abgeschaltet (**Einstellungen → Module und Profile**).
 
-![Abwesenheit ohne Reiter „Krank“ und „Sondertage“, wenn die Module aus sind](bilder/abwesenheit-ohne-krank.jpg)
+![Abwesenheit mit den Reitern Urlaub und Sondertage, ohne Krank (Modul aus)](bilder/abwesenheit-ohne-krank.jpg)
 
 ## Krank im Dienst
 
@@ -51,6 +51,7 @@ Du hast angefangen zu arbeiten und bist dann krank geworden:
 
 - Die gearbeitete Zeit zählt als Homeoffice oder Büro und in die Quote.
 - Die fehlende Zeit bis zum Tagessoll füllt die App als „Krank im Dienst“ auf. Sie zählt für Soll, Ist und Gleitzeit, aber nicht in die Quote. So entsteht kein Minus im Gleitzeit-Konto.
+- Aufgefüllt wird nur an Tagen mit Soll. An einem freien Tag zählt nur die gearbeitete Zeit.
 
 ![Woche mit einem Tag „Krank im Dienst“: gearbeitete Zeit und aufgefüllte Zeit bis zum Soll](bilder/woche-krank-im-dienst.jpg)
 

@@ -9,7 +9,7 @@ Jede Person nutzt die App danach im Browser. Windows- und Android-App und die We
 | Was | Hinweis |
 |---|---|
 | Ein Rechner, der durchgehend läuft, zum Beispiel eine NAS | etwa Synology mit **Container Manager** (DSM 7.2 oder neuer) oder Linux mit Docker und Docker Compose |
-| Internet beim ersten Start | Docker lädt das Image `python:3.15-slim`. Danach braucht der Server kein Internet, nur zum Synchronisieren über GitHub. |
+| Internet beim ersten Start | Docker lädt das Image `python:3.15-slim`. Danach braucht der Server kein Internet, nur zum Synchronisieren über GitHub und für den Hinweis auf neue Versionen (Abfrage bei GitHub, nur für Admins, abschaltbar). |
 | Ein Name für die Seite im eigenen Netz | zum Beispiel `zeit.example.org`, als DNS-Eintrag im Router oder in der Hosts-Datei |
 | Ein Zertifikat für diesen Namen | Die Anmeldung geht nur über HTTPS (öffentliches Zertifikat oder eigene Zertifikatsstelle). |
 | `Zeiterfassung-Server-Docker.zip` | aus den [Releases](https://github.com/davidsaluda/zeiterfassung-app/releases/latest) |
@@ -81,7 +81,7 @@ Die Datei mit einem Texteditor öffnen. Auf einer Synology: in File Station Rech
 | `ports` `127.0.0.1:8099:8099` | Interner Port einer Person ohne Anmeldung, nur auf dem Gerät selbst (zum Beispiel für ein Smart-Home-System). Er gibt nur `/health`, `/api/heute` und `/api/version` heraus. Eine Person bekommt ihn nur, wenn ein Admin ihn mit `docker exec -it zeiterfassung python /anmeldedienst/anmeldedienst.py person-anlegen <benutzer> [--anzeige "<Name>"] /ablage/personen/<name> --intern 8099` einträgt. Der Datenordner muss ein absoluter Pfad im Container sein. Ohne weitere Angabe fragt der Befehl das Passwort im Terminal ab, darum `-it`. Mit `--passwort-beim-ersten-login` geht es ohne `-it`: Dann gibt der Befehl einen Einmal-Code aus, mit dem die Person ihr Passwort beim ersten Anmelden festlegt. Die Person wirkt erst nach einem Neustart des Containers (`docker restart zeiterfassung`). Wer sich selbst über „Neu anlegen“ anlegt, hat keinen, dann antwortet unter 8099 nichts. Nicht gebraucht: Zeile löschen. |
 | `PFOERTNER_SICHER=1` | Cookies nur über HTTPS. Auf `1` lassen. |
 | `PFOERTNER_PROXY` | Auskommentiert. Adresse, mit der dein Proxy beim Container ankommt, zum Beispiel `192.0.2.5`. Steht der Proxy auf demselben Gerät (etwa der Reverse-Proxy der Synology): meist das Gateway des Docker-Netzes (*Container Manager → Netzwerk*). Der Proxy muss `X-Forwarded-For` mitschicken. Ohne den Eintrag zählen alle Anfragen über den Proxy als eine Adresse, und Fremde könnten die Anmeldung für alle sperren. Außerdem nennt `/health` dann auch von innen nur Status und Version, und beim Start steht ein Hinweis im Protokoll. |
-| `dns` | Auskommentiert. Nur zum Synchronisieren über GitHub: Kann der Container `api.github.com` nicht auflösen, die Zeilen `# dns:` und `#   - <dns-ip>` einkommentieren und den eigenen DNS-Server eintragen, zum Beispiel `192.0.2.1`. |
+| `dns` | Auskommentiert. Nur für Verbindungen zu GitHub (Synchronisieren über GitHub, Hinweis auf neue Versionen): Kann der Container `api.github.com` nicht auflösen, die Zeilen `# dns:` und `#   - <dns-ip>` einkommentieren und den eigenen DNS-Server eintragen, zum Beispiel `192.0.2.1`. |
 | `PFOERTNER_PROFILE` | Auskommentiert, freiwillig. Ordner mit Profilen (`*.json`), die jede neue Person zusätzlich bekommt. Dazu auch die auskommentierte Zeile `# - ./profile-vorlage:/profile-vorlage:ro` unter `volumes` einkommentieren und den Ordner `profile-vorlage` neben `compose.yaml` anlegen, sonst findet der Container keine Profile. |
 | `volumes` `./data`, `./ablage` | Hier liegen die Daten. Nicht ändern, solange die Ordner neben `compose.yaml` liegen sollen. |
 | `user` | Der Container läuft als dein Benutzer (`PUID:PGID` aus `.env`), nicht als root. Nicht ändern; die Nummern stehen in `.env`, siehe [Eigene ID ermitteln](#eigene-id-ermitteln). Die Ordner `data` und `ablage` gehören diesem Benutzer, siehe [Ordner dem Benutzer geben](#ordner-dem-benutzer-geben). |
@@ -171,7 +171,7 @@ Danach `https://zeit.example.org` im Browser öffnen: Die Anmeldeseite muss ersc
 
 ### Was `/health` zeigt
 
-Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die letzte Nachtsicherung ist und wie viel Platz frei ist, sehen nur angemeldete Admins und Abfragen aus dem Container selbst. Das klappt nur, wenn `PFOERTNER_PROXY` eingetragen ist; ohne den Eintrag bekommt jede Abfrage die kurze Antwort, und beim Start steht ein Hinweis im Protokoll. Der Healthcheck von Docker braucht nur den Status, ihm reicht die kurze Antwort.
+Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die letzte Nachtsicherung ist und wie viel Platz frei ist, sehen nur angemeldete Admins und Abfragen aus dem Container selbst. Für Abfragen aus dem Container klappt das nur, wenn `PFOERTNER_PROXY` eingetragen ist; ohne den Eintrag bekommen sie die kurze Antwort (angemeldete Admins sehen immer alles), und beim Start steht ein Hinweis im Protokoll. Der Healthcheck von Docker braucht nur den Status, ihm reicht die kurze Antwort.
 
 ## Einrichten
 
@@ -212,7 +212,7 @@ Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die le
   ![Abmelden-Seite mit gesetztem Häkchen „Gemeinsamer Rechner: diesen Browser vergessen“](bilder/nas-abmelden-seite.jpg)
 
 - **Name ändern:** unter **Einstellungen → Geräte und Anmeldung**, Karte „Person“: Anzeigename und Benutzername (oder E-Mail-Adresse). Deine Daten hängen an einer festen Kennung, darum bleibst du angemeldet und nichts geht verloren.
-- **Meinen Zugang löschen:** auf derselben Karte, nur mit deinem Passwort. Deine Daten kommen in den Papierkorb des Servers; ein Admin kann sie wiederherstellen oder endgültig löschen.
+- **Meinen Zugang löschen:** auf derselben Karte, nur mit deinem Passwort. Deine Daten liegen danach auf dem Server unter „Gelöschte Personen“; ein Admin kann sie dort wiederherstellen oder endgültig löschen.
 
   ![Einstellungen, „Geräte und Anmeldung“: Karte „Person“ mit Anzeigename, Benutzername und „Meinen Zugang löschen“](bilder/nas-person-karte.jpg)
 
@@ -242,7 +242,7 @@ Eine neue Version des Servers meldet die App im Browser selbst mit dem Band **Ne
 
 ![Band „Neue Version bereit“](bilder/nas-neue-version-bereit.jpg)
 
-**Hinweis auf neue Versionen (nur Admins):** Der Server fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version, erst nachdem ein Admin die App geöffnet hat. Gibt es eine neuere, steht es für Admins unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Server-Docker.zip` im Browser; installieren wie unter [Neue Version installieren](#neue-version-installieren). Der Server lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse des Servers, sonst nichts. Abschalten (nur Admins): **Einstellungen → Über die App**, Karte „Neue Version“, Schalter „Alle 30 Tage nach einer neuen Version fragen“.
+**Hinweis auf neue Versionen (nur Admins):** Der Server fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version, erst nachdem ein Admin die App geöffnet hat. Gibt es eine neuere, steht es für Admins unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Server-Docker.zip` im Browser; installieren wie unter [Neue Version installieren](#neue-version-installieren). Der Server lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse des Servers, sonst nichts. Abschalten (nur Admins): **Einstellungen → Über die App**, Karte „Neue Version“, Schalter „Nach einer neuen Version fragen“. Mit **Jetzt auf Update prüfen** in derselben Karte fragt der Server sofort bei GitHub nach, auch wenn der Schalter aus ist (höchstens einmal je Minute). Gibt es eine neuere Version, steht darunter der Link **Jetzt aktualisieren**, sonst „Aktuell. Du hast die neueste Version.“ Personen ohne Admin-Recht fragen mit dem Knopf nur den eigenen Server.
 
 Am iPhone die Adresse mit `/mobil/` am Ende zum Home-Bildschirm hinzufügen ([Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren#iphone-ipad-und-browser-am-server)).
 

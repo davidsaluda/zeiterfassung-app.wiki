@@ -20,7 +20,7 @@ Andere Wege (Cloud-Ordner, eigener Server, Koppeln): [Synchronisieren: Überblic
 | Was | Hinweis |
 |---|---|
 | Ein GitHub-Konto | kostenlos unter [github.com/signup](https://github.com/signup) |
-| Ein Sync-Passwort | mindestens 8 Zeichen, **auf allen Geräten dasselbe**, nicht wiederherstellbar: [Sync-Passwort](Synchronisieren#sync-passwort) |
+| Ein Sync-Passwort | mindestens 12 Zeichen, **auf allen Geräten dasselbe**, nicht wiederherstellbar: [Sync-Passwort](Synchronisieren#sync-passwort) |
 | Die App auf jedem Gerät | alle Geräte auf **dieselbe Version** bringen: [Windows](Windows#neue-version-installieren), [Android](Android#neue-version-installieren), [Web-App](iPhone-iPad-Browser#neue-version-laden), [Server (Docker)](Server-Docker#neue-version-installieren) |
 
 ## Schritt 1: Repo anlegen
@@ -30,7 +30,7 @@ Einmal, bei GitHub:
 1. Bei GitHub anmelden.
 2. Oben rechts auf **+**, dann **New repository**.
 3. **Repository name:** zum Beispiel `zeiterfassung-daten`.
-4. **Private** wählen. Ein öffentliches Repo geht auch, aber dann kann jeder die verschlüsselten Dateien abrufen.
+4. **Private** wählen. Mit einem öffentlichen Repo verbindet die App nicht.
 5. Sonst nichts ankreuzen (kein README, kein .gitignore, keine Lizenz).
 6. **Create repository**. Das Repo bleibt leer, die App legt ihre Dateien selbst an.
 
@@ -77,14 +77,16 @@ Ist noch nichts eingerichtet:
 
    ![Schritt 4 von 4: Zum ersten Mal synchronisieren](bilder/sync-einrichten-erste.jpg)
 
-Ist schon ein anderer Weg eingerichtet: auf der Seite zur Karte **GitHub als Speicherort** gehen, Repo und Token eintragen und **Mit GitHub verbinden**.
+Ist schon ein anderer Weg eingerichtet: auf der Seite **Anderen Speicherort einrichten** aufklappen, in der Karte **GitHub als Speicherort** Repo und Token eintragen und **Mit GitHub verbinden**.
 
 ### Web-App (iPhone, iPad, Browser)
 
-1. Am iPhone und iPad die Web-App erst zum Home-Bildschirm legen und nur von dort starten: [Installieren](iPhone-iPad-Browser#installieren).
-2. **Daten → Sicherung** öffnen. In der Karte „Passwort der Sicherung“ das Sync-Passwort zweimal eingeben und **Passwort festlegen**. Safaris „starkes Passwort“ **nicht** übernehmen.
+Das gilt für die Web-App von GitHub Pages. Die Web-App vom eigenen Server synchronisiert nur mit diesem Server, nicht über GitHub.
 
-   ![Web-App am Handy: Karte „Passwort der Sicherung“ zum Festlegen des Sync-Passworts](bilder/github-webapp-passwort.jpg)
+1. Am iPhone und iPad die Web-App erst zum Home-Bildschirm legen und nur von dort starten: [Installieren](iPhone-iPad-Browser#installieren).
+2. **Daten → Sicherung** öffnen. In der Karte „Sichern“, Abschnitt „Passwort der Sicherung“, das Sync-Passwort (mindestens 12 Zeichen) zweimal eingeben und **Passwort festlegen**. Safaris „starkes Passwort“ **nicht** übernehmen.
+
+   ![Web-App am Handy: Abschnitt „Passwort der Sicherung“ zum Festlegen des Sync-Passworts](bilder/github-webapp-passwort.jpg)
 
 3. **Daten → Synchronisieren** öffnen.
 4. In der Karte **GitHub als Speicherort** unter **Repo (konto/name)** das Repo und unter **Token** das Token eintragen.
@@ -103,7 +105,7 @@ Auch ein eigener Server kann über GitHub synchronisieren, rund um die Uhr. Jede
 3. Unter „Passwort für Synchronisieren und Sicherung“ das Sync-Passwort zweimal eingeben, **Passwort festlegen**.
 4. In der Karte **GitHub als Speicherort** Repo und Token eintragen, **Mit GitHub verbinden**.
 
-   ![Seite des eigenen Servers: Synchronisieren mit „GitHub als Speicherort“ und Passwort für Synchronisieren und Sicherung](bilder/github-server-verbinden.jpg)
+   ![Seite des eigenen Servers: unter „Anderen Speicherort einrichten“ die Karte „GitHub als Speicherort“ mit Repo, Token und „Mit GitHub verbinden“](bilder/github-server-verbinden.jpg)
 
 5. **Jetzt synchronisieren**.
 
@@ -124,7 +126,7 @@ Fehlt die Karte „GitHub als Speicherort“: unter **Einstellungen → Module u
 
 **Weg A, auf jedem Gerät von Hand:** wie in [Schritt 3](#schritt-3-verbinden), mit demselben Sync-Passwort, demselben Repo und demselben (oder einem eigenen) Token.
 
-**Weg B, Koppeln per Code (Windows, Android):** Beide Geräte im selben WLAN oder VPN. Am verbundenen Gerät **Code anzeigen**, am neuen Gerät den Code eingeben oder scannen, **Koppeln**. Repo, Token und Sync-Passwort kommen von selbst mit. Einzelheiten: [Koppeln per Code](Synchronisieren#koppeln-per-code).
+**Weg B, Koppeln per Code (Windows, Android):** Beide Geräte im selben WLAN oder VPN. Am verbundenen Gerät **Code anzeigen**, am neuen Gerät den Code eingeben oder scannen, **Koppeln**. Repo, Token und Sync-Passwort kommen von selbst mit (GitHub nur mit fein abgestuftem Token und privatem Repo; sonst nennt die App den Grund). Einzelheiten: [Koppeln per Code](Synchronisieren#koppeln-per-code).
 
 ![Am Handy: QR-Code und Code zum Koppeln, Repo und Token kommen von selbst mit](bilder/github-koppeln-handy.jpg)
 
@@ -168,6 +170,7 @@ Fehler beim Verbinden stehen am Feld (Repo oder Token), in der Karte „GitHub a
 
 | Meldung oder Zeichen | Ursache und Abhilfe |
 |---|---|
+| „GitHub: Bitte ein fein abgestuftes Token nehmen (beginnt mit github_pat_) …“ | Ein klassisches Token (ghp_…) nimmt die App nicht an, es dürfte in alle Repos des Kontos. Ein Fine-grained token nur für dieses Repo anlegen ([Schritt 2](#schritt-2-token-anlegen)). |
 | „GitHub: das Repo als konto/name angeben …“ | Repo ohne Schrägstrich oder Token nicht ganz eingefügt. Repo als `konto/name` eintragen, Token vollständig einsetzen. |
 | „Dieses Repo gibt es bei GitHub nicht, oder das Token darf es nicht sehen.“ | Repo-Name falsch geschrieben, oder das Token gilt für ein anderes Repo. Namen prüfen, notfalls neues Token nur für dieses Repo. |
 | „GitHub ist nicht erreichbar oder lehnt das Token ab. Bitte Verbindung und Token prüfen.“ | Beim Verbinden: kein Internet oder Token falsch. Verbindung prüfen, Token neu einsetzen. |
@@ -179,10 +182,10 @@ Fehler beim Verbinden stehen am Feld (Repo oder Token), in der Karte „GitHub a
 | „Ein anderes Gerät wartet“ | Ein neues Gerät ist dazugekommen. Hier einmal das Sync-Passwort eingeben (dasselbe wie dort). |
 | „Die Sync-Datei eines anderen Geräts ist ungültig und wurde nicht übernommen.“ | Meist hat ein Gerät eine ältere Version. Alle Geräte auf dieselbe Version bringen. |
 | „Ein anderes Gerät benutzt eine neuere Version der App …“ | Dieses Gerät aktualisieren. |
-| „Dieses Repo ist öffentlich.“ | Bei GitHub unter **Settings → General → Danger Zone** auf privat stellen. |
+| „Dieses Repo ist öffentlich.“ | Beim Verbinden: Die App verbindet nicht. Bei einer älteren Verbindung: Jeder kann die verschlüsselten Dateien abrufen. Bei GitHub unter **Settings → General → Danger Zone** auf privat stellen, dann erneut **Mit GitHub verbinden**. |
 | **Jetzt synchronisieren** ist grau | Erst das Sync-Passwort festlegen und mit GitHub verbinden. |
 | Änderung kommt auf einem Gerät nicht an | Die App dort schließen und wieder öffnen oder **Jetzt synchronisieren**. Im Hintergrund kommt sie spätestens nach 15 Minuten an. Die Web-App synchronisiert nur, solange sie offen ist. |
 
-![Statuszeile „Bitte prüfen“: fehlgeschlagen, GitHub lehnt das Token ab](bilder/github-meldung-token.jpg)
+![Meldung: „GitHub lehnt das Token ab oder es darf in dieses Repo nicht schreiben.“](bilder/github-meldung-token.jpg)
 
 Meldungen beim eigenen Server: [Server (Docker): Fragen und Fehler](Server-Docker-Fragen-und-Fehler#synchronisieren-mit-dem-server). Allgemeine Fragen: [Fragen und Fehler](Fragen-und-Fehler).

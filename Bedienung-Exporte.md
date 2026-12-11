@@ -14,6 +14,8 @@
 
 Ohne Einträge zeigt die Seite „Noch keine Einträge“. Die ganze Datenbank gibt es nicht hier, sondern unter **Daten → Sicherung** mit **Sicherung herunterladen** (siehe [Sicherung](Bedienung-Daten-und-Sync#sicherung)). Den Nachweis für deinen Arbeitgeber erstellst du im Reiter **Monatsnachweis** (siehe [Monatsnachweis](#monatsnachweis)).
 
+Schneller geht es auf der Seite **Monat**, Karte **Im Monat**: **Monats-PDF** im Kopf der Karte lädt das PDF des Monats, **Monatsnachweis** öffnet den Nachweis desselben Monats.
+
 Einzelne Formate lassen sich abschalten: **Einstellungen → Module und Profile** (PDF, Excel und Word, CSV, Kalender). Abgeschaltete Formate fehlen dann überall.
 
 ## Formate
@@ -24,14 +26,14 @@ Welches Format wofür:
 |---|---|---|
 | **Monat** | PDF, Excel, CSV | alle Tage eines Monats mit Homeoffice, Büro und Ist. PDF zum Ausdrucken und Ablegen, Excel und CSV für eine Tabellenkalkulation oder andere Programme. |
 | **Homeoffice-Übersicht** | PDF, Excel | die Jahreswerte für die Steuererklärung: Quote, Tage im Homeoffice und im Büro, Stunden, Abwesenheiten (siehe [Homeoffice-Übersicht](#homeoffice-übersicht)). |
-| **Kalender (Abwesenheiten)** | .ics für ein Jahr oder alle Jahre, dazu **in Kalender übernehmen** | Erholungsurlaub, Angesparter Urlaub (getrennte Termine), Gleittage, Krank (auch mit Attest), Familientag, Elternzeit, Freizeitausgleich, Sonderurlaub und Kind krank als ganztägige Termine im Kalender deines Geräts. „Krank im Dienst“ steht nicht darin. |
+| **Kalender (Abwesenheiten)** | .ics für ein Jahr oder alle Jahre, dazu **in Kalender übernehmen** | Erholungsurlaub, Angesparter Urlaub (getrennte Termine), Gleittage, Krank (auch mit Attest), Familientag, Elternzeit, Freizeitausgleich, Sonderurlaub, Kind krank und Dienstbefreiung (ganzer Tag) als ganztägige Termine im Kalender deines Geräts. „Krank im Dienst“ und stundenweise Dienstbefreiung stehen nicht darin. |
 | **Alle erfassten Tage** | CSV | alle Tage aller Jahre mit Datum, Art und Stunden, zum Beispiel für eine eigene Auswertung. |
 | **Monatsnachweis** | PDF, Word | der Nachweis für deinen Arbeitgeber (eigene Seite, siehe [Monatsnachweis](#monatsnachweis)). Word gibt es nur hier. |
 | **Jahresrückblick** | PDF | Knopf **Jahres-PDF** auf **Homeoffice → Jahr** (ohne Homeoffice: **Jahr**), nur mit dem Modul „Export: PDF“; nicht auf der Export-Seite (siehe [Jahresrückblick](Bedienung-Homeoffice-Quote#jahresrückblick)). |
 
 Andere Formate (Word außer beim Monatsnachweis, ODT, ODS, Markdown, Text, JSON, XML) gibt es als Export nicht mehr. Deine ganze Datenbank sicherst du unter **Daten → Sicherung**.
 
-- **Kappzeit:** Hat ein Tag Kappzeit, haben die Monatsdatei (PDF, Excel), der Monatsnachweis mit Zeiten und die CSV „Alle Tage“ eine Spalte Kappzeit (siehe [Kappzeit](Bedienung-Zeiten-und-Stempeluhr#kappzeit)).
+- **Kappzeit:** Hat ein Tag Kappzeit, haben die Monatsdatei (PDF, Excel, CSV), der Monatsnachweis mit Zeiten und die CSV „Alle Tage“ eine Spalte Kappzeit (siehe [Kappzeit](Bedienung-Zeiten-und-Stempeluhr#kappzeit)).
 - **Zählt nicht:** Ein älterer Eintrag, der nicht zählt (kein Werktag oder ein Abschnitt mit 0 Std.), steht in PDF, Excel, Word und im Monatsnachweis mit „Zählt nicht: kein Werktag.“ bzw. „Zählt nicht: Elternzeit (0 Std.).“ in der Anmerkung, in der CSV in der letzten Spalte **hinweis**, im Kalender gar nicht. Die Aufforderung „Bitte ändern oder leeren.“ zeigt nur die App.
 - **Zeitumstellung:** Reicht die Zeit eines Tages über die Zeitumstellung, steht in der Monatsdatei (PDF, Excel), im Monatsnachweis und in der CSV des Monats (Spalte **hinweis**) der Hinweis „Zeitumstellung“. Dann ergibt Kommen bis Gehen minus Pause eine Stunde mehr oder weniger als die Stunden.
 - **Sicher:** CSV- und Excel-Dateien sind gegen Formeln und Steuerzeichen geschützt. Eine Tabellenkalkulation führt darin nichts aus.
@@ -50,7 +52,7 @@ So sehen die Dateien aus (Beispiel mit Demo-Daten der erfundenen Person Max Must
 
 ![Monat als Excel](bilder/export-monatsbericht-excel.png)
 
-**CSV:** eine Zeile je Tag mit Datum, Wochentag, Feiertag, Arbeitstag, Soll, HO, Büro, Kommen, Gehen, Pause, Art, Notiz, Attest und aufgefüllter Zeit. Hat ein Tag im Monat einen alten Eintrag, der nicht zählt, oder Zeit über die Zeitumstellung, kommt die letzte Spalte **hinweis** dazu. Trennzeichen ist das Semikolon.
+**CSV:** eine Zeile je Tag mit Datum, Wochentag, Feiertag, Arbeitstag, Soll, HO, Büro, Kommen, Gehen, Pause, Art, Notiz, Attest und aufgefüllter Zeit. Hat ein Tag im Monat Kappzeit, kommt nach Pause die Spalte **kappzeit** dazu, mit stundenweiser Dienstbefreiung am Ende die Spalte **dienstbefreiung**. Hat ein Tag im Monat einen alten Eintrag, der nicht zählt, oder Zeit über die Zeitumstellung, kommt als letzte die Spalte **hinweis** dazu. Trennzeichen ist das Semikolon.
 
 ![Monat als CSV](bilder/export-monat-csv.png)
 
@@ -66,7 +68,7 @@ So sehen die Dateien aus (Beispiel mit Demo-Daten der erfundenen Person Max Must
 
 ### Alle erfassten Tage
 
-**CSV:** eine Zeile je erfasstem Tag mit Datum, Art, Stunden, Kommen, Gehen, Pause, Notiz, Attest und Konto, bei alten Einträgen, die nicht zählen, dazu die letzte Spalte **hinweis**. Trennzeichen ist das Semikolon.
+**CSV:** eine Zeile je erfasstem Tag mit Datum, Art, Stunden im Homeoffice und im Büro (als Zeit und in Minuten), Kommen, Gehen, Pause, Notiz, Attest und Konto. Bei Kappzeit kommt nach Pause die Spalte **kappzeit** dazu, bei stundenweiser Dienstbefreiung am Ende **dienstbefreiung** und **dienstbefreiung_minuten**, bei alten Einträgen, die nicht zählen, als letzte **hinweis**. Trennzeichen ist das Semikolon.
 
 ![Alle erfassten Tage als CSV](bilder/export-alle-tage-csv.png)
 
@@ -112,7 +114,7 @@ Das steht im Nachweis:
 
 - oben Name, Arbeitgeber und Personalnummer. Diese trägst du unter **Einstellungen → Person und Startwerte**, Karte „Kopf des Monatsnachweises“ ein. Leere Felder bleiben als Zeile zum Ausfüllen von Hand. Fehlt alles, weist die Seite darauf hin.
 - jeder Tag des Monats mit den gearbeiteten Stunden und einer Anmerkung, freie Tage grau
-- die Summen: Arbeitsstunden immer, Erholungsurlaub, Angesparter Urlaub (eigene Summe), Gleittage und Freizeitausgleich nur, wenn sie über 0 liegen und ihr Modul an ist (auf der Seite, im PDF und im Word)
+- die Summen: Arbeitsstunden immer, Erholungsurlaub, Angesparter Urlaub (eigene Summe), Gleittage, Freizeitausgleich und Dienstbefreiung (Tage und stundenweise) nur, wenn sie über 0 liegen und ihr Modul an ist (auf der Seite, im PDF und im Word)
 - am Ende die Unterschrift
 
 Das steht nicht darin:
@@ -166,7 +168,7 @@ Die Jahreswerte (Quote, Stunden, Tage) siehst du unter **Auswertung → Steuer**
 2. In der Vorschau die ersten Werte prüfen: Quote, Tage im Homeoffice (nur HO), Tage im Büro (auch mit HO am selben Tag), Stunden.
 3. Format tippen: PDF oder Excel.
 
-**PDF:** die Jahreswerte (Tage im Homeoffice und im Büro, Stunden, HO-Quote; Urlaub, Gleittage, Kranktage, Elternzeit, Sonderurlaub und Kind krank nur, wenn es sie im Jahr gibt und ihr Modul an ist), darunter die Kranktage mit Von, Bis und Attest.
+**PDF:** die Jahreswerte (Tage im Homeoffice und im Büro, Stunden, HO-Quote; Erholungsurlaub, Angesparter Urlaub, Gleittage, Kranktage, Krank im Dienst, Elternzeit, Sonderurlaub, Kind krank und Dienstbefreiung nur, wenn es sie im Jahr gibt und ihr Modul an ist), darunter die Kranktage mit Von, Bis und Attest.
 
 ![Homeoffice-Übersicht als PDF](bilder/export-homeoffice-uebersicht-pdf.png)
 

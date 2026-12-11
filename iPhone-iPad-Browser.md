@@ -30,7 +30,7 @@ Du brauchst Safari 17.2 oder neuer (iOS/iPadOS 17.2), Chrome oder Edge 125 oder 
 
 Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
 
-![Handy: leere Übersicht mit der Karte „Erster Start“ und „Mit Beispieldaten ausprobieren“](bilder/handy-erster-start.jpg)
+![Handy: Karte „Erster Start“ mit der Frage „Nutzt du die App schon auf einem anderen Gerät?“](bilder/handy-erster-start.jpg)
 
 1. „Nutzt du die App schon auf einem anderen Gerät?“: **Nein, neu beginnen**. Hast du die App schon woanders, wähle **Ja, Daten holen**. Dann holst du alles per Synchronisieren (siehe [Synchronisieren](#synchronisieren)).
 2. „Wie arbeitest du?“ (nur wenn mindestens zwei Vorlagen eingeschaltet sind): **Nur Zeiterfassung**, **Mit Homeoffice-Grenze** oder **Büro + Homeoffice** wählen. Danach geht es von selbst weiter.
@@ -40,7 +40,8 @@ Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
 3. Bundesland wählen (für die Feiertage).
 4. Stunden pro Woche und Arbeitstage eintragen.
 5. Nur bei „Mit Homeoffice-Grenze“: die Grenze in Prozent eintragen.
-6. Urlaubstage pro Jahr eintragen, dann **Fertig**.
+6. Urlaubstage pro Jahr eintragen.
+7. „Seit wann erfasst du hier?“: **Ab heute** oder **Seit Jahresbeginn** wählen, dann **Fertig**. **Fertig, dann zu den Startwerten** speichert und öffnet gleich die Startwerte (dein Stand dieses Jahres bis gestern).
 
 Mit **Weiter** und **Zurück** wechselst du die Schritte. **Überspringen** beendet die Einrichtung, dann gelten die Regeln der Vorlage. Alles lässt sich danach unter **Einstellungen** ändern.
 
@@ -68,12 +69,12 @@ Mehr dazu, in der Reihenfolge der Hilfe: [Erste Schritte](Bedienung-Erste-Schrit
 
 Unter **Daten → Sicherung**:
 
-1. Karte „Passwort der Sicherung“: ein Passwort eintragen (mindestens 8 Zeichen), wiederholen, **Passwort festlegen**. Notiere es sicher, zum Beispiel im Passwort-Manager. Am iPhone nicht das „starke Passwort“ von Safari übernehmen.
-2. Karte „Verschlüsselte Sicherung“: **Sicherung erstellen** tippen.
+1. Karte „Sichern“, Abschnitt „Passwort der Sicherung“: ein Passwort eintragen (mindestens 12 Zeichen), wiederholen, **Passwort festlegen**. Notiere es sicher, zum Beispiel im Passwort-Manager. Am iPhone nicht das „starke Passwort“ von Safari übernehmen.
+2. Darunter **Sicherung erstellen** tippen.
 3. **Neueste Sicherung als Datei speichern** tippen.
 4. Die Datei außerhalb der App ablegen. Am iPhone und iPad: **In Dateien sichern**, zum Beispiel in deinen Cloud-Speicher.
 
-![Web-App am iPhone: Daten → Sicherung mit „Sicherung erstellen“, „Neueste Sicherung als Datei speichern“ und Wiederherstellen aus Datei](bilder/handy-sicherung-webapp.jpg)
+![Web-App am iPhone: Daten → Sicherung mit „Sicherung erstellen“ und „Neueste Sicherung als Datei speichern“](bilder/handy-sicherung-webapp.jpg)
 
 Erst die gespeicherte Datei schützt dich. Die Zeile „Zuletzt als Datei gespeichert“ zeigt, wann das war. Unter **Aufbewahren** stellst du ein, wie viele Sicherungen in der App bleiben (3, 7, 14 oder 30).
 
@@ -83,10 +84,10 @@ Erst die gespeicherte Datei schützt dich. Die Zeile „Zuletzt als Datei gespei
 
 **Wiederherstellen**, auch auf einem neuen Gerät oder nachdem der Speicher geleert wurde:
 
-1. Unter **Daten → Sicherung** zum Abschnitt „Aus einer Sicherungsdatei wiederherstellen“ gehen.
+1. Unter **Daten → Sicherung** zur Karte „Wiederherstellen“ gehen.
 2. **Datei auswählen** tippen und die gespeicherte Datei (`.zsich`) wählen.
 3. Das Passwort der Sicherung eingeben.
-4. **Aus Datei wiederherstellen …** tippen und bestätigen. Der jetzige Stand wird vorher gesichert.
+4. **Wiederherstellen …** tippen und bestätigen. Der jetzige Stand wird vorher gesichert.
 
 **Ohne das Passwort ist die Sicherung nicht lesbar.** Niemand kann es zurückholen. Synchronisierst du, ist es zugleich das Sync-Passwort: ein Passwort für Sicherung und Synchronisieren.
 
@@ -112,6 +113,8 @@ Das Sync-Passwort ist das Passwort der Sicherung (siehe oben). Auf allen Geräte
 
 Die Web-App holt neue Versionen selbst. Sie schaut beim Zurückkehren in die App und alle 15 Minuten bei ihrer eigenen Adresse nach. Gibt es eine neue Version, meldet sie „Es gibt eine neue Version der App. Bitte neu laden.“, und oben steht das Band **Neue Version bereit**. Tippe auf **Neu laden**. Deine Daten bleiben. Mehr: [Neue Version (Web-App)](Bedienung-Daten-und-Sync#neue-version-web-app).
 
+Sofort nachsehen: **Einstellungen → Über die App**, Karte „Neue Version“, **Jetzt auf Update prüfen**. Die Web-App fragt dabei nur ihre eigene Adresse, nicht GitHub.
+
 ![Web-App am Handy: Band „Neue Version bereit“ mit dem Knopf „Neu laden“](bilder/handy-neue-version-band.jpg)
 
 Synchronisierst du, bring auch die anderen Geräte auf dieselbe Version.
@@ -126,7 +129,7 @@ Beim Start hält sich die App zurück: Synchronisieren und die Suche nach einer 
 - Die Seite hat eine eigene Datenschutzerklärung: [Datenschutzerklärung der Web-App](https://davidsaluda.github.io/zeiterfassung-app/datenschutz.html).
 - Unter **Daten → Sicherung** zeigt die Zeile „Speicher im Gerät“, ob das Gerät zugesagt hat, den Speicher nicht von selbst zu leeren („dauerhaft“) oder nicht („nicht zugesagt“).
 
-  ![Web-App am iPhone: Karte „Verschlüsselte Sicherung“ mit den Zeilen „Ziel: Speicher dieser App im Browser“, „Speicher im Gerät“ und „Zuletzt als Datei gespeichert“](bilder/handy-daten-im-geraet.jpg)
+  ![Web-App am iPhone: Abschnitt „Verschlüsselte Sicherung“ der Karte „Sichern“ mit den Zeilen „Ziel: Speicher dieser App im Browser“, „Speicher im Gerät“ und „Zuletzt als Datei gespeichert“](bilder/handy-daten-im-geraet.jpg)
 
 ## Fragen und Fehler
 

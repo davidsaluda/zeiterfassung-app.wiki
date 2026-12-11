@@ -59,7 +59,7 @@ Die Seiten folgen den Gruppen der Hilfe in der App:
   ![Karte „Diese Woche“ mit Balken, Ist, Soll und Saldo](bilder/home-wochenziel.jpg)
 - Gleitzeit-Konto mit Verlauf und Freizeitkonto (Arbeit an Wochenenden und Feiertagen)
 - Urlaub mit Übertrag und Angespartem Urlaub, Gleittage, Familientage, Urlaubsplanung und Vorschläge für Brückentage (ab 1. November auch für das Folgejahr)
-- Krank und Attest, auch mehrere Tage am Stück (die App erinnert, wenn ein Attest fehlt), Sonderurlaub, Kind krank
+- Krank und Attest, auch mehrere Tage am Stück (die App erinnert, wenn ein Attest fehlt), Sonderurlaub, Kind krank, Dienstbefreiung (ganzer Tag oder stundenweise, zum Beispiel ein Arzttermin)
 - Homeoffice-Quote mit einstellbarer Grenze, oder ohne Grenze, ohne Homeoffice oder nur Homeoffice
 - Monatsnachweis für den Arbeitgeber mit Unterschrift (Ort und Datum wählbar, auf Wunsch zweite Unterschrift)
 - Homeoffice-Übersicht und Export als PDF, Excel und CSV, Monatsnachweis auch als Word, dazu Kalender (.ics)
@@ -70,7 +70,7 @@ Die Seiten folgen den Gruppen der Hilfe in der App:
 - Synchronisieren zwischen mehreren eigenen Geräten (wenn gewünscht), immer verschlüsselt: über GitHub, den eigenen Server, einen Cloud-Ordner oder direkt von Gerät zu Gerät
 - Sicherung als Datei, auf Windows jeden Tag von selbst, auf Android verschlüsselt in einen Cloud-Ordner
 - Hell und Dunkel (ab Werk folgt die App dem System), 6 Akzentfarben, drei Hintergründe
-- Hinweis auf neue Versionen: Windows und Android alle 30 Tage, nach einer Fehlantwort am nächsten Tag erneut (ab Werk an, abschaltbar), die Web-App von selbst
+- Neue Versionen: Windows und Android laden sie selbst, prüfen die Signatur und installieren sie beim nächsten Start (ab Werk an, abschaltbar unter **Einstellungen → Über die App**). Sie fragen täglich, ohne „Updates automatisch installieren“ alle 30 Tage, nach einer Fehlantwort am nächsten Tag erneut. Der Server (Docker) meldet neue Versionen den Admins unter **Zu tun**. Die Web-App holt sie von ihrer eigenen Adresse. **Jetzt auf Update prüfen** fragt sofort nach.
 - Hilfe in der App mit Suche und der Hilfe zur Seite, auf der du gerade bist
 
 ## Downloads und Hilfe

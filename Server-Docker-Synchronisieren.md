@@ -2,7 +2,7 @@
 
 Du hast einen eigenen Server mit der Zeiterfassung ([Server (Docker)](Server-Docker))? Dann synchronisieren Windows, Android und die Web-App am iPhone direkt mit ihm. Jede Person verbindet nur ihre eigenen Geräte, mit ihrem eigenen Benutzernamen. Oben in der App zeigt das Sync-Symbol den Stand, ein Tipp darauf synchronisiert sofort.
 
-![Liste „So synchronisiert diese Fassung“ auf der Seite Daten → Synchronisieren](bilder/synchronisieren.jpg)
+![Daten → Synchronisieren, aufgeklappt „Anderen Speicherort einrichten“: Liste „So synchronisiert diese Fassung“ (Server)](bilder/synchronisieren.jpg)
 
 ## Windows und Android mit dem Server verbinden
 
@@ -17,13 +17,13 @@ Du hast einen eigenen Server mit der Zeiterfassung ([Server (Docker)](Server-Doc
    ![Schritt 2 von 4: Adresse des eigenen Servers](bilder/sync-einrichten-server.jpg)
 
 5. Bei **Benutzername (nur bei einem Server mit Anmeldung)** den Benutzernamen eintragen, nicht den Anzeigenamen.
-6. Bei **Passwort beim Server (wird nicht gespeichert)** das Passwort der Anmeldeseite eintragen. Dann **Weiter**. Das Gerät bekommt einen eigenen Geräte-Schlüssel, und es geht weiter mit Schritt 3. In der vollen Karte (**Alle Einstellungen zeigen**) steht dann „Beim Server angemeldet als Gerät“ mit dem Namen des Geräts.
+6. Bei **Passwort beim Server (wird nicht gespeichert)** das Passwort der Anmeldeseite eintragen. Dann **Weiter**. Das Gerät bekommt einen eigenen Geräte-Schlüssel, und es geht weiter mit Schritt 3. In der Karte „Eigener Server als Speicherort“ (nach **Alle Einstellungen zeigen**) steht dann „Beim Server angemeldet als Gerät“ mit dem Namen des Geräts.
 
-   In der vollen Karte „Mit anderen Geräten synchronisieren“ meldet die App „Der Server verlangt eine Anmeldung …“, solange das Gerät noch nicht angemeldet ist:
+   In der Karte „Eigener Server als Speicherort“ meldet die App „Der Server verlangt eine Anmeldung …“, solange das Gerät noch nicht angemeldet ist:
 
-   ![Volle Karte „Mit anderen Geräten synchronisieren“: Der Server verlangt eine Anmeldung](bilder/sync-server-anmeldung.jpg)
+   ![Karte „Eigener Server als Speicherort“: Der Server verlangt eine Anmeldung](bilder/sync-server-anmeldung.jpg)
 
-7. Schritt „Sync-Passwort festlegen“ (entfällt, wenn schon ein Passwort festgelegt ist, z. B. das Passwort der Sicherung): das Sync-Passwort (mindestens 8 Zeichen) zweimal eintragen, dann **Weiter**. Auf allen Geräten und am Server dasselbe ([Sync-Passwort](Synchronisieren#sync-passwort)). Am Desktop und am Server geht das auch in der vollen Karte mit **Passwort festlegen**. Unter Android legst du es dort nicht fest, sondern unter **Daten → Sicherung** in der Karte „Passwort der Sicherung“ mit **Passwort festlegen**.
+7. Schritt „Sync-Passwort festlegen“ (entfällt, wenn schon ein Passwort festgelegt ist, z. B. das Passwort der Sicherung): das Sync-Passwort (mindestens 12 Zeichen) zweimal eintragen, dann **Weiter**. Ein älteres, kürzeres Passwort gilt weiter, wenn es zu vorhandenen Sync-Dateien passt. Auf allen Geräten und am Server dasselbe ([Sync-Passwort](Synchronisieren#sync-passwort)). Am Desktop und am Server geht das auch in der vollen Karte mit **Passwort festlegen**. Unter Android legst du es dort nicht fest, sondern unter **Daten → Sicherung**, Karte „Sichern“, Abschnitt „Passwort der Sicherung“, mit **Passwort festlegen**.
 8. Schritt „Zum ersten Mal synchronisieren“: **Jetzt synchronisieren**, dann **Fertig**. **Automatisch synchronisieren** eingeschaltet lassen.
 
 Gut zu wissen:
@@ -31,7 +31,7 @@ Gut zu wissen:
 - Das Passwort der Anmeldung speichert die App nicht, nur den Schlüssel für dieses Gerät.
 - **Abmelden** neben „Beim Server angemeldet als Gerät“ löscht den Schlüssel auf dem Gerät.
 
-  ![Volle Karte „Mit anderen Geräten synchronisieren“: „Beim Server angemeldet als Gerät“ mit Knopf „Abmelden“](bilder/sync-server-angemeldet.jpg)
+  ![Karte „Eigener Server als Speicherort“: „Beim Server angemeldet als Gerät“ mit Knopf „Abmelden“](bilder/sync-server-angemeldet.jpg)
 
 - **Mit Anmeldung nur über https.** Der Server braucht ein Zertifikat, dem das Gerät vertraut. Eine Adresse mit `http` lehnt die App ab, solange der Server eine Anmeldung verlangt.
 - Ist das Gerät abgemeldet, hat es zu viele Versuche oder vertraut es dem Zertifikat nicht, wird das Sync-Symbol rot. Das Synchronisieren ruht, bis du dich neu angemeldet hast. Meldungen und Abhilfe: [Server (Docker): Fragen und Fehler](Server-Docker-Fragen-und-Fehler#synchronisieren-mit-dem-server).
@@ -46,7 +46,7 @@ Sie brauchen keine eigene App.
    ![Handy: Zeile „Web-App fürs Handy (läuft auch ohne Verbindung)“ mit „Öffnen“](bilder/nas-mobil-handy.jpg)
 
 3. In Safari über *Teilen* **Zum Home-Bildschirm** wählen und die App immer von dort starten.
-4. In der Web-App unter **Daten → Sicherung** in der Karte „Passwort der Sicherung“ dasselbe Passwort wie auf den anderen Geräten festlegen (**Passwort festlegen**). Unter **Daten → Synchronisieren** gibt es dafür kein eigenes Feld.
+4. In der Web-App unter **Daten → Sicherung**, Karte „Sichern“, Abschnitt „Passwort der Sicherung“, dasselbe Passwort wie auf den anderen Geräten festlegen (**Passwort festlegen**). Unter **Daten → Synchronisieren** gibt es dafür kein eigenes Feld.
 5. Fertig. Die Web-App synchronisiert von selbst mit dem Server: beim Öffnen (erst wenn die Übersicht steht, ohne Netz gar nicht), beim Zurückkehren in die App (höchstens einmal je Minute), alle 15 Minuten und mit **Jetzt synchronisieren**. Antwortet der Server nicht, bricht die App nach 15 Sekunden ab. Ohne Verbindung arbeitest du weiter, das Synchronisieren holt es später nach. Wie lange eine Änderung bis zum anderen Gerät braucht: [Wann synchronisiert wird](Synchronisieren#wann-synchronisiert-wird).
 
 Die Web-App fürs Handy braucht eine https-Adresse, der das Handy vertraut. Ist die Seite nur über http mit IP und Port erreichbar, am iPhone die normale Seite benutzen (mit Verbindung, auch über VPN) und zum Home-Bildschirm hinzufügen.
@@ -55,9 +55,9 @@ Die Web-App fürs Handy braucht eine https-Adresse, der das Handy vertraut. Ist 
 
 1. Am Server im Browser **Einstellungen → Geräte und Anmeldung** öffnen.
 2. Die Karte **Meine Geräte** zeigt jedes Gerät mit „angemeldet seit“ und Datum. Ist noch keines angemeldet, steht dort „Noch kein Gerät angemeldet …“.
-3. Ein verlorenes oder altes Gerät mit **Entfernen** abmelden und die Rückfrage mit **Entfernen** bestätigen. Das Gerät ist sofort abgemeldet und synchronisiert erst nach einer neuen Anmeldung wieder.
+3. Ein verlorenes oder altes Gerät mit **Entfernen** abmelden und die Rückfrage mit **Gerät entfernen** bestätigen. Das Gerät ist sofort abgemeldet und synchronisiert erst nach einer neuen Anmeldung wieder.
 
-   ![Rückfrage „Windows Arbeitsrechner entfernen?“ mit „Entfernen“](bilder/nas-geraet-entfernen.jpg)
+   ![Rückfrage „Windows Arbeitsrechner entfernen?“ mit „Gerät entfernen“](bilder/nas-geraet-entfernen.jpg)
 
 - Höchstens **10 Geräte** je Person. Kommt ein elftes dazu, fällt das älteste weg.
 - Ein **neues Passwort** oder **Passwort zurücksetzen** meldet **alle** Geräte der Person ab. Eine **Sperre** durch den Admin löscht ihre Geräte. Danach auf jedem Gerät neu anmelden.
