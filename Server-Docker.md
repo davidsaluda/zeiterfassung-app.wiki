@@ -78,7 +78,7 @@ Die Datei mit einem Texteditor öffnen. Auf einer Synology: in File Station Rech
 |---|---|
 | `HO_HOSTS` | Alle Namen, unter denen die Seite erreichbar ist, mit Komma getrennt, zum Beispiel `zeit.example.org,127.0.0.1:8000,127.0.0.1:8100`. Die Muster `<anna>.example` und `<ben>.example` durch eigene Namen ersetzen. `<server-ip>:<notfall-port-…>` nur behalten, wenn es solche Wege wirklich gibt (zum Beispiel `192.0.2.10:8100`), sonst löschen. Die Einträge mit `127.0.0.1` bleiben (Gesundheitsprüfung, Proxy auf dem Gerät). Ein anderer Name bekommt „Unbekannte Adresse“ (Fehler 421). Bleibt `HO_HOSTS` leer, antwortet die Seite nur unter IP-Adressen und `localhost`. |
 | `ports` `127.0.0.1:8100:8000` | Der Anmeldedienst. Er lauscht nur auf dem Gerät selbst, von außen geht es nur über den Reverse-Proxy. Nur ändern, wenn Port 8100 belegt ist (dann auch das Ziel des Proxys). |
-| `ports` `127.0.0.1:8099:8099` | Interner Anschluss einer Person ohne Anmeldung, nur auf dem Gerät selbst (zum Beispiel für ein Smart-Home-System). Er gibt nur `/health`, `/api/heute` und `/api/version` heraus. Eine Person bekommt ihn nur, wenn ein Admin ihn mit `docker exec -it zeiterfassung python /anmeldedienst/anmeldedienst.py person-anlegen <benutzer> [--anzeige "<Name>"] /ablage/personen/<name> --intern 8099` einträgt. Der Datenordner muss ein absoluter Pfad im Container sein. Ohne weitere Angabe fragt der Befehl das Passwort im Terminal ab, darum `-it`. Mit `--passwort-beim-ersten-login` geht es ohne `-it`: Dann gibt der Befehl einen Einmal-Code aus, mit dem die Person ihr Passwort beim ersten Anmelden festlegt. Die Person wirkt erst nach einem Neustart des Containers (`docker restart zeiterfassung`). Wer sich selbst über „Neu anlegen“ anlegt, hat keinen, dann antwortet unter 8099 nichts. Nicht gebraucht: Zeile löschen. |
+| `ports` `127.0.0.1:8099:8099` | Interner Port einer Person ohne Anmeldung, nur auf dem Gerät selbst (zum Beispiel für ein Smart-Home-System). Er gibt nur `/health`, `/api/heute` und `/api/version` heraus. Eine Person bekommt ihn nur, wenn ein Admin ihn mit `docker exec -it zeiterfassung python /anmeldedienst/anmeldedienst.py person-anlegen <benutzer> [--anzeige "<Name>"] /ablage/personen/<name> --intern 8099` einträgt. Der Datenordner muss ein absoluter Pfad im Container sein. Ohne weitere Angabe fragt der Befehl das Passwort im Terminal ab, darum `-it`. Mit `--passwort-beim-ersten-login` geht es ohne `-it`: Dann gibt der Befehl einen Einmal-Code aus, mit dem die Person ihr Passwort beim ersten Anmelden festlegt. Die Person wirkt erst nach einem Neustart des Containers (`docker restart zeiterfassung`). Wer sich selbst über „Neu anlegen“ anlegt, hat keinen, dann antwortet unter 8099 nichts. Nicht gebraucht: Zeile löschen. |
 | `PFOERTNER_SICHER=1` | Cookies nur über HTTPS. Auf `1` lassen. |
 | `PFOERTNER_PROXY` | Auskommentiert. Adresse, mit der dein Proxy beim Container ankommt, zum Beispiel `192.0.2.5`. Steht der Proxy auf demselben Gerät (etwa der Reverse-Proxy der Synology): meist das Gateway des Docker-Netzes (*Container Manager → Netzwerk*). Der Proxy muss `X-Forwarded-For` mitschicken. Ohne den Eintrag zählen alle Anfragen über den Proxy als eine Adresse, und Fremde könnten die Anmeldung für alle sperren. Außerdem nennt `/health` dann auch von innen nur Status und Version, und beim Start steht ein Hinweis im Protokoll. |
 | `dns` | Auskommentiert. Nur zum Synchronisieren über GitHub: Kann der Container `api.github.com` nicht auflösen, die Zeilen `# dns:` und `#   - <dns-ip>` einkommentieren und den eigenen DNS-Server eintragen, zum Beispiel `192.0.2.1`. |
@@ -242,7 +242,7 @@ Eine neue Version des Servers meldet die App im Browser selbst mit dem Band **Ne
 
 ![Band „Neue Version bereit“](bilder/nas-neue-version-bereit.jpg)
 
-**Hinweis auf neue Versionen (nur Admins):** Der Server fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version, erst nachdem ein Admin die App geöffnet hat. Gibt es eine neuere, steht es für Admins unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Server-Docker.zip` im Browser; installieren wie unter [Neue Version installieren](#neue-version-installieren). Der Server lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse des Servers, sonst nichts. Abschalten (nur Admins): **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Alle 30 Tage nach einer neuen Version fragen“.
+**Hinweis auf neue Versionen (nur Admins):** Der Server fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version, erst nachdem ein Admin die App geöffnet hat. Gibt es eine neuere, steht es für Admins unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Server-Docker.zip` im Browser; installieren wie unter [Neue Version installieren](#neue-version-installieren). Der Server lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse des Servers, sonst nichts. Abschalten (nur Admins): **Einstellungen → Über die App**, Karte „Neue Version“, Schalter „Alle 30 Tage nach einer neuen Version fragen“.
 
 Am iPhone die Adresse mit `/mobil/` am Ende zum Home-Bildschirm hinzufügen ([Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren#iphone-ipad-und-browser-am-server)).
 
@@ -259,7 +259,7 @@ Am iPhone die Adresse mit `/mobil/` am Ende zum Home-Bildschirm hinzufügen ([Se
 
 **Was jede Person macht:** in der App unter **Daten → Sicherung** mit **Sicherung herunterladen** ihre Daten als Datei laden. Mit **Wiederherstellen …** spielt sie eine Sicherungsdatei wieder ein. Der Stand davor wird vorher automatisch gesichert.
 
-![Daten → Sicherung: Karten „Sicherung“ und „Wiederherstellen“](bilder/sicherung.jpg)
+![Daten → Sicherung: Karten „Sichern“ und „Wiederherstellen“](bilder/sicherung.jpg)
 
 **Ganzen Server wiederherstellen:**
 
@@ -307,7 +307,7 @@ Fassungen bis 20261129.0537 liefen als root, ihre Dateien in `data/` und `ablage
    ![„Personen verwalten“: Person mit „Passwort offen“, Knopf „Passwort zurücksetzen“ hervorgehoben](bilder/nas-passwort-offen.jpg)
 
 2. **`HO_HOSTS`** enthält den Namen der Seite. Sonst kommt „Unbekannte Adresse“ (Fehler 421).
-3. **Interner Anschluss:** Er gibt nur `/health`, `/api/heute` und `/api/version` heraus. Alles andere bekommt 404, auch Exporte.
+3. **Interner Port:** Er gibt nur `/health`, `/api/heute` und `/api/version` heraus. Alles andere bekommt 404, auch Exporte.
 4. **„Neu anlegen“ sperren**, wenn alle Personen angelegt sind (siehe [Weitere Personen](#weitere-personen)).
 5. **`PFOERTNER_PROXY`** ist gesetzt, wenn ein Proxy davor steht.
 

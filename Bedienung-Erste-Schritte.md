@@ -120,7 +120,7 @@ Die App hat acht Bereiche, manche mit Reitern oben:
 
   ![Abwesenheit ohne die Reiter Krank und Sondertage, weil die Module aus sind](bilder/modul-aus-reiter.jpg)
 
-Im Bereich **Zeit** blätterst du mit ‹ und ›, mit den Pfeiltasten oder am Handy durch Wischen nach links und rechts. **Heute** und die Taste **T** springen zu heute. Das Symbol **Heute** oben bei den runden Symbolen öffnet von jeder Seite aus den heutigen Tag. Ein Tipp auf einen Tag in Woche oder Monat öffnet die Seite Tag. Am Rechner steht der gewählte Tag dort rechts daneben, du bearbeitest ihn direkt.
+Im Bereich **Zeit** blätterst du mit ‹ und ›, mit den Pfeiltasten oder am Handy durch Wischen nach links und rechts. **Heute** und die Taste **T** springen zu heute. **Heute** oben rechts (am Handy im Menü: **Zum heutigen Tag**) öffnet von jeder Seite aus den heutigen Tag. Ein Tipp auf einen Tag in Woche oder Monat öffnet die Seite Tag. Am Rechner steht der gewählte Tag dort rechts daneben, du bearbeitest ihn direkt.
 
 ![Monat am Handy nach dem Wischen zum nächsten Monat](bilder/aufbau-handy-wischen.jpg) ![Bereich Zeit am Rechner, der gewählte Tag steht rechts zum Bearbeiten](bilder/aufbau-tag-daneben.jpg)
 
@@ -129,12 +129,12 @@ Im Bereich **Zeit** blätterst du mit ‹ und ›, mit den Pfeiltasten oder am H
 - **Suchen:** Oben in der Hilfe steht ein Suchfeld. Es sucht über alle Gruppen, Groß und klein egal, Umlaute darfst du umschreiben (ue oder u für ü). Darunter steht die Liste der Treffer; ein Tipp darauf springt zum Abschnitt. Ohne Treffer steht dort „Nichts gefunden“.
 
   ![Hilfe mit Suchwort und der Liste der Treffer](bilder/hilfe-suchen.jpg)
-- **Das „?“:** Das runde **?** oben bei den Symbolen öffnet die Hilfe zu dieser Seite. Es ist das erste der runden Symbole: am Handy oben vor der Lupe, am Rechner unter dem Logo in der Seitenleiste. Die Symbole stehen auf jeder Seite an denselben Plätzen; auf der Hilfe selbst bleibt der Platz des **?** frei. Es öffnet die Hilfe gleich beim passenden Abschnitt, zum Beispiel auf der Seite Urlaub bei „Urlaub“. Ist dieser Abschnitt bei dir abgeschaltet, öffnet es den nächsten passenden.
+- **Hilfe zur Seite:** Am Handy öffnest du sie im Menü oben rechts (Gruppe **Ansicht und Hilfe**) mit **Hilfe zu …**, am Rechner mit **Hilfe** in der Seitenleiste. Sie öffnet die Hilfe gleich beim passenden Abschnitt, zum Beispiel auf der Seite Urlaub bei „Urlaub“. Ist dieser Abschnitt bei dir abgeschaltet, öffnet sie den nächsten passenden.
 
-  ![Woche mit dem runden „?“ bei den Symbolen in der Seitenleiste](bilder/hilfe-fragezeichen.jpg)
-- **Zurück:** Bist du über das **?** gekommen, steht oben in der Hilfe der Knopf **Zurück zu …** mit dem Namen der Seite, von der du kamst. Er führt genau dorthin zurück, an dieselbe Stelle der Seite. Die Zurück-Taste des Browsers oder die Zurück-Geste am Handy tun dasselbe.
+  ![Woche am Rechner: oben rechts Suche, Synchronisieren, Hell/Dunkel und Heute, in der Seitenleiste der Eintrag Hilfe](bilder/hilfe-fragezeichen.jpg)
+- **Zurück:** Bist du über **Hilfe zu …** oder **Hilfe** gekommen, steht oben in der Hilfe der Knopf **Zurück zu …** mit dem Namen der Seite, von der du kamst. Er führt genau dorthin zurück, an dieselbe Stelle der Seite. Die Zurück-Taste des Browsers oder die Zurück-Geste am Handy tun dasselbe.
 
-  ![Hilfe, über das „?“ geöffnet, mit dem Knopf „Zurück zu Woche“](bilder/hilfe-zurueck.jpg)
+  ![Hilfe, über das Menü geöffnet, mit dem Knopf „Zurück zu Woche“](bilder/hilfe-zurueck.jpg)
 
 ## Die Übersicht
 
@@ -241,6 +241,6 @@ Ein Fehler in einem Feld wird am Feld angesagt, damit ihn ein Screenreader vorli
 
 Nur auf deinem Gerät, außer du richtest das Synchronisieren ein ([über GitHub](GitHub-Synchronisieren) oder [mit dem eigenen Server](Server-Docker-Synchronisieren)). Wie du sicherst, steht bei deiner Fassung: [Windows](Windows#sichern), [Android](Android#sichern), [iPhone, iPad und Browser](iPhone-iPad-Browser#sichern), [Server (Docker)](Server-Docker#sichern).
 
-Die App sendet keine Daten an Dritte. Die Windows- und die Android-App fragen alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version, ohne Anmeldung und ohne Download. Ab Werk ist das an, änderbar unter **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“. Mehr dazu: [Datenschutz](Datenschutz).
+Die App sendet keine Daten an Dritte. Die Windows- und die Android-App fragen alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version, ohne Anmeldung und ohne Download. Ab Werk ist das an, änderbar unter **Einstellungen → Über die App**, Karte „Neue Version“. Mehr dazu: [Datenschutz](Datenschutz).
 
-![Einstellungen, Geräte und Anmeldung: Karte „Neue Version“ mit Schalter](bilder/neue-version-abfrage.jpg)
+![Einstellungen, Über die App: Karte „Neue Version“ mit Schalter](bilder/neue-version-abfrage.jpg)

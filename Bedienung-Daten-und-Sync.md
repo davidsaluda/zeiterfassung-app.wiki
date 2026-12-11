@@ -4,7 +4,7 @@
 
 **Daten → Sicherung**
 
-![Daten → Sicherung: Karten „Sicherung“ und „Wiederherstellen“](bilder/sicherung.jpg)
+![Daten → Sicherung: Karten „Sichern“ und „Wiederherstellen“](bilder/sicherung.jpg)
 
 Was die App selbst sichert, hängt von der Fassung ab:
 
@@ -59,7 +59,7 @@ Eine verschlüsselte `.zsich`-Datei spielst du nur in der Web-App ein: Karte **P
 
 Löschst du einen Tag oder einen Eintrag, legt die App ihn in den Papierkorb. Dort bleibt er **30 Tage**.
 
-**Daten → Sicherung**, Karte **Papierkorb**
+**Daten → Sicherung**, Karte **Gelöschte Tage (Papierkorb)**
 
 - Bei jedem Eintrag steht, wann er entfernt wird („wird am 28.12.2026 entfernt“).
 - **Wiederherstellen** holt den Tag zurück. Ist der Tag inzwischen neu belegt, ändert die App nichts und sagt es. Verstößt der alte Stand gegen eine Regel (zum Beispiel die Zahl der Gleittage), holt die App ihn nicht zurück.
@@ -78,9 +78,9 @@ Synchronisieren ersetzt die Sicherung nicht: Ein gelöschter Tag ist auf allen G
 
 Die Android-App und die Web-App ohne Server legen eine **verschlüsselte** Kopie aller Daten an (AES-256). Die Android-App legt sie in einen Ordner deiner Wahl, zum Beispiel in deinen Cloud-Speicher (Google Drive). Die Web-App erstellt sie mit **Sicherung erstellen**; mit **Neueste Sicherung als Datei speichern** legst du sie außerhalb der App ab, etwa in iCloud Drive.
 
-**Daten → Sicherung**, Karten „Verschlüsselte Sicherung“ und „Passwort der Sicherung“
+**Daten → Sicherung**, Karte **Sichern**, Abschnitte „Verschlüsselte Sicherung“ und „Passwort der Sicherung“
 
-![Android: Karten „Verschlüsselte Sicherung“ und „Passwort der Sicherung“, automatisch sichern](bilder/sicherung-verschluesselt-android.jpg)
+![Android: Karte „Sichern“ mit „Verschlüsselte Sicherung“ und „Passwort der Sicherung“, automatisch sichern](bilder/sicherung-verschluesselt-android.jpg)
 
 1. **Cloud-Ordner wählen** antippen und in der Ordnerauswahl des Geräts einen Ordner wählen. Die App darf nur in diesen einen Ordner schreiben. Die Übertragung in die Cloud macht dein Gerät, nicht die App.
 2. Unter „Passwort der Sicherung“ ein Passwort eintragen (mindestens 8 Zeichen), wiederholen, **Passwort festlegen**. Notiere es an einem sicheren Ort. Synchronisierst du, ist es zugleich das Sync-Passwort.
@@ -144,9 +144,9 @@ Das Fehlerprotokoll zeigt die letzten 50 unerwarteten Fehler dieses Geräts, jew
 
 Die Windows- und die Android-App aktualisieren sich selbst. Sie fragen bei GitHub nach der Nummer der neuesten Version: täglich, solange „Updates automatisch installieren“ an ist, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut). Beides ist ab Werk an, änderbar unter:
 
-**Einstellungen → Geräte und Anmeldung**, Karte **Neue Version**, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“
+**Einstellungen → Über die App**, Karte **Neue Version**, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“. Sofort prüfen: Knopf **Jetzt auf Update prüfen**.
 
-![Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit den Schaltern „Nach einer neuen Version fragen“ und „Updates automatisch installieren“](bilder/neue-version-schalter.jpg)
+![Einstellungen → Über die App, Karte „Neue Version“ mit den Schaltern „Nach einer neuen Version fragen“ und „Updates automatisch installieren“](bilder/neue-version-schalter.jpg)
 
 1. Gibt es eine neuere Version, lädt die App sie still im Hintergrund, nur von GitHub und höchstens 64 MB.
 2. Vor dem Installieren prüft sie Größe, Prüfsumme und die Signatur des Entwicklers. Sie nimmt nur eine neuere Version, nie eine ältere.

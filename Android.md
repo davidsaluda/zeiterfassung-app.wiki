@@ -40,14 +40,14 @@ Gleitzeit-Stand, Urlaub und Regeln genau einstellen: [Erste Schritte](Bedienung-
 
   ![Die oberen Karten der Übersicht am Handy](bilder/handy-uebersicht.jpg)
 - **Stempeluhr** auf der Übersicht: Kommen und Gehen, die Pause im Blatt der Stempeluhr. Oder Tage im **Monat** von Hand eintragen.
-- **Hilfe:** Das runde **?** oben bei den Symbolen öffnet die Hilfe zu dieser Seite beim passenden Abschnitt. Es steht als erstes Symbol vor der Lupe; oben in der Hilfe sucht ein Suchfeld über alles.
+- **Hilfe:** **Hilfe zu …** im Menü oben rechts (Gruppe **Ansicht und Hilfe**) öffnet die Hilfe zu dieser Seite beim passenden Abschnitt; oben in der Hilfe sucht ein Suchfeld über alles.
 
-  ![Handy: Hilfe, geöffnet mit „?“ von der Seite Woche, beim passenden Abschnitt aufgeklappt](bilder/handy-hilfe-zur-seite.jpg)
+  ![Handy: Hilfe, über das Menü von der Seite Woche geöffnet, beim passenden Abschnitt aufgeklappt](bilder/handy-hilfe-zur-seite.jpg)
 
 - **Kurzbefehle:** Halte das App-Symbol gedrückt. Dort stehen **Kommen Homeoffice**, **Kommen Büro** und **Gehen**. Du kannst sie auch als eigenes Symbol auf den Startbildschirm ziehen.
 - **Widget:** Auf dem Startbildschirm zeigt das Widget **Stempeluhr**, seit wann die Uhr läuft, mit Knöpfen für Kommen und Gehen ([mehr](Bedienung-Zeiten-und-Stempeluhr#widget-android)). Es bucht nie selbst.
 - **Gehen vergessen?** Läuft die Stempeluhr nach dem Ende der Regelarbeitszeit und hat sie vor diesem Ende begonnen, kommt eine Benachrichtigung, auch bei geschlossener App ([mehr](Bedienung-Zeiten-und-Stempeluhr#benachrichtigung-gehen-vergessen-android)).
-- **Schnell-Symbole** oben in der Leiste: in dieser Reihenfolge **Hilfe** (?), **Tage suchen** (Lupe), wenn eingerichtet **Synchronisieren** (Wolke: grün = alles synchron, rot = etwas zu tun), **Hell oder dunkel** (Sonne/Mond) und **Heute** (öffnet den heutigen Tag). Sie stehen auf jeder Seite an denselben Plätzen.
+- **Oben im Kopf:** Am Handy stehen oben rechts **Suche**, **Synchronisieren** (Wolke: grün = alles synchron, rot = etwas zu tun) und das **Menü**; darin stehen **Hell/Dunkel**, **Zum heutigen Tag** und **Hilfe zu …**.
 - **Zu tun** auf der Übersicht sagt, was fehlt: Sicherung, Attest, neue Version.
 - Seiten, die du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab.
 
@@ -115,9 +115,9 @@ Die App aktualisiert sich selbst, wenn du ihr einmal „Unbekannte Apps installi
 
 Synchronisierst du, bring alle Geräte auf dieselbe Version.
 
-**Hinweis auf neue Versionen:** Die App fragt bei GitHub nach der Nummer der neuesten Version: täglich, solange „Updates automatisch installieren“ an ist, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut). Installiert sie nicht selbst, steht die neue Version unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Android.apk` im Browser; installieren wie oben. GitHub sieht dabei die IP-Adresse deines Geräts, sonst nichts von dir. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte „Neue Version“, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“.
+**Hinweis auf neue Versionen:** Die App fragt bei GitHub nach der Nummer der neuesten Version: täglich, solange „Updates automatisch installieren“ an ist, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut). Installiert sie nicht selbst, steht die neue Version unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Android.apk` im Browser; installieren wie oben. GitHub sieht dabei die IP-Adresse deines Geräts, sonst nichts von dir. Abschalten: **Einstellungen → Über die App**, Karte „Neue Version“, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“.
 
-![Handy: Einstellungen → Geräte und Anmeldung, Karte „Neue Version“ mit Schalter](bilder/handy-einstellungen-neue-version.jpg)
+![Handy: Einstellungen → Über die App, Karte „Neue Version“ mit Schalter](bilder/handy-einstellungen-neue-version.jpg)
 
 ## Wo die Daten liegen
 

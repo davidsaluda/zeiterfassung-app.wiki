@@ -209,8 +209,7 @@ Weitere Hinweise:
 
 - Das Sync-Symbol ist grün, wenn alles synchronisiert ist. Rot heißt: Fehler, Konflikt, Anmeldung oder Passwort nötig. Antippen führt dann zur Seite **Synchronisieren**.
 - Der Schalter **Automatisch synchronisieren** ist nach dem Einrichten an. Aus: nur noch von Hand mit **Jetzt synchronisieren** oder der Wolke.
-- Die Zeile **Zuletzt synchronisiert** zeigt Datum und Uhrzeit (zum Beispiel 22.11.2026, 14:05) und wie viele Geräte gelesen und Änderungen übernommen wurden.
-- Die Zeile **Geräte beim Synchronisieren** zählt die Geräte, dieses mitgezählt.
+- Die Statuszeile oben in der Karte zeigt, wann zuletzt synchronisiert wurde („zuletzt vor 5 Min.“, ab einem Tag mit Datum und Uhrzeit, zum Beispiel am 22.11.2026, 14:05), wie viele Geräte dabei sind (dieses mitgezählt) und wie viele Geräte gelesen und Änderungen übernommen wurden.
 
   ![Schalter „Automatisch synchronisieren“ an](bilder/sync-automatisch.jpg)
 
@@ -231,7 +230,7 @@ Weitere Hinweise:
 - Gelöschte Tage bleiben gelöscht.
 - **Alle Geräte brauchen dieselbe Version der App.** Schreibt ein Gerät ein neueres Sync-Format, meldet ein Gerät mit älterer Version „bitte aktualisieren“. Das jetzige Format 9 kam mit der Regel „Urlaub bei Elternzeit kürzen“. Meldet die App „Ein anderes Gerät benutzt eine neuere Version der App“, dieses Gerät aktualisieren.
 
-  ![Zuletzt synchronisiert mit dem Hinweis „2 Änderungen eines anderen Geräts nicht übernommen“](bilder/sync-uebersprungen.jpg)
+  ![Statuszeile mit dem Hinweis „2 Änderungen eines anderen Geräts nicht übernommen“](bilder/sync-uebersprungen.jpg)
 
 ## Liste der Geräte
 
@@ -239,7 +238,7 @@ Die Seite Synchronisieren und **Einstellungen → Geräte und Anmeldung** zeigen
 
 ## Aus der Synchronisierung entfernen
 
-Jedes Gerät hat eine eigene Kennung. Wird die App neu installiert oder der Speicher des Browsers gelöscht (zum Beispiel die Web-App am iPhone), ist das ein **neues Gerät mit neuer Kennung**. Die Datei des alten Geräts bleibt am Speicherort und zählt unter „Geräte beim Synchronisieren“ weiter mit.
+Jedes Gerät hat eine eigene Kennung. Wird die App neu installiert oder der Speicher des Browsers gelöscht (zum Beispiel die Web-App am iPhone), ist das ein **neues Gerät mit neuer Kennung**. Die Datei des alten Geräts bleibt am Speicherort und zählt in der Statuszeile weiter mit.
 
 1. **Daten → Synchronisieren** öffnen.
 2. Im Abschnitt **Geräte** steht zuerst dieses Gerät als „Name · dieses Gerät“ mit Kennung und dem Namen seiner Sync-Datei, auch wenn noch nichts eingerichtet ist. Im Feld **Name dieses Geräts** legst du den Namen fest, den deine anderen Geräte sehen (höchstens 40 Zeichen; leer gilt die Vorgabe aus Fassung und Gerät, getrennt durch einen Mittelpunkt). Darunter stehen alle anderen Geräte mit Name, Fassung, grob dem Gerät (Android: Hersteller und Modell, Web-App: Browser und System, Windows-App: Windows), letztem Stand („zuletzt …“) und der Kennung kurz. Ein Gerät mit älterer App-Version zeigt keine Angaben und heißt „Gerät mit älterer App-Version“. Entfernen geht nicht in der Oberfläche, mit der das iPhone den Windows-Rechner bedient: dort am Rechner oder in einer anderen Fassung entfernen. In der Web-App vom eigenen Server löscht die App die Datei zuerst in der Ablage des Servers, dafür braucht sie das Sync-Passwort. Hat ein Gerät seit über 30 Tagen nichts geschrieben, steht dabei „seit über 30 Tagen nichts Neues: entfernen?“. Die eigene Kennung findest du auch unter **Einstellungen → Geräte und Anmeldung**, Karte **Dieses Gerät**; ein Tipp darauf springt hierher und hebt den Eintrag hervor (siehe [Dieses Gerät](Bedienung-Einstellungen#dieses-gerät)).
@@ -266,7 +265,7 @@ Jedes Gerät hat eine eigene Kennung. Wird die App neu installiert oder der Spei
 
 - Das gilt nur für dieses Gerät. „Synchronisieren“ ist das einzige Modul, das nicht auf die anderen Geräte wandert.
 - Das Gerät meldet sich mit einem letzten Synchronisieren ab. Danach synchronisiert es nicht mehr: nicht von Hand, nicht automatisch und nicht als Speicherort für andere.
-- Die anderen Geräte zählen mit (Zeile „Geräte beim Synchronisieren“) und synchronisieren weiter, solange es mindestens zwei sind.
+- Die anderen Geräte zählen mit (Zahl der Geräte in der Statuszeile) und synchronisieren weiter, solange es mindestens zwei sind.
 - Ist ein Gerät allein übrig, schaltet es das Synchronisieren von selbst ab.
 - Wieder einschalten: auf jedem Gerät denselben Schalter einschalten. Das Gerät wartet dann, bis ein zweites wieder mitmacht.
 - Ohne GitHub oder ohne Koppeln: die Schalter **Synchronisieren über GitHub** und **Geräte koppeln** blenden nur diese Wege aus.

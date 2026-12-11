@@ -122,10 +122,11 @@ Sonderurlaub und Unbezahlter Urlaub unterscheiden sich so:
 
 **Tag → Mehr** (ganzer Tag) oder **Tag → Zeiten**, Feld **Dienstbefreiung** (stundenweise)
 
-Dienstbefreiung ist eine eigene Art für Zeit, in der du vom Dienst befreit bist, ohne dass Urlaub abgeht.
+Dienstbefreiung ist bezahlte Freistellung vom Dienst, zum Beispiel für einen Arzttermin, einen Einsatz bei der Feuerwehr, ein Ehrenamt oder einen Behördengang. Es ist eine eigene Art; es geht kein Urlaub ab.
 
 - **Ganzer Tag:** Wähle am Tag unter **Mehr** die Art **Dienstbefreiung**. Der Tag gilt als erfüllt wie Sonderurlaub. Das geht nur an Arbeitstagen.
 - **Stundenweise**, zum Beispiel für einen Arzttermin: Trage die Stunden bei den Zeiten des Tages im Feld **Dienstbefreiung** ein. Sie zählen für Ist und Gleitzeit wie gearbeitet, aber nicht in die Homeoffice-Quote. Gezählt wird höchstens so viel, wie bis zum Tagessoll noch fehlt. Für Pause, Kappzeit und Tagesgrenze zählen die Stunden nicht.
+  - **Beispiel Einsatz mitten am Tag:** Kommen 08:00, Gehen 10:30, Kommen 13:30, Gehen 16:00, Dienstbefreiung 3:00. Die Lücke von 10:30 bis 13:30 zählt als Pause.
 
 Dienstbefreiung geht weder vom Gleitzeit-Konto noch vom Freizeitkonto ab. Es gibt kein Limit. Tage und Stunden stehen auf der Seite **Sondertage** in der Karte **Dienstbefreiung** (auch mit 0), im Monatsnachweis und in den Exporten. Dienstbefreiung ist ein eigenes Modul wie Sonderurlaub und Kind krank, ab Werk an; unter **Einstellungen → Module** schaltest du es ab, dann verschwinden Art, Feld und Karte, gespeicherte Tage zählen weiter. „Daten prüfen“ meldet eine Dienstbefreiung an einem freien Tag.
 

@@ -114,7 +114,7 @@ Der Container braucht dafür eine Namensauflösung für `api.github.com`. Fehlt 
 - Die App zeigt **Verbunden mit … privates Repo**. Steht dort „öffentliches Repo“, ist das Repo öffentlich. Bei GitHub im Repo unter **Settings → General → Danger Zone** auf privat stellen.
 
   ![Karte „GitHub als Speicherort“: Verbunden mit privatem Repo](bilder/sync-github-verbunden.jpg)
-- Die Zeile **Zuletzt synchronisiert** zeigt Datum, Uhrzeit und Anzahl der gelesenen Geräte.
+- Die Statuszeile oben in der Karte zeigt, wann zuletzt synchronisiert wurde (zum Beispiel „zuletzt vor 5 Min.“), wie viele Geräte dabei sind und wie viele Geräte gelesen wurden.
 - **Automatisch synchronisieren** ist nach dem Verbinden eingeschaltet. Wer das nicht möchte, schaltet es aus und synchronisiert nur noch mit **Jetzt synchronisieren** oder der Wolke oben.
 - Wann die App von selbst synchronisiert und wie lange eine Änderung bis zum anderen Gerät braucht: [Wann synchronisiert wird](Synchronisieren#wann-synchronisiert-wird).
 
@@ -164,7 +164,7 @@ Alte Dateien in der Geschichte des Repos bleiben mit dem alten Passwort lesbar. 
 
 ## Meldungen
 
-Fehler beim Verbinden stehen am Feld (Repo oder Token), in der Karte „GitHub als Speicherort“. Fehler beim Synchronisieren stehen in der Zeile „Zuletzt synchronisiert“.
+Fehler beim Verbinden stehen am Feld (Repo oder Token), in der Karte „GitHub als Speicherort“. Fehler beim Synchronisieren stehen in der Statuszeile oben in der Karte („Bitte prüfen“).
 
 | Meldung oder Zeichen | Ursache und Abhilfe |
 |---|---|
@@ -183,6 +183,6 @@ Fehler beim Verbinden stehen am Feld (Repo oder Token), in der Karte „GitHub a
 | **Jetzt synchronisieren** ist grau | Erst das Sync-Passwort festlegen und mit GitHub verbinden. |
 | Änderung kommt auf einem Gerät nicht an | Die App dort schließen und wieder öffnen oder **Jetzt synchronisieren**. Im Hintergrund kommt sie spätestens nach 15 Minuten an. Die Web-App synchronisiert nur, solange sie offen ist. |
 
-![Zuletzt synchronisiert: fehlgeschlagen: GitHub lehnt das Token ab](bilder/github-meldung-token.jpg)
+![Statuszeile „Bitte prüfen“: fehlgeschlagen, GitHub lehnt das Token ab](bilder/github-meldung-token.jpg)
 
 Meldungen beim eigenen Server: [Server (Docker): Fragen und Fehler](Server-Docker-Fragen-und-Fehler#synchronisieren-mit-dem-server). Allgemeine Fragen: [Fragen und Fehler](Fragen-und-Fehler).

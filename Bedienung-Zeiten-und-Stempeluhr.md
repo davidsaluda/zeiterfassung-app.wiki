@@ -195,9 +195,9 @@ Blättern: mit ‹ und ›, mit den Pfeiltasten oder am Handy durch Wischen. **H
 
 ## Tage suchen
 
-**Lupe** oben (zwischen **?** und der Wolke, am Rechner bei den Symbolen) oder **Zeit → Suche**
+**Lupe** oben rechts (neben **Synchronisieren**) oder **Zeit → Suche**
 
-Die Symbole oben stehen auf jeder Seite an denselben Plätzen. Nur in der Fassung mit Abmelden-Knopf (Server mit Anmeldung) fehlt am Handy die Lupe. Dann gehst du über **Zeit → Suche**.
+Suche und Synchronisieren stehen auf jeder Seite oben rechts an denselben Plätzen. Nur in der Fassung mit Abmelden-Knopf (Server mit Anmeldung) fehlt am Handy die Lupe. Dann gehst du über **Zeit → Suche**.
 
 Hier findest du einen Tag wieder:
 

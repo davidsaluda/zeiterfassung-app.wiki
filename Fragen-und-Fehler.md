@@ -23,7 +23,7 @@ Das Modul ist abgeschaltet. Schalte es unter **Einstellungen → Module und Prof
 ![Einstellungen, Module und Profile mit den Schaltern der Module](bilder/fragen-modul-aus.jpg)
 
 **Wo finde ich etwas in der Hilfe?**
-Oben in der Hilfe steht ein Suchfeld, es sucht über alle Gruppen. Schneller geht es mit dem runden **?** oben bei den Symbolen (das erste der runden Symbole: am Handy oben vor der Lupe, am Rechner unter dem Logo in der Seitenleiste): Es öffnet die Hilfe zur Seite, auf der du gerade bist. **Zurück zu …** bringt dich danach an dieselbe Stelle zurück. Siehe [So ist die App aufgebaut](Bedienung-Erste-Schritte#so-ist-die-app-aufgebaut).
+Oben in der Hilfe steht ein Suchfeld, es sucht über alle Gruppen. Schneller geht es am Handy im Menü oben rechts (Gruppe **Ansicht und Hilfe**) mit **Hilfe zu …** und am Rechner mit **Hilfe** in der Seitenleiste: Das öffnet die Hilfe zur Seite, auf der du gerade bist. **Zurück zu …** bringt dich danach an dieselbe Stelle zurück. Siehe [So ist die App aufgebaut](Bedienung-Erste-Schritte#so-ist-die-app-aufgebaut).
 
 ![Hilfe zur Seite Woche mit Suchfeld und „Zurück zu Woche“](bilder/fragen-hilfe.jpg)
 

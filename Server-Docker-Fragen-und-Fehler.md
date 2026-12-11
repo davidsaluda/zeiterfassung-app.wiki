@@ -56,7 +56,7 @@ Alle Meldungen des Servers mit Anmeldedienst ([Server (Docker)](Server-Docker)) 
 
 ## Synchronisieren mit dem Server
 
-Diese Meldungen zeigen Windows- und Android-App nach **Adresse speichern** (am Feld „Adresse des Servers“ in der Karte „Eigener Server als Speicherort“) oder bei „Zuletzt synchronisiert“ unter **Daten → Synchronisieren**. Einrichten: [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren).
+Diese Meldungen zeigen Windows- und Android-App nach **Adresse speichern** (am Feld „Adresse des Servers“ in der Karte „Eigener Server als Speicherort“) oder in der Statuszeile unter **Daten → Synchronisieren**. Einrichten: [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren).
 
 ![Android: Hinweis „Dieses Gerät ist beim Server abgemeldet … Bitte mit Benutzername und Passwort neu anmelden.“](bilder/sync-server-abgemeldet.jpg)
 

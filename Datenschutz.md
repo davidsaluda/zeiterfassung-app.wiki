@@ -22,7 +22,7 @@ In jeder Sync-Datei stehen, verschlüsselt wie deine Einträge, auch der Name di
 - GitHub sieht dabei die IP-Adresse deines Geräts (beim Server die des Servers). Die App sendet keine Daten von dir.
 - **Selbst-Update** (nur Windows- und Android-App, solange „Updates automatisch installieren“ an ist): Die App lädt nur die Datei ihrer Fassung aus dem neuesten Release, nur von `github.com` und den Datei-Servern von GitHub (`release-assets.githubusercontent.com`, `objects.githubusercontent.com`), höchstens 64 MB. Vor dem Installieren prüft sie Größe, Prüfsumme und die Signatur des Entwicklers und nimmt nur eine neuere Version. Der Server (Docker) und die Web-App laden nichts herunter und installieren nichts.
 - Wo die App nicht selbst installiert, öffnet **Jetzt aktualisieren** unter **Zu tun** die Datei der neuesten Version im Browser (`github.com`). Laden und installieren machen dann Browser und Gerät, erst wenn du tippst.
-- Beides ist ab Werk an. Abschalten: **Einstellungen → Geräte und Anmeldung**, Karte **Neue Version**, Schalter **Nach einer neuen Version fragen** und **Updates automatisch installieren**.
+- Beides ist ab Werk an. Abschalten: **Einstellungen → Über die App**, Karte **Neue Version**, Schalter **Nach einer neuen Version fragen** und **Updates automatisch installieren**.
 
   ![Am Handy: Karte „Neue Version“ mit dem Schalter für die Update-Prüfung alle 30 Tage](bilder/datenschutz-update-pruefung.jpg)
 
@@ -57,7 +57,7 @@ Das öffentliche Repo der App enthält nie Zeiten oder Namen. GitHub zählt dort
 
 - Die App merkt sich die letzten 50 unerwarteten Fehler nur auf diesem Gerät (**Einstellungen → Über die App**). Sie sendet sie nie. Weitergeben kannst nur du sie mit **Kopieren**. Mehr dazu: [Fehlerprotokoll](Bedienung-Daten-und-Sync#fehlerprotokoll).
 
-## Papierkorb
+## Gelöschte Tage (Papierkorb)
 
 - Geleerte Tage und gelöschte Einträge bleiben 30 Tage im Papierkorb, nur auf diesem Gerät.
 - So lange stehen sie auch in Sicherungsdateien aus dieser Zeit. Vor jeder Sicherung räumt die App den Papierkorb auf: Älteres ist dann weg.
@@ -74,7 +74,7 @@ Das öffentliche Repo der App enthält nie Zeiten oder Namen. GitHub zählt dort
 
 - Die Android-App liest den QR-Code beim Koppeln mit einem eingebauten Baustein (ZXing). Sie baut keine Verbindung auf.
 - Die Web-App verschlüsselt mit einem eingebauten Baustein (pycryptodome), weil ihr Python im Browser keine eigene mitbringt. Sie rechnet nur und baut keine Verbindung auf. Windows-, Android- und Server-Fassung nutzen dafür OpenSSL.
-- Der Python-Kern der Web-App ist ein eigener Bau von Pyodide mit einer neueren Datenbank (SQLite 3.54.1). Er baut keine Verbindung auf und lädt nichts nach.
+- Der Python-Kern der Web-App ist ein eigener Bau von Pyodide mit einer neueren Datenbank (SQLite 3.55.0). Er baut keine Verbindung auf und lädt nichts nach.
 
 ![Hilfe: Bausteine und Lizenzen von ZXing bis pycryptodome](bilder/datenschutz-lizenzen.jpg)
 

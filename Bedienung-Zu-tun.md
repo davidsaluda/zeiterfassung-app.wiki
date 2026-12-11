@@ -38,7 +38,7 @@ Jeder Eintrag hat eine Stufe (rot = dringend, gelb = bald, Info = Hinweis), eine
 | Info | Neue Version ist erschienen (Windows- und Android-App, Server (Docker) nur für Admins) | **Jetzt aktualisieren** (öffnet die Datei der neuen Version) |
 | Info | Ein anderes Gerät nutzt schon eine neuere Version | **Jetzt aktualisieren** (Windows- und Android-App), sonst **Aktualisieren** |
 | Info | Konten warten auf ein Passwort (nur Admins, Server (Docker)) | **Verwalten** führt zu **Einstellungen → Geräte und Anmeldung** |
-| Info | Einträge liegen im Papierkorb (nur Admins, Server (Docker)) | **Verwalten** führt zu **Einstellungen → Geräte und Anmeldung** |
+| Info | Es gibt gelöschte Personen (nur Admins, Server (Docker)); sie stehen unter „Gelöschte Personen“ | **Verwalten** führt zu **Einstellungen → Geräte und Anmeldung** |
 
 ![Blatt der Stempeluhr, geöffnet über „Gehen nachtragen“ aus Zu tun](bilder/zutun-gehen-nachtragen.jpg)
 
@@ -69,7 +69,7 @@ Beides gilt nur für das Gerät, auf dem du klickst.
 
 ![Einstellungen „Arbeitszeit und Regeln“ mit „Erinnerung an Sicherung nach … Tagen“ und den Gleitzeit-Grenzen](bilder/zutun-regeln.jpg)
 
-Die Hinweise zur neuen Version kommen aus der Update-Prüfung. Sie läuft alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut), mit „Updates automatisch installieren“ täglich, ab Werk an, änderbar unter **Einstellungen → Geräte und Anmeldung** (siehe [Neue Version installieren](Bedienung-Daten-und-Sync#neue-version-installieren-windows-und-android)).
+Die Hinweise zur neuen Version kommen aus der Update-Prüfung. Sie läuft alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut), mit „Updates automatisch installieren“ täglich, ab Werk an, änderbar unter **Einstellungen → Über die App** (siehe [Neue Version installieren](Bedienung-Daten-und-Sync#neue-version-installieren-windows-und-android)).
 
 In welcher Folge die Karten der Übersicht stehen und ob „Zu tun“ dabei ist, legst du unter [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen) fest. Blendest du „Zu tun“ aus, ist es ganz aus: Die Übersicht zeigt dann keine Einträge, auch keine roten, und keine Zahl am Symbol.
 

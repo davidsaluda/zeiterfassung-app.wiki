@@ -1,6 +1,6 @@
 # Einstellungen
 
-Unter **Einstellungen** stehen sechs Unterseiten: **Arbeitszeit und Regeln**, **Person und Startwerte**, **Aussehen**, **Module und Profile**, **Geräte und Anmeldung** und **Über die App** (Version, Fassung und [Fehlerprotokoll](Bedienung-Daten-und-Sync#fehlerprotokoll)). Jede Unterseite trägt oben ihren eigenen Namen als Titel, die Übersicht heißt „Einstellungen“.
+Unter **Einstellungen** stehen sechs Unterseiten: **Arbeitszeit und Regeln**, **Person und Startwerte**, **Aussehen**, **Module und Profile**, **Geräte und Anmeldung** und **Über die App** (Version, neue Version und [Fehlerprotokoll](Bedienung-Daten-und-Sync#fehlerprotokoll)). Jede Unterseite trägt oben ihren eigenen Namen als Titel, die Übersicht heißt „Einstellungen“.
 
 ![Einstellungen mit den sechs Unterseiten Arbeitszeit und Regeln, Person und Startwerte, Aussehen, Module und Profile, Geräte und Anmeldung, Über die App](bilder/einstellungen-liste.jpg)
 
@@ -41,9 +41,9 @@ Auf derselben Seite stehen auch:
 
 - **Browser für das Fenster der App** (nur Windows und nur, wenn die App kein eigenes Fenster öffnen kann): Microsoft Edge, Google Chrome, Firefox (je nachdem, was installiert ist) oder Standardbrowser (als Tab). Die Wahl gilt ab dem nächsten Start.
 
-Kacheln zeigen eine große Zahl, ein kurzes Etikett und je nach Kachel einen kleinen Verlauf. Ein Tipp auf eine Kachel öffnet die passende Seite; das runde **?** oben bei den Symbolen öffnet die Hilfe zu dieser Seite. Es steht als erstes der runden Symbole: am Handy oben links vor der Lupe, am Rechner unter dem Logo in der Seitenleiste. Die Web-App legst du im Browser über **Zum Home-Bildschirm** als App ab (siehe [iPhone, iPad und Browser](iPhone-iPad-Browser#installieren)).
+Kacheln zeigen eine große Zahl, ein kurzes Etikett und je nach Kachel einen kleinen Verlauf. Ein Tipp auf eine Kachel öffnet die passende Seite; die Hilfe zu dieser Seite öffnest du am Handy im Menü oben rechts (Gruppe **Ansicht und Hilfe**) mit **Hilfe zu …**, am Rechner mit **Hilfe** in der Seitenleiste. Die Web-App legst du im Browser über **Zum Home-Bildschirm** als App ab (siehe [iPhone, iPad und Browser](iPhone-iPad-Browser#installieren)).
 
-![Am Handy: Knopf „?“ bei den Symbolen oben](bilder/handy-hilfe-knopf-symbole.jpg) ![Knopf „?“ (Hilfe zu Woche) bei den runden Symbolen in der Seitenleiste](bilder/hilfe-knopf-symbole.jpg)
+![Am Handy: oben rechts Suche, Synchronisieren und Menü](bilder/handy-hilfe-knopf-symbole.jpg) ![Am Rechner: Seitenleiste mit dem Eintrag Hilfe](bilder/hilfe-knopf-symbole.jpg)
 
 ## Zeitformat
 
@@ -205,3 +205,17 @@ Die Karte nennt die Geräte-ID, den Namen und die Fassung dieses Geräts (Window
 Ein Tipp auf die ID führt zu **Daten → Synchronisieren**. Dort ist dieses Gerät in der Liste **Geräte** hervorgehoben (siehe [Synchronisieren: Geräte](Synchronisieren#aus-der-synchronisierung-entfernen)). Ist das Modul Synchronisieren aus, steht die ID ohne Link da.
 
 ![Karte „Dieses Gerät“: Geräte-ID als Knopf, Name und Fassung](bilder/einstellungen-dieses-geraet.jpg)
+
+## Neu (Dezember 2026)
+
+- **Jetzt auf Update prüfen:** **Einstellungen → Über die App** fragt sofort bei GitHub nach der neuesten Version (Windows, Android, Server-Admins).
+- **Monatsnachweis:** Knopf zum Öffnen des Nachweises für den Monat.
+- **Einrichtung:** Zuletzt fragt sie „Seit wann erfasst du hier?“. „Ab heute“ ab Werk ändert nichts an früheren Daten.
+- **Suche:** Schnellwahl für den Zeitraum („Dieses Jahr“, „Letzte 12 Monate“, „Alle Jahre“).
+- **Menü:** Die Punkte stehen in den Gruppen **Oft** und **Mehr**.
+- **Regeln und Module:** stehen in Gruppen.
+- **Regeln rückwirkend ändern:** Vor dem Speichern zeigt die App eine Vorschau, was sich an den Tagen ändert.
+- **Ablage:** Die App zeigt einen Lese-Nachweis der Ablage.
+- **Sync-Passwort:** neue Passwörter haben mindestens 12 Zeichen. Ältere, kürzere Passwörter gelten weiter, wenn sie zu vorhandenen Sync-Dateien passen.
+- **„Ist das dein Heimnetz?“:** Frage beim Eintragen der Server-Adresse.
+- **Verbundene Handys:** Du kannst sie widerrufen.

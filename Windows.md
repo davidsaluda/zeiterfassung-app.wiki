@@ -42,11 +42,11 @@ Gleitzeit-Stand, Urlaub und Regeln genau einstellen: [Erste Schritte](Bedienung-
 
 - Die App startet mit der **Übersicht**. Welche Karten sie zeigt, legst du unter **Einstellungen → Aussehen** fest ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
 - **Stempeluhr** auf der Übersicht: Kommen und Gehen, die Pause im Blatt der Stempeluhr. Oder Tage im **Monat** von Hand eintragen.
-- **Hilfe:** Das runde **?** oben bei den Symbolen öffnet die Hilfe zu dieser Seite beim passenden Abschnitt. Es steht bei den runden Symbolen unter dem Logo in der Seitenleiste; oben in der Hilfe sucht ein Suchfeld über alles.
+- **Hilfe:** **Hilfe** in der Seitenleiste öffnet die Hilfe zu dieser Seite beim passenden Abschnitt; oben in der Hilfe sucht ein Suchfeld über alles.
 
-  ![Die runden Symbole in der Seitenleiste mit dem „?“](bilder/symbolleiste-hilfe.jpg)
+  ![Die Seitenleiste mit dem Eintrag Hilfe](bilder/symbolleiste-hilfe.jpg)
 
-- **Schnell-Symbole** links unter dem Namen der App, alle in einer Reihe: in dieser Reihenfolge **Hilfe** (?), **Tage suchen** (Lupe), wenn eingerichtet **Synchronisieren** (Wolke: grün = alles synchron, rot = etwas zu tun), **Hell oder dunkel** (Sonne/Mond) und **Heute** (öffnet den heutigen Tag). Sie stehen auf jeder Seite an denselben Plätzen.
+- **Oben im Kopf** stehen rechts **Suche**, **Synchronisieren** (wenn eingerichtet; Wolke: grün = alles synchron, rot = etwas zu tun), **Hell/Dunkel** und **Heute** (öffnet den heutigen Tag). Sie stehen auf jeder Seite an denselben Plätzen.
 - **Zu tun** auf der Übersicht sagt, was fehlt: Sicherung, Attest, neue Version.
 - Seiten, die du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab.
 
@@ -57,7 +57,7 @@ Mehr dazu, in der Reihenfolge der Hilfe: [Erste Schritte](Bedienung-Erste-Schrit
 - Die App legt beim **ersten Start eines Tages** eine Sicherung im Datenordner an. Die letzten sieben bleiben. Diese Kopie liegt auf demselben Rechner und hilft nicht, wenn der Rechner kaputtgeht.
 - Unter **Daten → Sicherung** lädt **Sicherung herunterladen** die komplette Datenbank als Datei. Lege sie außerhalb des Rechners ab, zum Beispiel auf einem USB-Stick oder in deinem Cloud-Speicher.
 
-  ![Daten → Sicherung: Karten „Sicherung“ und „Wiederherstellen“](bilder/sicherung.jpg)
+  ![Daten → Sicherung: Karten „Sichern“ und „Wiederherstellen“](bilder/sicherung.jpg)
 - **Wiederherstellen**: Karte „Wiederherstellen“, **Datei auswählen** (`.db`), dann **Wiederherstellen …**. Den jetzigen Stand sichert die App vorher automatisch.
 - Eine Sicherung mit unmöglichen Tagen (zum Beispiel mehr als 24 Stunden) nimmt die App nicht an. Deine Daten bleiben dann unverändert.
 - **Zu tun** erinnert ohne Synchronisieren: gelb ab Werk nach 60 Tagen ohne Sicherung, rot nach dreimal so vielen Tagen, frühestens nach 180. Die Gelb-Grenze ist unter **Einstellungen → Arbeitszeit und Regeln** änderbar.

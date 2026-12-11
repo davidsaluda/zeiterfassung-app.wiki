@@ -71,15 +71,15 @@ Die Seiten folgen den Gruppen der Hilfe in der App:
 - Sicherung als Datei, auf Windows jeden Tag von selbst, auf Android verschlüsselt in einen Cloud-Ordner
 - Hell und Dunkel (ab Werk folgt die App dem System), 6 Akzentfarben, drei Hintergründe
 - Hinweis auf neue Versionen: Windows und Android alle 30 Tage, nach einer Fehlantwort am nächsten Tag erneut (ab Werk an, abschaltbar), die Web-App von selbst
-- Hilfe in der App mit Suche und einem **?** auf jeder Seite
+- Hilfe in der App mit Suche und der Hilfe zur Seite, auf der du gerade bist
 
 ## Downloads und Hilfe
 
 - Fertige Apps für Windows, Android und Server (Docker, `Zeiterfassung-Server-Docker.zip`): [Releases](https://github.com/davidsaluda/zeiterfassung-app/releases/latest)
 - Web-App: https://davidsaluda.github.io/zeiterfassung-app/
-- Kurze Hilfe zu allen Funktionen gibt es auch in der App unter **Hilfe**, mit Suche. Das runde **?** oben bei den Symbolen öffnet die Hilfe zu dieser Seite (das erste der runden Symbole, am Handy oben vor der Lupe, am Rechner in der Seitenleiste). Von dort führt jeder Abschnitt hierher ins Wiki.
+- Kurze Hilfe zu allen Funktionen gibt es auch in der App unter **Hilfe**, mit Suche. Die Hilfe zur Seite öffnest du am Handy im Menü oben rechts mit **Hilfe zu …**, am Rechner mit **Hilfe** in der Seitenleiste. Von dort führt jeder Abschnitt hierher ins Wiki.
 
-  ![Woche am Handy mit dem runden „?“ bei den Symbolen oben](bilder/home-handy-fragezeichen.jpg)
+  ![Woche am Handy: oben rechts Suche, Synchronisieren und Menü](bilder/home-handy-fragezeichen.jpg)
 - Fehler gefunden? Melde ihn unter [Issues](https://github.com/davidsaluda/zeiterfassung-app/issues).
 
 ## Lizenz

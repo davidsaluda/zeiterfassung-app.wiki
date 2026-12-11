@@ -52,11 +52,11 @@ Danach gleich das [Sichern](#sichern) einrichten. Gleitzeit-Stand, Urlaub und Re
 
 - Die App startet mit der **Übersicht**. Welche Karten sie zeigt, legst du unter **Einstellungen → Aussehen** fest ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
 - **Stempeluhr** auf der Übersicht: Kommen und Gehen, die Pause im Blatt der Stempeluhr. Oder Tage im **Monat** von Hand eintragen.
-- **Hilfe:** Das runde **?** oben bei den Symbolen öffnet die Hilfe zu dieser Seite beim passenden Abschnitt. Es ist das erste der runden Symbole, vor der Lupe. Am iPhone steht es oben in der Leiste, auf dem iPad je nach Breite dort oder bei den runden Symbolen unter dem Logo in der Seitenleiste; oben in der Hilfe sucht ein Suchfeld über alles.
+- **Hilfe:** Am iPhone öffnest du die Hilfe zu dieser Seite beim passenden Abschnitt im Menü oben rechts (Gruppe **Ansicht und Hilfe**) mit **Hilfe zu …**, am iPad und am Rechner mit **Hilfe** in der Seitenleiste; oben in der Hilfe sucht ein Suchfeld über alles.
 
-  ![Handy: die Symbole oben mit dem runden „?“](bilder/handy-symbolleiste-hilfe.jpg)
+  ![Handy: oben rechts Suche, Synchronisieren und Menü](bilder/handy-symbolleiste-hilfe.jpg)
 
-- **Schnell-Symbole** (am Handy oben in der Leiste, am Rechner links unter dem Namen der App, dort alle in einer Reihe): in dieser Reihenfolge **Hilfe** (?), **Tage suchen** (Lupe), wenn eingerichtet **Synchronisieren** (Wolke), **Hell oder dunkel** (Sonne/Mond) und **Heute** (öffnet den heutigen Tag). Sie stehen auf jeder Seite an denselben Plätzen.
+- **Oben im Kopf:** Am Handy stehen oben rechts **Suche**, **Synchronisieren** (Wolke: grün = alles synchron, rot = etwas zu tun) und das **Menü**; darin stehen **Hell/Dunkel**, **Zum heutigen Tag** und **Hilfe zu …**. Am Rechner stehen oben rechts **Suche**, **Synchronisieren**, **Hell/Dunkel** und **Heute**; die Hilfe steht in der Seitenleiste.
 - **Zu tun** auf der Übersicht sagt, was fehlt.
 - Seiten, die du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab.
 

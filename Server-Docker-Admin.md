@@ -77,7 +77,7 @@ Dann hilft nur das Terminal des Servers (Synology: per SSH). Die Befehle laufen 
    docker exec -it zeiterfassung python /anmeldedienst/anmeldedienst.py liste
    ```
 
-   Die Liste zeigt ID, Benutzername, Anzeigename, Datenordner und internen Anschluss.
+   Die Liste zeigt ID, Benutzername, Anzeigename, Datenordner und internen Port.
 2. Eine Person zum Admin machen und ihre Sperre aufheben:
 
    ```
