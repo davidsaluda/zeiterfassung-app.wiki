@@ -6,15 +6,16 @@ Alle Meldungen des Servers mit Anmeldedienst ([Server (Docker)](Server-Docker)) 
 
 | Meldung | Abhilfe |
 |---|---|
-| „Das Passwort stimmt nicht.“ | Eingabe prüfen. Vergessen: Ein Admin setzt es zurück und gibt dir einen Einmal-Code ([Server (Docker): Personen verwalten](Server-Docker-Admin)). Hast du noch kein Passwort, gehört der Einmal-Code in das Feld „Passwort“; ein falscher oder abgelaufener Code (gilt 72 Stunden) meldet ebenfalls „Das Passwort stimmt nicht.“ und zählt als Fehlversuch. Verloren: Der Admin setzt noch einmal zurück, der alte Code gilt dann nicht mehr. |
+| „Benutzername/E-Mail oder Passwort falsch.“ | Eingabe prüfen. Vergessen: Ein Admin setzt es zurück und gibt dir einen Einmal-Code ([Server (Docker): Personen verwalten](Server-Docker-Admin)). Hast du noch kein Passwort, gehört der Einmal-Code in das Feld „Passwort“; ein falscher oder abgelaufener Code (gilt 72 Stunden) meldet ebenfalls „Benutzername/E-Mail oder Passwort falsch.“ und zählt als Fehlversuch. Verloren: Der Admin setzt noch einmal zurück, der alte Code gilt dann nicht mehr. |
 | „Zu viele Fehlversuche. Bitte in einigen Minuten noch einmal versuchen.“ | Warten. Die Sperre wächst mit jedem Fehlversuch, höchstens 1 Stunde. Trifft es alle Personen zugleich: siehe [Server und Container](#server-und-container). |
 | „Für \<Name\> ist noch kein Passwort festgelegt. Bitte jetzt eines festlegen.“ | Kommt nach einem gültigen Einmal-Code. Das neue Passwort zweimal eintragen und **Passwort festlegen und anmelden** wählen. |
-| Gesperrte Personen stehen nicht auf der Anmeldeseite. | Ein Admin wählt bei dir **Entsperren**. Ein Gerät, das sich bei gesperrtem Konto anmelden will, bekommt die Meldung unter [Synchronisieren mit dem Server](#synchronisieren-mit-dem-server). |
+| Eine gesperrte Person kann sich nicht anmelden (Meldung wie bei falschem Passwort). | Ein Admin wählt bei dir **Entsperren**. Ein Gerät, das sich bei gesperrtem Konto anmelden will, bekommt die Meldung unter [Synchronisieren mit dem Server](#synchronisieren-mit-dem-server). |
 | „Gerade kann sich hier niemand anmelden.“ | Alle Personen sind gesperrt. Ist „Neu anlegen“ offen, steht darunter der Knopf **Neu anlegen**. Sonst den Zugang wiederherstellen wie unter [Alle Admins ausgesperrt](Server-Docker-Admin#alle-admins-ausgesperrt). |
 | „Neu anlegen ist gerade abgeschaltet. Bitte bei einer Person melden, die hier verwaltet.“ | Ein Admin wählt **Freigeben** bei „Neu anlegen“ (auf neuen Servern ist es nach dem ersten Admin gesperrt). |
 | „Von hier wurden gerade zu viele Personen angelegt. Bitte später noch einmal versuchen.“ | Später noch einmal. |
 | „Es sind schon 20 Personen angelegt, mehr geht nicht.“ | Grenze erreicht. Eine nicht mehr gebrauchte Person löschen. |
-| „Diesen Benutzernamen kann man nicht nehmen. Bitte einen anderen wählen.“ | Einen anderen Benutzernamen wählen. In der App (Karte „Person“) heißt dieselbe Meldung „Diesen Benutzernamen gibt es schon. Bitte einen anderen wählen.“ |
+| „Diesen Benutzernamen kann man nicht nehmen. Bitte einen anderen wählen.“ | Einen anderen Benutzernamen wählen. Dieselbe Meldung kommt beim Ändern in der Karte „Person“. |
+| „Diese E-Mail-Adresse kann man nicht nehmen. Bitte eine andere wählen.“ | Eine andere E-Mail-Adresse wählen. |
 | „Diesen Anzeigenamen gibt es schon. Bitte einen anderen wählen.“ | Einen anderen Anzeigenamen wählen. |
 | „Der Benutzername braucht 3 bis 80 Zeichen: …“ | Nur a bis z, 0 bis 9, Punkt, Unterstrich, Bindestrich, oder eine E-Mail-Adresse. |
 | „Der Anzeigename darf keine Steuerzeichen und keines dieser Zeichen enthalten: …“ | Die Zeichen `< > & " '` weglassen. |
@@ -25,7 +26,7 @@ Alle Meldungen des Servers mit Anmeldedienst ([Server (Docker)](Server-Docker)) 
 | „Der Dienst startet gerade. Bitte gleich noch einmal versuchen.“ | Kurz warten. Bleibt es, das Protokoll des Containers ansehen. |
 | „Gerade viel zu tun. Bitte gleich noch einmal versuchen.“ | Kurz warten. |
 
-![Anmeldeseite: „Das Passwort stimmt nicht.“ nach einem falschen Einmal-Code](bilder/nas-einmal-code-fehler.jpg)
+![Anmeldeseite: „Benutzername/E-Mail oder Passwort falsch.“ nach einem falschen Einmal-Code](bilder/nas-einmal-code-fehler.jpg)
 
 ## Admin
 
@@ -57,13 +58,13 @@ Alle Meldungen des Servers mit Anmeldedienst ([Server (Docker)](Server-Docker)) 
 
 Diese Meldungen zeigen Windows- und Android-App nach **Adresse speichern** (am Feld „Adresse des Servers“ in der Karte „Eigener Server als Speicherort“) oder in der Statuszeile unter **Daten → Synchronisieren**. Einrichten: [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren).
 
-![Android: Hinweis „Dieses Gerät ist beim Server abgemeldet … Bitte mit Benutzername und Passwort neu anmelden.“](bilder/sync-server-abgemeldet.jpg)
+![Android: Hinweis „Dieses Gerät ist beim Server abgemeldet … Bitte mit Benutzername oder E-Mail und Passwort neu anmelden.“](bilder/sync-server-abgemeldet.jpg)
 
 | Meldung | Abhilfe |
 |---|---|
-| „Der Server verlangt eine Anmeldung: Benutzername und Passwort eintragen“ | Benutzername (nicht Anzeigename) und Passwort eintragen und **Adresse speichern** wählen. |
+| „Der Server verlangt eine Anmeldung: Benutzername oder E-Mail und Passwort eintragen“ | Benutzername oder E-Mail-Adresse (nicht Anzeigename) und Passwort eintragen und **Adresse speichern** wählen. |
 | „Der Server nimmt Sync-Dateien erst an, wenn dort ein Sync-Passwort festgelegt ist. …“ | Im Browser am Server anmelden, unter **Daten → Synchronisieren** das Sync-Passwort festlegen (dasselbe wie auf dem Gerät), dann am Gerät **Jetzt synchronisieren**. |
-| „Benutzername oder Passwort stimmen nicht. Neues Konto? Dann das Passwort zuerst im Browser am Server festlegen.“ | Eingabe prüfen. Neues Konto: erst im Browser am Server anmelden und das Passwort festlegen. |
+| „Benutzername/E-Mail oder Passwort falsch. Neues Konto? Dann das Passwort zuerst im Browser am Server festlegen.“ | Eingabe prüfen. Neues Konto: erst im Browser am Server anmelden und das Passwort festlegen. |
 | „Zu viele Versuche. Die Anmeldung ist für eine Weile gesperrt. Bitte später noch einmal versuchen.“ | Warten, dann neu anmelden. |
 | „Der Server kennt dieses Gerät nicht mehr (abgemeldet oder Passwort geändert). Bitte neu anmelden.“ | Das Gerät wurde entfernt, das Passwort geändert oder die Person gesperrt. Neu anmelden. |
 | „Dieses Konto kann gerade kein Gerät anmelden (gesperrt oder noch ohne Passwort). Bitte erst im Browser am Server anmelden.“ | Im Browser am Server anmelden und das Passwort festlegen, oder einen Admin wegen der Sperre fragen. |
@@ -74,8 +75,8 @@ Unter dem Feld für die Adresse steht der Stand dauerhaft, bis er behoben ist:
 
 | Hinweis | Abhilfe |
 |---|---|
-| „Der Server verlangt eine Anmeldung: Benutzername und Passwort eintragen und „Adresse speichern“ wählen.“ | Wie oben. |
-| „Dieses Gerät ist beim Server abgemeldet (Passwort geändert oder Gerät entfernt). Bitte mit Benutzername und Passwort neu anmelden.“ | Benutzername und Passwort eintragen, **Adresse speichern**. |
+| „Der Server verlangt eine Anmeldung: Benutzername oder E-Mail und Passwort eintragen und „Adresse speichern“ wählen.“ | Wie oben. |
+| „Dieses Gerät ist beim Server abgemeldet (Passwort geändert oder Gerät entfernt). Bitte mit Benutzername oder E-Mail und Passwort neu anmelden.“ | Benutzername oder E-Mail und Passwort eintragen, **Adresse speichern**. |
 | „Zu viele Anmeldeversuche. Bitte später noch einmal versuchen.“ | Warten. |
 | „Dem Zertifikat des Servers vertraut dieses Gerät nicht. Adresse prüfen oder das Zertifikat auf diesem Gerät einrichten.“ | Wie oben beim Zertifikat. |
 

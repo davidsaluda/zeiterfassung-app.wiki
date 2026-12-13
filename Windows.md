@@ -28,7 +28,7 @@ Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
    ![Startfrage „Wie arbeitest du?“ in einer neuen App](bilder/startfrage.jpg)
 
 3. Bundesland wählen (für die Feiertage).
-4. Stunden pro Woche und Arbeitstage eintragen.
+4. Stunden pro Woche, Arbeitstage und Dienstverhältnis (bestimmt die Frist für den Resturlaub) eintragen. Vorlagen wie Vollzeit 40 Std. füllen nur Stunden und Tage.
 5. Nur bei „Mit Homeoffice-Grenze“: die Grenze in Prozent eintragen.
 6. Urlaubstage pro Jahr eintragen.
 7. „Seit wann erfasst du hier?“: **Ab heute** oder **Seit Jahresbeginn** wählen, dann **Fertig**. **Fertig, dann zu den Startwerten** speichert und öffnet gleich die Startwerte (dein Stand dieses Jahres bis gestern).

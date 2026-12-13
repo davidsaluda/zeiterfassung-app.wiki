@@ -51,7 +51,7 @@ Eine Kopie auf demselben Gerät hilft nicht, wenn das Gerät kaputtgeht. Lege di
 
 **Was die App annimmt:** Sicherungen aus jeder Version seit der ersten (15.11.2026); ältere Datenbanken stellt sie beim Einspielen selbst um. Eine Sicherung aus einer neueren App lässt sich nur mit einer gleich neuen oder neueren App wiederherstellen.
 
-**Was die App ablehnt:** Dateien anderer Programme (zum Beispiel Exporte als PDF, Excel oder CSV), beschädigte oder abgeschnittene Dateien, veränderte verschlüsselte Sicherungen (.zsich), Datenbanken mit fremden Tabellen oder Regeln und Tage mit unmöglichen Werten (mehr als 24 Stunden, Datum vor 1970 oder nach 2200). Den Grund nennt die Meldung in einfachen Worten.
+**Was die App ablehnt:** Dateien anderer Programme (zum Beispiel Exporte als PDF, Excel oder CSV), beschädigte oder abgeschnittene Dateien, veränderte verschlüsselte Sicherungen (.zsich), Datenbanken mit fremden Tabellen oder Regeln und Tage mit unmöglichen Werten (mehr als 24 Stunden, Datum vor 1970 oder nach 2200) und Dateien über 5 MB („Die Datei ist zu groß (höchstens 5 MB).“). Den Grund nennt die Meldung in einfachen Worten.
 
 Eine verschlüsselte `.zsich`-Datei spielst du in der Android-App und in der Web-App genauso ein: in der Karte **Wiederherstellen** mit **Datei auswählen** die Datei wählen, im Feld „Passwort der Sicherung“ das Passwort eingeben, dann **Wiederherstellen …**. Die Android-App stellt außerdem aus dem gewählten Ordner wieder her (Abschnitt „Sicherung aus dem Ziel“, **Aus Sicherung wiederherstellen …**).
 
@@ -63,6 +63,7 @@ Löschst du einen Tag oder einen Eintrag, legt die App ihn in den Papierkorb. Do
 
 - Bei jedem Eintrag steht, wann er entfernt wird („wird am 28.12.2026 entfernt“).
 - **Wiederherstellen** holt den Tag zurück. Ist der Tag inzwischen neu belegt, ändert die App nichts und sagt es. Verstößt der alte Stand gegen eine Regel (zum Beispiel die Zahl der Gleittage), holt die App ihn nicht zurück.
+- **Endgültig löschen** entfernt einen Eintrag sofort, nach einer Rückfrage; das lässt sich nicht rückgängig machen. In Sicherungsdateien, die du vorher gemacht hast, steht er weiter.
 - Nach 30 Tagen räumt die App den Eintrag selbst weg. Sie räumt einmal am Tag auf, auch wenn du nichts änderst. Höchstens 500 Einträge bleiben.
 - Nach der Nachtsicherung verdichtet die App die Datenbank, wenn viel Platz frei geworden ist. Das gibt Speicher zurück und ändert keine Daten.
 - Der Papierkorb liegt nur auf diesem Gerät. Er wird nicht synchronisiert und kommt nicht mit einer eingespielten Sicherung. Das Wiederherstellen selbst ist eine normale Änderung und wird synchronisiert.

@@ -6,7 +6,7 @@
 
 ![Abwesenheit → Krank mit Krankheitsphasen](bilder/krankmeldungen.jpg)
 
-Einen Kranktag trägst du im Tag mit dem Knopf **Krank** und **Speichern** ein. Mehrere Tage am Stück trägst du auf der Seite **Krank** mit **Krank eintragen** ein: im Kalender den ersten und den letzten Tag tippen, rückwirkend oder bis 7 Tage im Voraus; das Attest-Datum ist freiwillig. Wochenenden, Feiertage und freie Tage lässt die App aus, Tage mit Arbeitszeit, Urlaub oder „Krank im Dienst“ bleiben, wie sie sind.
+Einen Kranktag trägst du im Tag mit dem Knopf **Krank** und **Speichern** ein. Mehrere Tage am Stück trägst du auf der Seite **Krank** mit **Krank eintragen** ein: im Kalender den ersten und den letzten Tag tippen, rückwirkend oder bis 7 Tage im Voraus; das Attest-Datum ist freiwillig. Wochenenden, Feiertage und freie Tage lässt die App aus, Tage mit Arbeitszeit, Urlaub, „Krank im Dienst“ und die Tage der laufenden Uhr bleiben, wie sie sind. Danach zeigt eine Vorschau „Im Zeitraum“ und „Neue Kranktage“ und nennt die übersprungenen Tage. **Eintragen** speichert ohne Rückfrage; in der Leiste danach macht **Rückgängig** es wieder rückgängig. Gibst du ein Attest-Datum an, trägt die App es auch an Kranktagen nach, die schon eingetragen sind.
 
 ![Tag-Blatt mit der Schnellwahl, darunter „Krank“](bilder/tag-schnellwahl-krank.jpg)
 

@@ -16,7 +16,7 @@ Du hast einen eigenen Server mit der Zeiterfassung ([Server (Docker)](Server-Doc
 
    ![Schritt 2 von 4: Adresse des eigenen Servers](bilder/sync-einrichten-server.jpg)
 
-5. Bei **Benutzername (nur bei einem Server mit Anmeldung)** den Benutzernamen eintragen, nicht den Anzeigenamen.
+5. Bei **Benutzername oder E-Mail (nur bei einem Server mit Anmeldung)** den Benutzernamen oder die E-Mail-Adresse eintragen, nicht den Anzeigenamen.
 6. Bei **Passwort beim Server (wird nicht gespeichert)** das Passwort der Anmeldeseite eintragen. Dann **Weiter**. Das Gerät bekommt einen eigenen Geräte-Schlüssel, und es geht weiter mit Schritt 3. In der Karte „Eigener Server als Speicherort“ (nach **Alle Einstellungen zeigen**) steht dann „Beim Server angemeldet als Gerät“ mit dem Namen des Geräts.
 
    In der Karte „Eigener Server als Speicherort“ meldet die App „Der Server verlangt eine Anmeldung …“, solange das Gerät noch nicht angemeldet ist:

@@ -2,6 +2,7 @@
 
 Was ist neu in der App? Für jede Version gibt es eine eigene Seite.
 
+- **[Version 20261213.2010](Neu-in-20261213.2010)**: Anmelden mit Benutzername oder E-Mail, E-Mails vom Server, Papierkorb: endgültig löschen und mehr.
 - **[Version 20261211.0255](Neu-in-20261211.0255)**: Neue Startseite, Neuer Kopf und Seitenleiste, Tagesblatt und mehr.
 - **[Version 20261209.2010](Neu-in-20261209.2010)**: Automatische Updates, Dienstbefreiung, Keine doppelte Zeit und mehr.
 - **[Version 20261206.2055](Neu-in-20261206.2055)**: Brückentage ohne belegte Vorschläge, Jetzt aktualisieren, Sicherheit Windows.

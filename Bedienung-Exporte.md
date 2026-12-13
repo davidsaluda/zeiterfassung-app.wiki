@@ -100,7 +100,7 @@ Hier erstellst du einen Nachweis deiner Stunden für deinen Arbeitgeber, als PDF
 
 ![Monatsnachweis als Word](bilder/export-monatsnachweis-word.png)
 
-Mit dem Schalter **mit Beginn und Ende** kommen die Spalten Kommen, Gehen und Pause dazu. Tage ohne erfasste Uhrzeit bleiben in diesen Spalten leer. Hat ein Tag mehrere Einträge (Kommen–Gehen), hat jeder Block eine eigene Zeile; die Tagessumme steht in der letzten Blockzeile. Die CSV-Datei macht es genauso.
+Mit dem Schalter **mit Beginn und Ende** kommen die Spalten Kommen, Gehen und Pause dazu. Tage ohne erfasste Uhrzeit bleiben in diesen Spalten leer. Hat ein Tag mehrere Einträge (Kommen–Gehen), hat jeder Block eine eigene Zeile; die Tagessumme steht in der letzten Blockzeile. Die CSV-Datei des Monats macht es genauso.
 
 **PDF mit Beginn und Ende:**
 
@@ -168,7 +168,7 @@ Die Jahreswerte (Quote, Stunden, Tage) siehst du unter **Auswertung → Steuer**
 2. In der Vorschau die ersten Werte prüfen: Quote, Tage im Homeoffice (nur HO), Tage im Büro (auch mit HO am selben Tag), Stunden.
 3. Format tippen: PDF oder Excel.
 
-**PDF:** die Jahreswerte (Tage im Homeoffice und im Büro, Stunden, HO-Quote; Erholungsurlaub, Angesparter Urlaub, Gleittage, Kranktage, Krank im Dienst, Elternzeit, Sonderurlaub, Kind krank und Dienstbefreiung nur, wenn es sie im Jahr gibt und ihr Modul an ist), darunter die Kranktage mit Von, Bis und Attest.
+**PDF:** die Jahreswerte (Tage im Homeoffice und im Büro, Stunden, HO-Quote; Erholungsurlaub, Angesparter Urlaub, Gleittage, Kranktage, Krank im Dienst, Elternzeit, Sonderurlaub, Kind krank und Dienstbefreiung nur, wenn es sie im Jahr gibt und ihr Modul an ist), darunter Elternzeit (Von, Bis, Tage, Hinweis) und die Kranktage (Von, Bis, Attest), jeweils nur, wenn es sie im Jahr gibt.
 
 ![Homeoffice-Übersicht als PDF](bilder/export-homeoffice-uebersicht-pdf.png)
 

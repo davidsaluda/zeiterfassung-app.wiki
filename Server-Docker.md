@@ -1,6 +1,6 @@
 # Server (Docker)
 
-Die Zeiterfassung für eine oder mehrere Personen auf deinem eigenen Server, zum Beispiel einer NAS oder einem kleinen Linux-Rechner. Sie läuft in **einem Docker-Container**. Vorne steht der **Anmeldedienst** mit Benutzername und Passwort. Dahinter startet er für jede Person einen eigenen Dienst mit eigenen Daten. Niemand sieht die Daten der anderen. Höchstens 20 Personen. Alles nur mit Python, ohne Zusatzpakete und ohne Cloud.
+Die Zeiterfassung für eine oder mehrere Personen auf deinem eigenen Server, zum Beispiel einer NAS oder einem kleinen Linux-Rechner. Sie läuft in **einem Docker-Container**. Vorne steht der **Anmeldedienst** mit Benutzername oder E-Mail und Passwort. Dahinter startet er für jede Person einen eigenen Dienst mit eigenen Daten. Niemand sieht die Daten der anderen. Höchstens 20 Personen. Alles nur mit Python, ohne Zusatzpakete und ohne Cloud.
 
 Jede Person nutzt die App danach im Browser. Windows- und Android-App und die Web-App am iPhone synchronisieren mit dem Server ([Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren)).
 
@@ -178,13 +178,14 @@ Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die le
 ### Erste Person (Admin)
 
 1. Die Seite im Browser öffnen. Gibt es noch niemanden, kommt sofort „Erste Person anlegen: sie wird Admin.“
-2. **Benutzername oder E-Mail** eintragen: 3 bis 80 Zeichen, nur a bis z, 0 bis 9, Punkt, Unterstrich, Bindestrich, oder eine E-Mail-Adresse. Es wird nie eine E-Mail verschickt.
-3. **Anzeigename (freiwillig)** eintragen. Er steht später zur Auswahl auf der Anmeldeseite.
-4. **Passwort (mindestens 8 Zeichen)** und **Passwort wiederholen** eintragen.
+2. **Benutzername oder E-Mail** eintragen: 3 bis 80 Zeichen, nur a bis z, 0 bis 9, Punkt, Unterstrich, Bindestrich, oder eine E-Mail-Adresse. Ohne eingerichteten E-Mail-Versand verschickt der Server keine E-Mails.
+3. **Anzeigename (freiwillig)** eintragen. Er steht in der App bei „Abmelden“ und in der Verwaltung.
+4. **E-Mail-Adresse (freiwillig, zum Anmelden)** eintragen, wenn du dich auch mit ihr anmelden willst.
+5. **Passwort (mindestens 8 Zeichen)** und **Passwort wiederholen** eintragen.
 
-   ![Anmeldeseite: Person anlegen mit Benutzername, Anzeigename und Passwort](bilder/nas-neu-anlegen.jpg)
+   ![Anmeldeseite: Person anlegen mit Benutzername, Anzeigename, E-Mail-Adresse und Passwort](bilder/nas-neu-anlegen.jpg)
 
-5. **Anlegen und anmelden** wählen. Die App startet. Weiter wie auf jedem Gerät: [Erste Schritte](Bedienung-Erste-Schritte).
+6. **Anlegen und anmelden** wählen. Die App startet. Weiter wie auf jedem Gerät: [Erste Schritte](Bedienung-Erste-Schritte).
 
 ### Weitere Personen
 
@@ -193,14 +194,15 @@ Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die le
   ![Anmeldeseite: „Neu anlegen ist gerade abgeschaltet.“](bilder/nas-neu-anlegen-gesperrt.jpg)
 
 - Dann legt sich jede Person auf der Anmeldeseite mit **Neu anlegen** selbst an.
+- Hat der Admin den [E-Mail-Versand](Server-Docker-Admin#e-mail-versand-einrichten) eingerichtet, ist die E-Mail-Adresse Pflicht und der Benutzername hat kein @. Die Person bekommt eine Mail mit einem Link, der 24 Stunden gilt. Erst wenn sie dort ihr Passwort eingibt und bestätigt, entsteht der Zugang. Die Antwort auf der Anmeldeseite ist für jede Adresse gleich.
 - Sind alle da: dort **Sperren** wählen. Sonst kann jeder, der die Seite erreicht, eine Person anlegen.
 - Jede Person hat eigene Daten, eigene Regeln und eigene Geräte. Mehr für Admins: [Server (Docker): Personen verwalten](Server-Docker-Admin).
 
 ### Anmelden
 
-- Auf der Anmeldeseite den eigenen Anzeigenamen wählen und das Passwort eingeben.
+- Auf der Anmeldeseite **Benutzername oder E-Mail** und das Passwort eintragen, dann **Anmelden**. Eine Liste der Namen gibt es nicht.
 
-  ![Anmeldeseite „Wer bist du?“ mit Personen und Passwort](bilder/nas-anmelden.jpg)
+  ![Anmeldeseite mit „Benutzername oder E-Mail“ und Passwort](bilder/nas-anmelden.jpg)
 
 - Die Anmeldung im Browser bleibt 30 Tage. Wer die Seite benutzt, verlängert sie, höchstens bis 90 Tage nach der Anmeldung. Sie übersteht einen Neustart des Servers.
 - **Abmelden** steht im Menü, in der Seitenleiste oder am Handy als Symbol oben neben dem Menü. Vorher fragt die App „Wirklich abmelden?“. Mit „Nicht mehr fragen“ fragt sie auf diesem Gerät nicht mehr; ab Werk fragt sie, änderbar unter **Einstellungen → Aussehen**, Karte „Rückfrage“.
@@ -211,18 +213,20 @@ Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die le
 
   ![Abmelden-Seite mit gesetztem Häkchen „Gemeinsamer Rechner: diesen Browser vergessen“](bilder/nas-abmelden-seite.jpg)
 
-- **Name ändern:** unter **Einstellungen → Geräte und Anmeldung**, Karte „Person“: Anzeigename und Benutzername (oder E-Mail-Adresse). Deine Daten hängen an einer festen Kennung, darum bleibst du angemeldet und nichts geht verloren.
+- **Name ändern:** unter **Einstellungen → Geräte und Anmeldung**, Karte „Person“: Felder „Angezeigter Name“ (Knopf **Namen speichern**), „Benutzername“ (**Benutzernamen speichern**; mit E-Mail-Versand ohne @) und „E-Mail-Adresse zum Anmelden (freiwillig)“ (**E-Mail speichern**; leer lassen und speichern nimmt die Adresse weg). Mit der E-Mail-Adresse kannst du dich zusätzlich zum Benutzernamen anmelden. Deine Daten hängen an einer festen Kennung, darum bleibst du angemeldet und nichts geht verloren.
 - **Meinen Zugang löschen:** auf derselben Karte, nur mit deinem Passwort. Deine Daten liegen danach auf dem Server unter „Gelöschte Personen“; ein Admin kann sie dort wiederherstellen oder endgültig löschen.
 
-  ![Einstellungen, „Geräte und Anmeldung“: Karte „Person“ mit Anzeigename, Benutzername und „Meinen Zugang löschen“](bilder/nas-person-karte.jpg)
+  ![Einstellungen, „Geräte und Anmeldung“: Karte „Person“ mit Namen, Benutzername, E-Mail-Adresse und „Meinen Zugang löschen“](bilder/nas-person-karte.jpg)
 
 - Das Passwort änderst du hier nicht. Bei Verlust setzt ein Admin es zurück ([Personen verwalten](Server-Docker-Admin#passwort-zurücksetzen-mit-einmal-code)).
+- **Passwort vergessen:** Mit eingerichtetem E-Mail-Versand steht der Link auf der Anmeldeseite. Benutzername oder E-Mail eintragen, dann kommt eine Mail an deine bestätigte Adresse. Ihr Link gilt 60 Minuten; dort legst du ein neues Passwort fest. Danach bist du überall abgemeldet und meldest deine Geräte neu an.
+- Eine neue E-Mail-Adresse gilt mit E-Mail-Versand erst, wenn du den Link in der Mail an sie bestätigst. Bis dahin bleibt die alte.
 
 ### So ist die Anmeldung geschützt
 
-- Nach 5 Fehlversuchen je Person gibt es eine Sperre, die sich verdoppelt (höchstens 1 Stunde).
+- Nach 5 Fehlversuchen je eingegebenem Namen und je Adresse gibt es eine Sperre, die sich verdoppelt (höchstens 1 Stunde). Benutzername und E-Mail-Adresse derselben Person zählen dabei getrennt.
 
-  ![Anmeldeseite mit der Meldung „Das Passwort stimmt nicht.“](bilder/nas-anmelden-fehler.jpg)
+  ![Anmeldeseite mit der Meldung „Benutzername/E-Mail oder Passwort falsch.“](bilder/nas-anmelden-fehler.jpg)
 
 - Anmelden, Neu anlegen und Abmelden gehen nur von der eigenen Seite.
 - Passwörter speichert der Server nur als PBKDF2-SHA256-Wert.

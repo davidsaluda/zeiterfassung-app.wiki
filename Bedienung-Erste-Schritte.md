@@ -45,11 +45,11 @@ Die Einrichtung hat bis zu sechs Schritte (oben steht etwa „Schritt 2 von 6“
 
    ![Schritt 6: Seit wann erfasst du hier?](bilder/einrichtung-seit-wann.jpg)
 
-Die Knöpfe unten:
+Die Knöpfe unten: **Zurück** und **Überspringen** sind leise Textknöpfe, der Hauptknopf (**Weiter** bzw. **Fertig**) steht zuletzt.
 
 - **Weiter** geht zum nächsten Schritt, im letzten heißt er **Fertig**.
 - **Zurück** geht einen Schritt zurück. Bei der ersten Frage gibt es kein Zurück.
-- **Überspringen** beendet die Einrichtung. Dann gelten die Regeln der Vorlage. Überspringst du schon die Wahl der Vorlage, gilt „Büro + Homeoffice“.
+- **Überspringen** gibt es in jedem Schritt und beendet die Einrichtung. Dann gelten die Regeln der Vorlage. Überspringst du schon die Wahl der Vorlage, gilt „Büro + Homeoffice“.
 
 Nach **Fertig** fragt die App im Blatt „Kurzer Rundgang?“, ob sie dir zeigt, wo was steht. **Rundgang starten** startet ihn, **Später** schließt die Frage. Nach **Fertig, dann zu den Startwerten** kommt die Frage nicht. Den Rundgang startest du jederzeit wieder (nach einem Update zeigt die App zusätzlich einen kurzen Hinweis auf die Neuigkeiten, siehe [Neu in dieser Version](#neu-in-dieser-version)):
 
@@ -147,9 +147,9 @@ Die **Übersicht** ist die Startseite. Oben steht die Karte **Heute** mit dem Da
 
 Darunter stehen Kacheln:
 
-- **Heute:** was du heute gearbeitet hast, „von 08:00 Tagessoll“, der Saldo heute und ein Satz wie „Bis 16:12 für dein Tagessoll“ oder „Tagessoll erreicht (+00:20)“. Bei laufender Uhr steht auch die Tagesgrenze dabei, zum Beispiel „Soll erreicht um 14:30 · 10-Stunden-Grenze um 16:30“. Ihr Name folgt deiner Einstellung (ab Werk 10 Stunden), etwa „9-Stunden-Grenze“ oder „Tagesgrenze 9:15 h“; ist die Tagesgrenze abgeschaltet, steht keine Zeile. An Wochenende und Feiertag steht „Kein Arbeitstag“, mit Arbeit oder laufender Uhr „Kein Arbeitstag · zählt zum Freizeitkonto“, an einem Abwesenheitstag die Art in großer Schrift.
+- **Heute:** was du heute gearbeitet hast, „von 08:00 Tagessoll“, der Saldo heute und ein Satz wie „Bis 16:12 für dein Tagessoll“ oder „Tagessoll erreicht (+00:20)“. Bei laufender Uhr steht auch die Tagesgrenze dabei, zum Beispiel „10-Stunden-Grenze um 16:30“ (das Band der Uhr auf den anderen Seiten nennt beides: „Soll erreicht um 14:30 · 10-Stunden-Grenze um 16:30“). Ihr Name folgt deiner Einstellung (ab Werk 10 Stunden), etwa „9-Stunden-Grenze“ oder „Tagesgrenze 9:15 h“; ist die Tagesgrenze abgeschaltet, steht keine Zeile. An freien Tagen (Wochenende, Feiertag, freier Teilzeit-Tag) steht groß „Frei“, darunter der Name des Feiertags und der „Nächster Arbeitstag“ mit seinem Tagessoll. Mit Arbeit oder laufender Uhr steht dort die gearbeitete Zeit mit „Kein Arbeitstag“, mit Freizeitkonto auch „zählt zum Freizeitkonto“. An einem Abwesenheitstag stehen die Art in großer Schrift, bis wann sie dauert („bis Fr 18.12.“) und der nächste Arbeitstag.
 - **Diese Woche:** Ist der Woche, „von 40:00 in KW 48“, der Saldo der Woche. Die Woche zählt das volle Soll jedes Arbeitstags, das Gleitzeit-Konto erst ab seinem Beginn (Startwerte oder erster Eintrag). In der ersten Woche können beide darum voneinander abweichen.
-- **Gleitzeit:** dein Konto, „Stand heute“, die Kappung und darunter der Gleitzeit-Verlauf der letzten 3 Wochen, wie auf der Seite Woche (die laufende Uhr zählt nicht mit; siehe [Gleitzeit-Verlauf](Bedienung-Zeiten-und-Stempeluhr#gleitzeit-verlauf)).
+- **Gleitzeit:** dein Konto, „Stand heute“, die Kappung und darunter der Gleitzeit-Verlauf der letzten 3 Wochen mit den Stunden links (Nulllinie, oberste und unterste Stufe, wo Platz ist) und dem Zeitraum unten. Läuft die Uhr, zählt sie hier mit; die Karte auf der Seite Woche zählt sie nicht mit (siehe [Gleitzeit-Verlauf](Bedienung-Zeiten-und-Stempeluhr#gleitzeit-verlauf)).
 - **Quote Monat** und **Quote Jahr** (auf der Karte etwa „Quote November“ und „Quote 2026“): je eine Karte. Links steht der Ring mit deiner Homeoffice-Quote in der Farbe der Ampel, mit der Spitze für deine Grenze. Rechts stehen Ampel-Wort, Satz und Zahlen, beim Jahr mit der Prognose zum Jahresende. Die Ampel sagt, wie viel Büro-Zeit bis Monatsende bzw. bis 31.12. noch nötig ist. Am Computer stehen links Monat und rechts Jahr, am Handy untereinander. Ab 1600 Pixel Fensterbreite stehen Quote Monat, Quote Jahr und die Konten in einer Reihe, wenn die Konten direkt auf die Quote folgen. Die Karten gibt es nur mit Homeoffice und Büro, die Ampel darin nur mit Homeoffice-Grenze (siehe [Quote-Ampel](Bedienung-Homeoffice-Quote#quote-ampel)).
 - **Urlaub**, **Krank** und **Freizeitkonto** (Arbeit an Wochenende und Feiertag) stehen zusammen in einer Karte mit Spalten. Urlaub zeigt den Rest, „von 39 übrig“, die Gleittage und, wenn eingeschaltet, die Familientage.
 

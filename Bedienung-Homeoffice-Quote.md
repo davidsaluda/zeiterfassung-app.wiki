@@ -48,6 +48,8 @@ Jede Ampel steht neben ihrem Ring, unter dem Titel der Karte: auf der Übersicht
 - **Gelb, „Büro-Zeit nötig“:** Es ist noch Büro-Zeit nötig, damit die Quote am Ende des Zeitraums nicht über der Grenze liegt. Die App nennt die Stunden, die bis dahin noch im Büro nötig sind („Bis Monatsende noch 6:00 Std. im Büro nötig“). Mit dieser Büro-Zeit ist die Grenze noch zu halten.
 - **Rot, „Nicht zu halten“:** Auch mit Büro an allen restlichen Arbeitstagen ist die Grenze nicht mehr zu halten.
 
+Unter dem Satz stehen Zahlenzeilen. Die Karte **Quote Monat** zeigt Zeit im Homeoffice und im Büro, mit Grenze auch „noch … HO möglich“ (in Klammern Tage und Stunden). Die Karte **Quote Jahr** zeigt mit Prognose und Grenze „Prognose Jahresende“ mit der Quote, darunter die Reserve (in Klammern Tage) und „Luft bis … %“; liegt die Prognose über der Grenze, steht dort „zu viel HO“. Ohne Prognose zeigt sie Homeoffice und Büro.
+
 Gerechnet wird mit dem Soll der restlichen Arbeitstage. Urlaub und Feiertage zählen nicht als Arbeitstage. Eine laufende Stempeluhr zählt mit, so wie „Gehen“ sie jetzt buchen würde. Läuft die Uhr seit einem früheren Tag, zählt sie nicht.
 
 Die frühere Warnkarte „Jahres-Prognose über … %“ auf der Übersicht gibt es nicht mehr (entfernt am 29.11.2026), das sagt jetzt die Ampel Jahr. Die Jahres-Prognose im [HO-Spielraum](#ho-spielraum) bleibt.
@@ -62,7 +64,15 @@ Der Spielraum zeigt, wie viel Homeoffice-Zeit du noch dazunehmen kannst, ohne ü
 
 Oben in der Karte für den Monat und in der Karte für das Jahr (Titel zum Beispiel **Jahr 2026**) zeigt ein Ring die Quote bis heute, mit der Grenze als Marke, wie auf der Übersicht. Über der Grenze ist der Ring rot. Neben dem Ring steht **Gearbeitet**: die Zeit im Homeoffice und im Büro, also die Basis der Quote.
 
-Dazu gibt es die **Jahres-Prognose**:
+Beide Karten nennen darunter, was du wissen willst (ein „?“ erklärt die Zeile):
+
+- **Noch möglich im Homeoffice** (über der Grenze: **Über der Grenze um**): wie viel HO-Zeit noch geht, auch in Tagen.
+- **Bei diesem Tempo:** die Quote am Ende, wenn du so oft im Büro bist wie bisher im Schnitt.
+- **Büro noch nötig:** so viel Büro-Zeit braucht es mindestens noch, damit die Quote unter der Grenze bleibt (oder „nicht mehr möglich“).
+- **Wenn alles Restliche HO wäre:** die Quote am Ende, wenn du an allen restlichen Soll-Tagen im Homeoffice arbeitest.
+- **So wird gerechnet** (aufklappbar): der Rechenweg mit Zahlen.
+
+Die Karte für das Jahr hat dazu den Abschnitt **Büro pro Woche** mit der **Jahres-Prognose**:
 
 1. Sie nimmt an, dass du an einer festen Zahl von Tagen pro Woche im Büro bist. Wähle 0 bis 5 zum Antippen oder **Automatisch**.
 2. **Automatisch** nimmt so viele Büro-Tage pro Woche wie bis heute im Schnitt (bei Teilzeit bezogen auf deine Arbeitstage). Wochen mit Feiertag oder Urlaub zählen anteilig. „Bei diesem Tempo“ ist das Ergebnis von Automatisch.
@@ -71,9 +81,9 @@ Dazu gibt es die **Jahres-Prognose**:
 
 3. Die Prognose zeigt die voraussichtliche Quote zum Jahresende.
 
-Im Monat zeigt ein Kasten **Prognose** oben das Etikett, darunter je Zeile eine Aussage, zum Beispiel „Bei diesem Tempo“. Die Jahres-Prognose steht dort eingeklappt, ein Tipp auf **Jahres-Prognose** klappt sie auf (ohne weiteres Etikett „Jahr“). Im HO-Spielraum trägt der Kasten oben das Etikett mit dem Jahr.
+Auf der Seite **Monat** zeigt ein Kasten **Prognose** oben das Etikett, darunter je Zeile eine Aussage, zum Beispiel „Bei diesem Tempo“. Die Jahres-Prognose steht dort eingeklappt, ein Tipp auf **Jahres-Prognose** klappt sie auf (ohne weiteres Etikett „Jahr“).
 
-Droht die Quote im Monat über die Grenze, sagt dir das auch [Zu tun](Bedienung-Zu-tun) und nennt die nötigen Büro-Tage, außer die Karte **Quote Monat** der Übersicht warnt schon.
+Droht die Quote im Monat über die Grenze und ist auch das Jahr nicht sicher, sagt dir das auch [Zu tun](Bedienung-Zu-tun) und nennt die nötigen Büro-Tage. Ist das Jahr nicht zu halten (rot) oder liegt die Prognose fürs Jahr über der Grenze (gelb), steht dort ein Eintrag zum Jahr. Beides entfällt, wenn die Karte **Quote Monat** bzw. **Quote Jahr** der Übersicht schon gelb oder rot warnt.
 
 ## Homeoffice-Übersicht
 

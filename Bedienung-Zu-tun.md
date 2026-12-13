@@ -14,7 +14,7 @@ Jeder Eintrag hat eine Stufe (rot = dringend, gelb = bald, Info = Hinweis), eine
 |---|---|---|
 | gelb, später rot | Daten noch nie gesichert | **Jetzt sichern**. Ab wann, stellst du ein (siehe unten). |
 | gelb, später rot | Letzte Sicherung ist zu alt | **Jetzt sichern**. Ab wann, stellst du ein (siehe unten). |
-| rot | Die Nachtsicherung ist fehlgeschlagen (auch mit eingerichtetem Synchronisieren) | **Zur Sicherung** |
+| rot | Die Nachtsicherung ist fehlgeschlagen (auch mit eingerichtetem Synchronisieren; die Web-App hat keine Nachtsicherung) | **Zur Sicherung** |
 | rot | Die Gerätedatei war beschädigt und wurde neu angelegt (30 Tage lang): Passwort, Synchronisieren und Anmeldungen neu einrichten | **Zum Synchronisieren** |
 | rot | Zum Synchronisieren fehlt das Passwort | **Passwort eingeben** |
 | rot | Der Server will eine neue Anmeldung | **Anmelden** |

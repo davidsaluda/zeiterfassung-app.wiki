@@ -6,7 +6,9 @@ Die zuerst angelegte Person ist Admin. Es bleibt immer mindestens ein Admin: Den
 
 ## Personen
 
-Jede Zeile zeigt Anzeigename und Benutzername, dazu „Admin“, „gesperrt“, „Passwort offen“ und die Zahl der Geräte. Höchstens 20 Personen.
+Jede Zeile zeigt Anzeigename, Benutzername und, wenn es eine gibt, die E-Mail-Adresse, dazu „Admin“, „gesperrt“, „Passwort offen“ und die Zahl der Geräte. Höchstens 20 Personen. Hier siehst du auch einen Benutzernamen, den jemand vergessen hat: Die Anmeldeseite zeigt keine Namen.
+
+Jede Person hat ein Aufklappfeld **E-Mail-Adresse zum Anmelden** (leer: keine) mit dem Knopf **E-Mail speichern**. Die Adresse gilt zusätzlich zum Benutzernamen zum Anmelden.
 
 ![Einstellungen, „Geräte und Anmeldung“ mit „Personen verwalten“](bilder/nas-geraete-und-anmeldung.jpg)
 
@@ -25,11 +27,11 @@ Jede Zeile zeigt Anzeigename und Benutzername, dazu „Admin“, „gesperrt“,
    ![Einmal-Code nach „Passwort zurücksetzen“](bilder/nas-einmal-code.jpg)
 
 3. Den Code der Person geben, am besten persönlich.
-4. Die Person wählt auf der Anmeldeseite ihren Namen, trägt den Einmal-Code in das Feld **Passwort** ein („Noch kein Passwort? Dann hier den Einmal-Code eingeben.“) und wählt **Anmelden**. Es erscheint „Für \<Name\> ist noch kein Passwort festgelegt. Bitte jetzt eines festlegen.“ Dort legt sie bei „Passwort (mindestens 8 Zeichen)“ und „Passwort wiederholen“ ein neues Passwort fest und wählt **Passwort festlegen und anmelden**.
+4. Die Person trägt auf der Anmeldeseite ihren Benutzernamen oder ihre E-Mail-Adresse ein, im Feld **Passwort** den Einmal-Code („Noch kein Passwort? Dann hier den Einmal-Code eingeben.“) und wählt **Anmelden**. Es erscheint „Für \<Name\> ist noch kein Passwort festgelegt. Bitte jetzt eines festlegen.“ Dort legt sie bei „Passwort (mindestens 8 Zeichen)“ und „Passwort wiederholen“ ein neues Passwort fest und wählt **Passwort festlegen und anmelden**.
 
    ![Anmeldeseite: Passwort mit Einmal-Code festlegen](bilder/nas-passwort-mit-code.jpg)
 
-Ohne den Code geht es nicht. Der Code gilt 72 Stunden. Ein falscher Code meldet „Das Passwort stimmt nicht.“ und zählt als Fehlversuch. Ist der Code verloren oder abgelaufen, setzt du noch einmal zurück: Der neue Code macht den alten ungültig.
+Ohne den Code geht es nicht. Der Code gilt 72 Stunden. Ein falscher Code meldet „Benutzername/E-Mail oder Passwort falsch.“ und zählt als Fehlversuch. Ist der Code verloren oder abgelaufen, setzt du noch einmal zurück: Der neue Code macht den alten ungültig.
 
 ### „Neu anlegen“ freigeben oder sperren
 
@@ -40,6 +42,23 @@ Ohne den Code geht es nicht. Der Code gilt 72 Stunden. Ein falscher Code meldet 
 - Solange es offen ist, legen sich Personen auf der Anmeldeseite selbst an. Die Karte zeigt dann: „Offen: Wer die Anmeldeseite erreicht, kann sich selbst anlegen. Sperre das, wenn alle Personen angelegt sind.“
 - Gibt es noch keine Person, ist es immer offen.
 - Ab Werk ist es nach dem ersten Admin gesperrt, änderbar mit **Freigeben**.
+
+## E-Mail-Versand einrichten
+
+Mit E-Mail-Versand bestätigen neue Personen ihre Adresse per Link, und auf der Anmeldeseite gibt es **Passwort vergessen**. Ohne ihn verschickt der Server keine E-Mails.
+
+1. Unter **Einstellungen → Geräte und Anmeldung → Personen verwalten** den Abschnitt **E-Mail-Versand einrichten** öffnen.
+2. Bei **Anbieter** deinen Mail-Anbieter wählen. Das füllt SMTP-Server, Verschlüsselung und Port und zeigt einen Hinweis zum Anbieter. Mit **Eigener Server** trägst du alles selbst ein.
+3. **Benutzer** (meist die ganze E-Mail-Adresse beim Anbieter), **Absender** (leer: der Benutzer), **Öffentliche Adresse dieses Servers** (die `https://`-Adresse, unter der man den Server von außen erreicht; sie steht in den Links der Mails) und das **Passwort** des Mail-Kontos eintragen.
+4. **Speichern** wählen. Das gilt sofort, ohne Neustart.
+5. **Test-Mail an mich** wählen. Die Mail geht an deine eigene bestätigte Adresse, höchstens eine je 30 Sekunden.
+
+- Das Passwort liegt nur verschlüsselt auf deinem Server und wird nie angezeigt. Die Karte sagt nur, ob eines gespeichert ist. Feld leer lassen behält es; ändern sich Server, Port, Verschlüsselung oder Benutzer, musst du es neu eintragen. **Passwort entfernen** löscht es.
+- Sicherungen des Datenordners enthalten das Passwort, verschlüsselt, mit dem Schlüssel daneben. Bewahre sie sicher auf.
+- Erlaubt sind nur die Ports 25, 465, 587 und 2525, nur verschlüsselt (SSL/TLS oder STARTTLS). Der Mail-Server darf nicht auf den Server selbst (localhost), eine Link-Local- oder eine Multicast-Adresse zeigen. Ein Mail-Server im eigenen Netz geht.
+- Gmail, iCloud und Yahoo brauchen ein **App-Passwort**, das normale Passwort geht dort nicht. Outlook.com und Microsoft 365 sind nicht nutzbar: Sie verlangen eine andere Anmeldung (OAuth2) und stehen ausgegraut in der Liste.
+- **E-Mail-Versand ausschalten** löscht die Einrichtung samt Passwort. Danach geht alles wieder ohne Mails.
+- Ist der Versand gestört (zum Beispiel das Passwort nicht mehr lesbar), zeigt die Karte den Grund, und „Neu anlegen“ bleibt zu, bis du das Passwort neu einträgst.
 
 ## Gelöschte Personen
 
@@ -60,7 +79,7 @@ Jede Person sieht ihre Geräte selbst unter **Einstellungen → Geräte und Anme
 
 ## Sperre nach Fehlversuchen
 
-- Nach 5 Fehlversuchen je Person gibt es eine Sperre. Jede weitere Sperre dauert doppelt so lang, höchstens 1 Stunde.
+- Nach 5 Fehlversuchen je eingegebenem Namen und je Adresse gibt es eine Sperre; Benutzername und E-Mail-Adresse derselben Person zählen getrennt. Jede weitere Sperre dauert doppelt so lang, höchstens 1 Stunde.
 - Auch je Adresse wird gezählt. Steht ein Proxy davor, muss `PFOERTNER_PROXY` gesetzt sein ([Server (Docker): compose.yaml anpassen](Server-Docker#composeyaml-anpassen)). Sonst zählen alle Anfragen über den Proxy als eine Adresse.
 - Nach sehr vielen Fehlversuchen für eine Person (aus allen Adressen zusammen) kommt sie nur noch aus Netzen hinein, über die sie sich in den letzten 30 Tagen angemeldet hat, oder mit einem Browser, mit dem sie schon angemeldet war. Aus anderen Netzen (etwa unterwegs im Mobilnetz) erst nach der Wartezeit.
 - Hat eine Person noch kein Passwort („Passwort offen“), zählt auch die Anmeldung eines Geräts als Fehlversuch, genau wie ein falsches Passwort. Das Konto verrät sich dabei nicht: Meldung, Sperre und Rechenzeit sind bei jedem Konto gleich. Auch die Anmeldeseite zeigt ein offenes Konto nicht an: „Passwort festlegen“ erscheint erst nach dem gültigen Einmal-Code. Den gültigen Code hält keine Sperre auf; ein falscher Code zählt als Fehlversuch.

@@ -83,7 +83,7 @@ Familientage gelten vor allem für Beamte, zum Beispiel in Bayern: Du tauschst 1
 
 **Abwesenheit → Urlaub → Erweitert → Familientage**
 
-![Ansicht „Erweitert“ mit eingeschalteten Familientagen, 2 von 10 genommen](bilder/urlaub-familientage.jpg)
+![Ansicht „Erweitert“ mit eingeschalteten Familientagen, 2 von 10 verbraucht](bilder/urlaub-familientage.jpg)
 
 - Ab Werk höchstens 10 Tage pro Jahr, änderbar unter **Einstellungen → Arbeitszeit und Regeln** („Familientage pro Jahr“).
 - Ein Familientag hat kein Soll, wie ein Urlaubstag.
@@ -169,7 +169,10 @@ Die App schlägt dir Brückentage vor: Urlaubstage rund um einen Feiertag, die v
 
 **Abwesenheit → Urlaub**, Karte **Brückentage** mit dem gewählten Jahr.
 
-1. Oben stehen die 3 besten Vorschläge, möglichst ohne Überschneidung. Gibt es nicht genug davon, füllt die App mit den nächstbesten auf. Weniger als 3 stehen dort nur, wenn es weniger gibt. Darunter stehen eingeklappt unter **Alle … Vorschläge** (mit ihrer Zahl, etwa „Alle 12 Vorschläge“) alle, nach Monat gruppiert (etwa „Dezember 2026“) und nach Datum. Jede Zeile nennt Name, Sterne, Zeitraum, „N Urlaubstage → M Tage frei“ und den Status. 3 Sterne gibt es ab 4 freien Tagen je Urlaubstag, 2 ab 3, sonst 1. Ist an einem seiner Urlaubstage schon Urlaub eingetragen oder geplant (auch nur an einem Tag), verschwindet der Vorschlag, oben wie in der Liste darunter. Ein Ausrufezeichen heißt: mehr als dein Resturlaub (ohne Angesparten Urlaub); planen kannst du trotzdem.
+1. Oben stehen die bis zu 3 besten Vorschläge, je Feiertag nur einer. Darunter stehen eingeklappt unter **Alle N Vorschläge** (N ist ihre Zahl, etwa „Alle 12 Vorschläge“) alle, auch weitere für denselben Feiertag, nach Monat gruppiert (etwa „Dezember 2026“) und nach Datum. Jede Zeile nennt Name, Sterne, Zeitraum, „3 Urlaubstage · 10 Tage am Stück“, die geschenkten Tage und den Status.
+   - **Geschenkt** sind Feiertage an Tagen, an denen du sonst arbeitest, etwa „+1 Tag geschenkt durch Mo 01.11. (Allerheiligen)“ oder „+2 Tage geschenkt (Karfreitag, Ostermontag)“. Das ist, was der Feiertag gegenüber denselben Urlaubstagen in einer normalen Woche dazugibt. Ein Feiertag am Wochenende oder an deinem freien Teilzeit-Tag schenkt nichts.
+   - 3 Sterne gibt es bei mindestens einem geschenkten Tag je Urlaubstag, 2 bei einem je zwei Urlaubstage, sonst 1. Die besten stehen oben.
+   - Ist an einem seiner Urlaubstage schon Urlaub eingetragen oder geplant (auch nur an einem Tag), verschwindet der Vorschlag, oben wie in der Liste darunter. Ein Ausrufezeichen heißt: mehr als dein Resturlaub (ohne Angesparten Urlaub); planen kannst du trotzdem.
 2. Ist die Urlaubsplanung an, tippst du auf einen Vorschlag. Dann öffnet sich das Blatt **Urlaub planen** mit genau diesen Tagen.
 
 ![Brückentage-Vorschlag angetippt: Blatt „Urlaub planen“ mit den vorgeschlagenen Tagen](bilder/urlaub-brueckentage.jpg)
@@ -182,11 +185,11 @@ So wählt die App die Vorschläge:
 - Ein Vorschlag kann mehrere Lücken überbrücken, zum Beispiel eine Woche um Ostern. Die freien Tage dazwischen zählen mit.
 - Im Zeitraum liegt mindestens ein Feiertag, der 24./31.12. (wenn frei) oder ein eigener freier Tag.
 - Je Urlaubstag gibt es mindestens 2 freie Tage. Eine Woche Urlaub ohne Feiertag wird nicht vorgeschlagen.
-- Oben stehen die Vorschläge mit den meisten freien Tagen je Urlaubstag. Unter „Alle … Vorschläge“ stehen sie je Monat nach Datum, der früheste oben.
+- Oben stehen die Vorschläge mit den meisten geschenkten Tagen je Urlaubstag (wie die Sterne), bei Gleichstand der längere freie Block, dann weniger Urlaubstage. Unter „Alle N Vorschläge“ (N ist ihre Zahl) stehen sie je Monat nach Datum, der früheste oben.
 - Nur Tage ab heute und nur im gewählten Jahr, ohne Eintrag. Jeder Eintrag sperrt den Tag, auch Urlaub, Gleittag oder Arbeitszeit. Freie Tage über den Jahreswechsel zählen mit.
 - Deine Arbeitstage zählen: Bei Teilzeit sind deine freien Wochentage schon frei. Tage, an denen du ohnehin nicht arbeitest, zum Beispiel Elternzeit, zählen nicht als zusätzlich frei. In einem Abschnitt mit 0 Std. schlägt die App keinen Tag vor. Ein Vorschlag direkt davor oder danach ist möglich, etwa Ostern gleich nach der Elternzeit; „Tage frei“ zählt dann nur die Tage außerhalb des Abschnitts.
 
-![Karte „Brückentage“, aufgeklappt „Alle … Vorschläge“: nach Monat und Datum, der früheste oben](bilder/brueckentage-nach-datum.jpg)
+![Karte „Brückentage“, aufgeklappt „Alle N Vorschläge“: nach Monat und Datum, der früheste oben](bilder/brueckentage-nach-datum.jpg)
 
 Gibt es keinen Vorschlag mehr, steht dort „Keine Brückentage mehr in“ mit dem Jahr der Karte. Ohne Urlaubsplanung siehst du die Vorschläge nur als Text und trägst die Tage selbst ein.
 
