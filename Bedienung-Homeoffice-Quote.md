@@ -31,7 +31,7 @@ Wie jede Regel gilt die Änderung ab heute, ab einem Datum oder rückwirkend (si
 - **Dienstbefreiung stundenweise:** Die Stunden zählen für Soll, Ist und Gleitzeit, aber weder als Homeoffice noch als Büro und nicht in die Quote (siehe [Dienstbefreiung](Bedienung-Urlaub#dienstbefreiung)).
 - Mitten im Jahr angefangen? Dann rechnet die Quote im ersten Jahr deine Startwerte mit ein (siehe [Mitten im Jahr anfangen](Bedienung-Erste-Schritte#mitten-im-jahr-anfangen)).
 
-Die Quote steht auf der Übersicht (Monat und Jahr), im Monat und auf der Seite [Jahr](#jahresrückblick).
+Die Quote steht auf dem Live-Stand (Monat und Jahr), im Monat und auf der Seite [Jahr](#jahresrückblick).
 
 ## Quote-Ampel
 
@@ -40,9 +40,9 @@ Es gibt zwei Ampeln:
 - Die **Quote-Ampel Monat** zeigt, wie viel Büro-Zeit du bis Monatsende noch brauchst, damit die Quote des Monats nicht über der Grenze liegt.
 - Die **Quote-Ampel Jahr** zeigt dasselbe bis 31.12. für die Quote des Jahres.
 
-Jede Ampel steht neben ihrem Ring, unter dem Titel der Karte: auf der Übersicht in den Karten **Quote Monat** und **Quote Jahr** (am Computer links Monat, rechts Jahr; am Handy untereinander), auf der Seite **Monat** in der Karte **Monatsübersicht** und auf der Seite **Jahr**. Es gibt sie nur im Modus „mit Grenze“ und nur für den laufenden oder einen künftigen Zeitraum, ein vergangener Monat oder ein vergangenes Jahr hat keine Ampel. Auf der Übersicht blendest du jede Karte einzeln ein und aus (unter [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen): „Quote Monat“ und „Quote Jahr“).
+Jede Ampel steht neben ihrem Ring, unter dem Titel der Karte: auf dem Live-Stand in den Karten **Quote Monat** und **Quote Jahr** (am Computer links Monat, rechts Jahr; am Handy untereinander), auf der Seite **Monat** in der Karte **Monatsübersicht** und auf der Seite **Jahr**. Es gibt sie nur im Modus „mit Grenze“ und nur für den laufenden oder einen künftigen Zeitraum, ein vergangener Monat oder ein vergangenes Jahr hat keine Ampel. Auf dem Live-Stand blendest du jede Karte einzeln ein und aus (unter [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen): „Quote Monat“ und „Quote Jahr“).
 
-![Übersicht am Computer: links die Karte „Quote November“, rechts „Quote 2026“, je Ring mit Ampel daneben](bilder/quote-ampeln.jpg)
+![Live-Stand am Computer: links die Karte „Quote November“, rechts „Quote 2026“, je Ring mit Ampel daneben](bilder/quote-ampeln.jpg)
 
 - **Grün, „Im Rahmen“:** Du brauchst keine Büro-Zeit mehr.
 - **Gelb, „Büro-Zeit nötig“:** Es ist noch Büro-Zeit nötig, damit die Quote am Ende des Zeitraums nicht über der Grenze liegt. Die App nennt die Stunden, die bis dahin noch im Büro nötig sind („Bis Monatsende noch 6:00 Std. im Büro nötig“). Mit dieser Büro-Zeit ist die Grenze noch zu halten.
@@ -52,7 +52,9 @@ Unter dem Satz stehen Zahlenzeilen. Die Karte **Quote Monat** zeigt Zeit im Home
 
 Gerechnet wird mit dem Soll der restlichen Arbeitstage. Urlaub und Feiertage zählen nicht als Arbeitstage. Eine laufende Stempeluhr zählt mit, so wie „Gehen“ sie jetzt buchen würde. Läuft die Uhr seit einem früheren Tag, zählt sie nicht.
 
-Die frühere Warnkarte „Jahres-Prognose über … %“ auf der Übersicht gibt es nicht mehr (entfernt am 29.11.2026), das sagt jetzt die Ampel Jahr. Die Jahres-Prognose im [HO-Spielraum](#ho-spielraum) bleibt.
+Läuft die Uhr seit heute, rechnet die App die ganze Quote-Karte (Ring, Prozent, Farbe, Zahlen, Ampel) jede Minute neu, auf dem Live-Stand, im Monat und im Jahr gleich. Auf den Seiten Monat und Jahr laufen dabei auch Summen und die Zeile von heute bzw. des laufenden Monats mit. Vergangene und künftige Zeiträume bleiben ruhig.
+
+Die frühere Warnkarte „Jahres-Prognose über … %“ auf dem Live-Stand gibt es nicht mehr (entfernt am 29.11.2026), das sagt jetzt die Ampel Jahr. Die Jahres-Prognose im [HO-Spielraum](#ho-spielraum) bleibt.
 
 ## HO-Spielraum
 
@@ -62,7 +64,7 @@ Die frühere Warnkarte „Jahres-Prognose über … %“ auf der Übersicht gibt
 
 Der Spielraum zeigt, wie viel Homeoffice-Zeit du noch dazunehmen kannst, ohne über die Grenze zu kommen, wenn du an den restlichen Tagen wie geplant (Soll) arbeitest. Es gibt ihn nur im Modus „mit Grenze“.
 
-Oben in der Karte für den Monat und in der Karte für das Jahr (Titel zum Beispiel **Jahr 2026**) zeigt ein Ring die Quote bis heute, mit der Grenze als Marke, wie auf der Übersicht. Über der Grenze ist der Ring rot. Neben dem Ring steht **Gearbeitet**: die Zeit im Homeoffice und im Büro, also die Basis der Quote.
+Oben in der Karte für den Monat und in der Karte für das Jahr (Titel zum Beispiel **Jahr 2026**) zeigt ein Ring die Quote bis heute, mit der Grenze als Marke, wie auf dem Live-Stand. Über der Grenze ist der Ring rot. Neben dem Ring steht **Gearbeitet**: die Zeit im Homeoffice und im Büro, also die Basis der Quote.
 
 Beide Karten nennen darunter, was du wissen willst (ein „?“ erklärt die Zeile):
 
@@ -83,7 +85,7 @@ Die Karte für das Jahr hat dazu den Abschnitt **Büro pro Woche** mit der **Jah
 
 Auf der Seite **Monat** zeigt ein Kasten **Prognose** oben das Etikett, darunter je Zeile eine Aussage, zum Beispiel „Bei diesem Tempo“. Die Jahres-Prognose steht dort eingeklappt, ein Tipp auf **Jahres-Prognose** klappt sie auf (ohne weiteres Etikett „Jahr“).
 
-Droht die Quote im Monat über die Grenze und ist auch das Jahr nicht sicher, sagt dir das auch [Zu tun](Bedienung-Zu-tun) und nennt die nötigen Büro-Tage. Ist das Jahr nicht zu halten (rot) oder liegt die Prognose fürs Jahr über der Grenze (gelb), steht dort ein Eintrag zum Jahr. Beides entfällt, wenn die Karte **Quote Monat** bzw. **Quote Jahr** der Übersicht schon gelb oder rot warnt.
+Droht die Quote im Monat über die Grenze und ist auch das Jahr nicht sicher, sagt dir das auch [Zu tun](Bedienung-Zu-tun) und nennt die nötigen Büro-Tage. Ist das Jahr nicht zu halten (rot) oder liegt die Prognose fürs Jahr über der Grenze (gelb), steht dort ein Eintrag zum Jahr. Beides entfällt, wenn die Karte **Quote Monat** bzw. **Quote Jahr** des Live-Stands schon gelb oder rot warnt.
 
 ## Homeoffice-Übersicht
 

@@ -19,15 +19,21 @@ Eine Kopie auf demselben Gerät hilft nicht, wenn das Gerät kaputtgeht. Lege di
 
 **Wenn die Sicherung scheitert** (Windows, Android, Server): Klappt die tägliche Sicherung nicht, zeigt die Seite **Sicherung** oben eine rote Meldung, zum Beispiel „Nachtsicherung am 30.11.2026, 03:10 fehlgeschlagen. Ordner „sicherung“ im Datenordner prüfen (Rechte, freier Platz).“, und „Zu tun“ meldet es sofort in Rot, auch mit Synchronisieren. Prüfe, ob der Ordner `sicherung` im Datenordner beschreibbar ist und ob genug Platz frei ist; beim Server (Docker) siehe [Fragen und Fehler](Server-Docker-Fragen-und-Fehler#server-und-container). Die App läuft trotzdem weiter und versucht es beim nächsten Start erneut. Lade bis dahin von Hand eine Sicherung herunter.
 
+**Probe der Sicherung:** Nach jeder automatischen Sicherung spielt die App sie zur Probe in eine Wegwerf-Datenbank ein. Die Seite **Sicherung** nennt die letzte Probe; scheitert sie, steht das rot dort und in **Zu tun**. Dann **Daten prüfen** starten. Die App probt erneut beim nächsten Start und nach der nächsten Nachtsicherung. Nicht in der Web-App ohne Server.
+
+![Zeile „Letzte Probe der Sicherung“: 18.11.2026, 03:11, in Ordnung](bilder/sicherung-probe-ok.jpg)
+
+![Rote Meldung: Letzte Probe der Sicherung am 18.11.2026, 03:11 fehlgeschlagen, mit dem Rat, „Daten prüfen“ zu starten und die App neu zu starten](bilder/sicherung-probe-fehler.jpg)
+
 **Wiederherstellen:** Schritt für Schritt unter [Wiederherstellen Schritt für Schritt](#wiederherstellen-schritt-für-schritt).
 
 **Erinnerung:**
 
 - Ohne Synchronisieren erinnert [Zu tun](Bedienung-Zu-tun): ab Werk gelb nach 60 Tagen ohne Sicherung, rot nach der dreifachen Zeit, frühestens nach 180 Tagen. Die Gelb-Grenze ist änderbar unter **Einstellungen → Arbeitszeit und Regeln** („Erinnerung an Sicherung nach … Tagen“). Hast du noch nie gesichert, kommt der Hinweis, sobald dein erster Eintrag so lange zurückliegt.
 
-  ![Übersicht mit der Karte „Zu tun“: Letzte Sicherung vor 61 Tagen, Knopf „Jetzt sichern“](bilder/sicherung-erinnerung-zutun.jpg)
+  ![Live-Stand mit der Karte „Zu tun“: Letzte Sicherung vor 61 Tagen, Knopf „Jetzt sichern“](bilder/sicherung-erinnerung-zutun.jpg)
 
-- In der Web-App zeigt die App zusätzlich oben das Band mit **Jetzt sichern**, sobald Einträge da sind: „Noch nie gesichert“, solange noch nie eine Sicherungsdatei gespeichert wurde, sonst „Seit … Tagen nicht gesichert“ nach der eingestellten Zahl Tage (0 = 60); rot ab dem Dreifachen, mindestens 180 Tage, wie unter Zu tun. Mit eingerichtetem Synchronisieren fehlt das Band; die App synchronisiert dann von selbst (beim Öffnen, nach Änderungen und regelmäßig). Auf der Übersicht fehlt das Band, wenn [Zu tun](Bedienung-Zu-tun) die Sicherung schon meldet.
+- In der Web-App zeigt die App zusätzlich oben das Band mit **Jetzt sichern**, sobald Einträge da sind: „Noch nie gesichert“, solange noch nie eine Sicherungsdatei gespeichert wurde, sonst „Seit … Tagen nicht gesichert“ nach der eingestellten Zahl Tage (0 = 60); rot ab dem Dreifachen, mindestens 180 Tage, wie unter Zu tun. Mit eingerichtetem Synchronisieren fehlt das Band; die App synchronisiert dann von selbst (beim Öffnen, nach Änderungen und regelmäßig). Auf dem Live-Stand fehlt das Band, wenn [Zu tun](Bedienung-Zu-tun) die Sicherung schon meldet.
 
   ![Band oben in der Web-App: „Noch nie gesichert“ mit Knopf „Jetzt sichern“](bilder/sicherung-band-webapp.jpg)
 

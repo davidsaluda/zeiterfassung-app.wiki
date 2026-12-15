@@ -28,7 +28,7 @@ Du brauchst Safari 17.2 oder neuer (iOS/iPadOS 17.2), Chrome oder Edge 125 oder 
 
 ## Einrichten
 
-Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
+Beim ersten Start zeigt der Live-Stand die Karte „Erster Start“.
 
 ![Handy: Karte „Erster Start“ mit der Frage „Nutzt du die App schon auf einem anderen Gerät?“](bilder/handy-erster-start.jpg)
 
@@ -45,20 +45,24 @@ Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
 
 Mit **Weiter** und **Zurück** wechselst du die Schritte. **Überspringen** beendet die Einrichtung, dann gelten die Regeln der Vorlage. Alles lässt sich danach unter **Einstellungen** ändern.
 
-Erst ausprobieren? Auf der leeren Übersicht **Mit Beispieldaten ausprobieren**. **Demo beenden** führt zurück, deine Daten bleiben unberührt.
+Erst ausprobieren? Auf dem leeren Live-Stand **Mit Beispieldaten ausprobieren**. **Demo beenden** führt zurück, deine Daten bleiben unberührt.
 
 Danach gleich das [Sichern](#sichern) einrichten. Gleitzeit-Stand, Urlaub und Regeln: [Erste Schritte](Bedienung-Erste-Schritte).
 
 ## Bedienen
 
-- Die App startet mit der **Übersicht**. Welche Karten sie zeigt, legst du unter **Einstellungen → Aussehen** fest ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
-- **Stempeluhr** auf der Übersicht: Kommen und Gehen, die Pause im Blatt der Stempeluhr. Oder Tage im **Monat** von Hand eintragen.
+- Die App startet mit dem **Live-Stand**. Welche Karten sie zeigt, legst du unter **Einstellungen → Aussehen** fest ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
+- Beim Start zeigt die App sofort die geöffnete Seite so, wie du sie heute zuletzt gesehen hast, mit dem Band „Wird aktualisiert …“ und der Uhrzeit dieses Stands. Hast du die Seite heute noch nicht gesehen, erscheint sie erst, wenn der Rechenkern bereit ist. Bis das Band verschwindet (meist nach wenigen Sekunden), siehst du die Werte von damals; Eingaben gehen erst, wenn der Rechenkern bereit ist.
+
+  ![Band „Wird aktualisiert …“ mit „Stand von“ und der Uhrzeit des gezeigten Stands](bilder/vorschau-wird-aktualisiert.jpg)
+
+- **Stempeluhr** auf dem Live-Stand: Kommen und Gehen, die Pause im Blatt der Stempeluhr. Oder Tage im **Monat** von Hand eintragen.
 - **Hilfe:** Am iPhone öffnest du die Hilfe zu dieser Seite beim passenden Abschnitt im Menü oben rechts (Gruppe **Ansicht und Hilfe**) mit **Hilfe zu …**, am iPad und am Rechner mit **Hilfe** in der Seitenleiste; oben in der Hilfe sucht ein Suchfeld über alles.
 
   ![Handy: oben rechts Suche, Synchronisieren und Menü](bilder/handy-symbolleiste-hilfe.jpg)
 
 - **Oben im Kopf:** Am Handy stehen oben rechts **Suche**, **Synchronisieren** (Wolke: grün = alles synchron, rot = etwas zu tun) und das **Menü**; darin stehen **Hell/Dunkel**, **Zum heutigen Tag** und **Hilfe zu …**. Am Rechner stehen oben rechts **Suche**, **Synchronisieren**, **Hell/Dunkel** und **Heute**; die Hilfe steht in der Seitenleiste.
-- **Zu tun** auf der Übersicht sagt, was fehlt.
+- **Zu tun** auf dem Live-Stand sagt, was fehlt.
 - Seiten, die du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab.
 
 Mehr dazu, in der Reihenfolge der Hilfe: [Erste Schritte](Bedienung-Erste-Schritte), [Zeiten und Stempeluhr](Bedienung-Zeiten-und-Stempeluhr), [Zu tun](Bedienung-Zu-tun), [Urlaub](Bedienung-Urlaub), [Krank](Bedienung-Krank), [Homeoffice-Quote](Bedienung-Homeoffice-Quote), [Exporte](Bedienung-Exporte), [Daten & Sync](Bedienung-Daten-und-Sync), [Einstellungen](Bedienung-Einstellungen).
@@ -78,7 +82,7 @@ Unter **Daten → Sicherung**:
 
 Erst die gespeicherte Datei schützt dich. Die Zeile „Zuletzt als Datei gespeichert“ zeigt, wann das war. Unter **Aufbewahren** stellst du ein, wie viele Sicherungen in der App bleiben (3, 7, 14 oder 30).
 
-**Erinnerung:** Sobald Einträge da sind, zeigt die App oben das Band „Noch nie gesichert“ und nach der eingestellten Zahl Tage ohne gespeicherte Sicherung (0 = 60; rot ab dem Dreifachen, mindestens 180) „Seit … Tagen nicht gesichert“, jeweils mit dem Knopf **Jetzt sichern**. Es zählt nur eine als Datei gespeicherte Sicherung (**Neueste Sicherung als Datei speichern**), nicht schon **Sicherung erstellen**. Mit eingerichtetem Synchronisieren fehlt das Band ganz; die App synchronisiert dann von selbst. Auf der Seite Sicherung selbst fehlt das Band, auf der Übersicht auch dann, wenn **Zu tun** die Sicherung schon meldet. Dazu kommt ohne Synchronisieren der Hinweis unter **Zu tun** (ab Werk gelb nach 60, rot nach 180 Tagen, änderbar unter **Einstellungen → Arbeitszeit und Regeln**).
+**Erinnerung:** Sobald Einträge da sind, zeigt die App oben das Band „Noch nie gesichert“ und nach der eingestellten Zahl Tage ohne gespeicherte Sicherung (0 = 60; rot ab dem Dreifachen, mindestens 180) „Seit … Tagen nicht gesichert“, jeweils mit dem Knopf **Jetzt sichern**. Es zählt nur eine als Datei gespeicherte Sicherung (**Neueste Sicherung als Datei speichern**), nicht schon **Sicherung erstellen**. Mit eingerichtetem Synchronisieren fehlt das Band ganz; die App synchronisiert dann von selbst. Auf der Seite Sicherung selbst fehlt das Band, auf dem Live-Stand auch dann, wenn **Zu tun** die Sicherung schon meldet. Dazu kommt ohne Synchronisieren der Hinweis unter **Zu tun** (ab Werk gelb nach 60, rot nach 180 Tagen, änderbar unter **Einstellungen → Arbeitszeit und Regeln**).
 
 ![Web-App am iPhone: Band „Noch nie gesichert“ mit dem Knopf „Jetzt sichern“](bilder/handy-sichern-erinnerung.jpg)
 
@@ -119,7 +123,7 @@ Sofort nachsehen: **Einstellungen → Über die App**, Karte „Neue Version“,
 
 Synchronisierst du, bring auch die anderen Geräte auf dieselbe Version.
 
-Beim Start hält sich die App zurück: Synchronisieren und die Suche nach einer neuen Version beginnen erst, wenn die Übersicht steht, und ohne Netz gar nicht. Beim Zurückkehren in die App passiert das höchstens einmal je Minute. Antwortet das Netz nicht, bricht die App nach 15 Sekunden ab. Hängt der Start, erscheint nach kurzer Zeit der Knopf **Neu laden**. Beim ersten Laden steht dabei: „Das Laden dauert länger als üblich. Bei sehr langsamer Verbindung weiter warten, sonst neu laden.“
+Beim Start hält sich die App zurück: Synchronisieren und die Suche nach einer neuen Version beginnen erst, wenn der Live-Stand steht, und ohne Netz gar nicht. Beim Zurückkehren in die App passiert das höchstens einmal je Minute. Antwortet das Netz nicht, bricht die App nach 15 Sekunden ab. Hängt der Start, erscheint nach kurzer Zeit der Knopf **Neu laden**. Beim ersten Laden steht dabei: „Das Laden dauert länger als üblich. Bei sehr langsamer Verbindung weiter warten, sonst neu laden.“
 
 ## Wo die Daten liegen
 

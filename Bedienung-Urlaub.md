@@ -240,9 +240,9 @@ Ab dem 1. November planst du schon das nächste Jahr. Das gilt nur für die Plan
 
 ## Jahreswechsel
 
-Im Januar steht in der Übersicht die Karte **Jahreswechsel**. Sie führt dich durch das alte Jahr:
+Im Januar steht auf dem Live-Stand die Karte **Jahreswechsel**. Sie führt dich durch das alte Jahr:
 
-![Karte „Jahreswechsel“ in der Übersicht](bilder/jahreswechsel.jpg)
+![Karte „Jahreswechsel“ auf dem Live-Stand](bilder/jahreswechsel.jpg)
 
 1. **Gleitzeit:** Die App zeigt den Stand am 31.12. Das Konto läuft weiter. Stimmt der Stand nicht, änderst du ihn mit **Stand ändern**.
 2. **Steuer:** die Homeoffice-Übersicht des alten Jahres herunterladen.

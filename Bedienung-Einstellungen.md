@@ -1,6 +1,6 @@
 # Einstellungen
 
-Unter **Einstellungen** stehen sechs Unterseiten: **Arbeitszeit und Regeln**, **Person und Startwerte**, **Aussehen**, **Module und Profile**, **Geräte und Anmeldung** und **Über die App** (Version, neue Version und [Fehlerprotokoll](Bedienung-Daten-und-Sync#fehlerprotokoll)). Jede Unterseite trägt oben ihren eigenen Namen als Titel, die Übersicht heißt „Einstellungen“.
+Unter **Einstellungen** stehen sechs Unterseiten: **Arbeitszeit und Regeln**, **Person und Startwerte**, **Aussehen**, **Module und Profile**, **Geräte und Anmeldung** und **Über die App** (Version, neue Version und [Fehlerprotokoll](Bedienung-Daten-und-Sync#fehlerprotokoll)). Jede Unterseite trägt oben ihren eigenen Namen als Titel, die Startseite der Einstellungen heißt „Einstellungen“.
 
 ![Einstellungen mit den sechs Unterseiten Arbeitszeit und Regeln, Person und Startwerte, Aussehen, Module und Profile, Geräte und Anmeldung, Über die App](bilder/einstellungen-liste.jpg)
 
@@ -29,7 +29,7 @@ Der **Hintergrund** hinter den Karten ist ab Werk **Aurora** mit drei großen Fa
 
 Auf derselben Seite stehen auch:
 
-- **Kacheln anpassen:** welche Karten die Übersicht zeigt und in welcher Folge (siehe [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
+- **Kacheln anpassen:** welche Karten der Live-Stand zeigt und in welcher Folge (siehe [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
 
 ![Karte „Kacheln anpassen“ am Rechner: Griff zum Ziehen und Schalter je Karte, Knopf „Standard“](bilder/einstellungen-uebersicht-anordnen.jpg)
 
@@ -39,7 +39,7 @@ Auf derselben Seite stehen auch:
 
 ![Karte „Rückfrage“ mit dem Schalter „Vor dem Abmelden fragen“](bilder/einstellungen-rueckfrage.jpg)
 
-- **Tastenkürzel:** Kommen (K), Gehen (G), Pause oder Weiter (P) und Übersicht (?) an oder aus. Gilt nur auf diesem Gerät (siehe [Bedienung mit der Tastatur](Bedienung-Erste-Schritte#bedienung-mit-der-tastatur)).
+- **Tastenkürzel:** Kommen (K), Gehen (G), Pause oder Weiter (P) und Liste der Kürzel (?) an oder aus. Gilt nur auf diesem Gerät (siehe [Bedienung mit der Tastatur](Bedienung-Erste-Schritte#bedienung-mit-der-tastatur)).
 
 - **Browser für das Fenster der App** (nur Windows und nur, wenn die App kein eigenes Fenster öffnen kann): Microsoft Edge, Google Chrome, Firefox (je nachdem, was installiert ist) oder Standardbrowser (als Tab). Die Wahl gilt ab dem nächsten Start.
 
@@ -183,9 +183,9 @@ Bei Weg 3 brauchen alle gewählten Tage Stunden, höchstens 10 je Tag und 60 je 
 **Module** sind Teile der App. Was du abschaltest, erscheint nirgends mehr, auch nicht im Menü und in der Hilfe:
 
 - Jeder Reiter ist ein Modul. Die Schalter heißen: Zu tun; Woche, Monat, Stempeluhr, Gleitzeit-Konto, Freizeitkonto und Freizeitausgleich; Spielraum (nur mit HO-Grenze), Jahr; Urlaub, Gleittage, Familientage, Angesparter Urlaub, Urlaubsplanung, Krankmeldungen, Sonderurlaub, Kind krank, Dienstbefreiung; Monatsnachweis, Export, die Export-Formate (PDF; Excel und Word beim Monatsnachweis; CSV; Kalender), Homeoffice-Übersicht; Sicherung, Synchronisieren, Synchronisieren über GitHub, Geräte koppeln; Hilfe.
-- Die Schalter stehen in eingeklappten Gruppen mit Zähler (etwa „6 von 9 an“): Übersicht, Zeit, Homeoffice, Abwesenheit, Auswertung, Dateiformate, Daten und Hilfe.
+- Die Schalter stehen in eingeklappten Gruppen mit Zähler (etwa „6 von 9 an“): Live-Stand, Zeit, Homeoffice, Abwesenheit, Auswertung, Dateiformate, Daten und Hilfe.
 - Oben stehen die Voreinstellungen **Einfach**, **Üblich** und **Alles**. Sie schalten nur, was die App zeigt, Einträge zählen weiter. **Einfach** schaltet Spielraum, Homeoffice-Übersicht und die Formate Excel und Word, CSV und Kalender ab, **Üblich** nur das Format Kalender, **Alles** schaltet alles ein. Synchronisieren, Synchronisieren über GitHub und Geräte koppeln behalten ihren Stand.
-- Nur **Übersicht**, **Tag** und **Einstellungen** bleiben immer.
+- Nur **Live-Stand**, **Tag** und **Einstellungen** bleiben immer.
 - Ab Werk sind alle Module an, außer deine Vorlage schaltet einzelne ab. Das Profil „Büro + Homeoffice“ schaltet wieder alles ein.
 - Die App rechnet unverändert weiter. Vorhandene Einträge bleiben erhalten und sind nach dem Einschalten wieder da. Ein Tag, der schon eine abgeschaltete Art hat (zum Beispiel Gleittag), behält sie.
 - Die Auswahl kommt beim Synchronisieren mit und wird in Profilen gespeichert.

@@ -2,9 +2,9 @@
 
 ![Karte „Zu tun“ mit Einträgen](bilder/zutun.jpg)
 
-Auf der **Übersicht** steht die Karte **Zu tun**. Sie zeigt, was du erledigen solltest. Ist nichts offen, gibt es die Karte nicht. Die Zahl am Symbol der Übersicht zeigt, wie viele Einträge offen sind.
+Auf dem **Live-Stand** steht die Karte **Zu tun**. Sie zeigt, was du erledigen solltest. Ist nichts offen, gibt es die Karte nicht. Die Zahl am Symbol des Live-Stands zeigt, wie viele Einträge offen sind.
 
-![Karte „Heute“ ohne Karte „Zu tun“, weil nichts offen ist](bilder/zutun-leer.jpg) ![Handy: Zahl der offenen Einträge am Symbol der Übersicht in der unteren Leiste](bilder/zutun-zahl-am-symbol.jpg)
+![Karte „Heute“ ohne Karte „Zu tun“, weil nichts offen ist](bilder/zutun-leer.jpg) ![Handy: Zahl der offenen Einträge am Symbol des Live-Stands in der unteren Leiste](bilder/zutun-zahl-am-symbol.jpg)
 
 Jeder Eintrag hat eine Stufe (rot = dringend, gelb = bald, Info = Hinweis), einen kurzen Text und einen Knopf, der zur passenden Stelle führt. Rote Einträge stehen oben.
 
@@ -49,7 +49,7 @@ In der Android-App steht bei einer neuen Version zusätzlich eine Zeile, wenn �
 
 ![Blatt der Stempeluhr, geöffnet über „Gehen nachtragen“ aus Zu tun](bilder/zutun-gehen-nachtragen.jpg)
 
-Die Homeoffice-Einträge gibt es nur, wenn deine Regel eine Grenze hat. Warnt die Karte **Quote Monat** oder **Quote Jahr** auf der Übersicht schon gelb oder rot, fehlt ihr Eintrag hier, damit nichts doppelt steht. Mit eingerichtetem Synchronisieren meldet die Karte Probleme beim Synchronisieren statt der Sicherungs-Erinnerung.
+Die Homeoffice-Einträge gibt es nur, wenn deine Regel eine Grenze hat. Warnt die Karte **Quote Monat** oder **Quote Jahr** auf dem Live-Stand schon gelb oder rot, fehlt ihr Eintrag hier, damit nichts doppelt steht. Mit eingerichtetem Synchronisieren meldet die Karte Probleme beim Synchronisieren statt der Sicherungs-Erinnerung.
 
 Im Januar steht darunter die Karte **Jahreswechsel** (siehe [Urlaub](Bedienung-Urlaub)).
 
@@ -68,7 +68,7 @@ Beides gilt nur für das Gerät, auf dem du klickst.
 
 - Das Modul **Zu tun** lässt sich abschalten (Einstellungen → Module und Profile). Dann gibt es die Karte nicht. Abgeschaltete Module (zum Beispiel Krank oder Urlaub) erzeugen auch keine Einträge.
 
-![Einstellungen „Module und Profile“: Gruppe „Übersicht“ mit dem Modul „Zu tun“](bilder/zutun-modul.jpg)
+![Einstellungen „Module und Profile“: Gruppe „Live-Stand“ mit dem Modul „Zu tun“](bilder/zutun-modul.jpg)
 
 - Zwei Regeln (Einstellungen → Arbeitszeit und Regeln, Gruppe Hinweise):
   - **Erinnerung an Sicherung nach … Tagen.** Ab diesem Tag kommt der Hinweis gelb, ab Werk nach 60 Tagen. Rot wird er nach dem Dreifachen, frühestens nach 180 Tagen (ab Werk also gelb ab 60, rot ab 180 Tagen). Mit eingerichtetem Synchronisieren kommt kein Sicherungs-Hinweis. In der Web-App steht außerdem ein Hinweis über jeder Seite, sobald Einträge da sind und noch nie eine Sicherungsdatei gespeichert wurde oder die letzte so viele Tage zurückliegt wie hier eingestellt (0 = 60), rot ab dem Dreifachen, mindestens 180 Tage, und nur ohne eingerichtetes Synchronisieren.
@@ -78,6 +78,6 @@ Beides gilt nur für das Gerät, auf dem du klickst.
 
 Die Hinweise zur neuen Version kommen aus der Update-Prüfung. Sie läuft alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut), in der Windows- und Android-App mit „Updates automatisch installieren“ täglich, ab Werk an, änderbar unter **Einstellungen → Über die App** (siehe [Neue Version installieren](Bedienung-Daten-und-Sync#neue-version-installieren-windows-und-android)). Mit **Jetzt auf Update prüfen** unter **Einstellungen → Über die App** fragst du sofort nach einer neuen Version, auch wenn die Prüfung ausgeschaltet ist.
 
-In welcher Folge die Karten der Übersicht stehen und ob „Zu tun“ dabei ist, legst du unter [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen) fest. Blendest du „Zu tun“ aus, ist es ganz aus: Die Übersicht zeigt dann keine Einträge, auch keine roten, und keine Zahl am Symbol.
+In welcher Folge die Karten des Live-Stands stehen und ob „Zu tun“ dabei ist, legst du unter [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen) fest. Blendest du „Zu tun“ aus, ist es ganz aus: Der Live-Stand zeigt dann keine Einträge, auch keine roten, und keine Zahl am Symbol.
 
 ![Karte „Heute“ ohne die Karte „Zu tun“, weil sie ausgeblendet ist](bilder/zutun-rote-bleiben.jpg)

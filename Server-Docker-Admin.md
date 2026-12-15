@@ -16,8 +16,11 @@ Jede Person hat ein Aufklappfeld **E-Mail-Adresse zum Anmelden** (leer: keine) m
 |---|---|
 | **Sperren** / **Entsperren** | Gesperrt kann sich die Person nicht anmelden. Ihr Dienst stoppt, alle Sitzungen enden, ihre Geräte werden gelöscht. **Entsperren** startet den Dienst wieder. Die Geräte meldet die Person danach neu an. |
 | **Passwort zurücksetzen** | Du bekommst einen **Einmal-Code** (siehe unten). Alle Sitzungen und Geräte der Person werden abgemeldet. |
+| **Überall abmelden** | Nach der Rückfrage enden alle Browser-Sitzungen und Geräte der Person. Sie meldet sich danach überall neu mit Passwort an. Für dich selbst bleibt dieser Browser angemeldet. |
 | **Zum Admin machen** / **Admin-Recht nehmen** | Admin-Recht geben oder nehmen. |
 | **Löschen** | Nach der Rückfrage „\<Name\> löschen? …“ mit **Zugang löschen** stoppt der Dienst der Person sofort. Ihre Daten liegen danach unter **Gelöschte Personen**, sie sind nicht weg. |
+
+![Rückfrage „Anna Beispiel überall abmelden?“ mit „Überall abmelden“ und „Abbrechen“](bilder/nas-ueberall-abmelden.jpg)
 
 ### Passwort zurücksetzen mit Einmal-Code
 
@@ -27,7 +30,7 @@ Jede Person hat ein Aufklappfeld **E-Mail-Adresse zum Anmelden** (leer: keine) m
    ![Einmal-Code nach „Passwort zurücksetzen“](bilder/nas-einmal-code.jpg)
 
 3. Den Code der Person geben, am besten persönlich.
-4. Die Person trägt auf der Anmeldeseite ihren Benutzernamen oder ihre E-Mail-Adresse ein, im Feld **Passwort** den Einmal-Code („Noch kein Passwort? Dann hier den Einmal-Code eingeben.“) und wählt **Anmelden**. Es erscheint „Für \<Name\> ist noch kein Passwort festgelegt. Bitte jetzt eines festlegen.“ Dort legt sie bei „Passwort (mindestens 8 Zeichen)“ und „Passwort wiederholen“ ein neues Passwort fest und wählt **Passwort festlegen und anmelden**.
+4. Die Person trägt auf der Anmeldeseite ihren Benutzernamen oder ihre E-Mail-Adresse ein, im Feld **Passwort** den Einmal-Code („Noch kein Passwort? Dann hier den Einmal-Code eingeben.“) und wählt **Anmelden**. Es erscheint „Für \<Name\> ist noch kein Passwort festgelegt. Bitte jetzt eines festlegen.“ Dort legt sie bei „Passwort“ und „Passwort wiederholen“ ein neues Passwort nach den [Passwort-Regeln](#passwort-regeln) fest und wählt **Passwort festlegen und anmelden**.
 
    ![Anmeldeseite: Passwort mit Einmal-Code festlegen](bilder/nas-passwort-mit-code.jpg)
 
@@ -42,6 +45,16 @@ Ohne den Code geht es nicht. Der Code gilt 72 Stunden. Ein falscher Code meldet 
 - Solange es offen ist, legen sich Personen auf der Anmeldeseite selbst an. Die Karte zeigt dann: „Offen: Wer die Anmeldeseite erreicht, kann sich selbst anlegen. Sperre das, wenn alle Personen angelegt sind.“
 - Gibt es noch keine Person, ist es immer offen.
 - Ab Werk ist es nach dem ersten Admin gesperrt, änderbar mit **Freigeben**.
+
+## Passwort-Regeln
+
+Unter **Personen verwalten**, Abschnitt **Passwort-Regeln**, stellst du ein, was ein neues Passwort braucht: **Mindestlänge (Zeichen)** von 1 bis 128 und je einen Schalter für Großbuchstabe, Kleinbuchstabe, Zahl und Sonderzeichen. Dann **Regeln speichern**.
+
+- Ab Werk: mindestens 12 Zeichen mit Groß- und Kleinbuchstaben, Zahl und Sonderzeichen.
+- Die Regeln gelten für jedes neue Passwort: Neu anlegen, Festlegen mit Einmal-Code, Zurücksetzen per Link und die Befehle im Terminal. Die Formulare nennen die Regeln vorher.
+- Gespeicherte Passwörter bleiben gültig. Es gibt keine Sperrliste.
+
+![Abschnitt „Passwort-Regeln“: Mindestlänge 12, Schalter für Großbuchstabe, Kleinbuchstabe, Zahl und Sonderzeichen, Knopf „Regeln speichern“](bilder/nas-passwort-regeln.jpg)
 
 ## E-Mail-Versand einrichten
 
@@ -73,17 +86,21 @@ Unter der Liste der Personen, Überschrift „Gelöschte Personen“ (der Papier
 
 ## Geräte
 
-Jede Person sieht ihre Geräte selbst unter **Einstellungen → Geräte und Anmeldung**, Karte **Meine Geräte**, und entfernt dort ein verlorenes. Höchstens 10 je Person, das älteste fällt weg. Mehr: [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren#geräte-verwalten).
+Jede Person sieht ihre Geräte selbst unter **Einstellungen → Geräte und Anmeldung**, Karte **Angemeldete Geräte**, und meldet dort ein verlorenes ab. Admins beenden unter **Personen verwalten** mit **Überall abmelden** alle Anmeldungen einer Person. Höchstens **10 Apps** je Person. Kommt eine elfte dazu, fällt die älteste weg. Browser zählen nicht mit. Mehr: [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren#geräte-verwalten).
 
-![Karte „Meine Geräte“: noch kein Gerät angemeldet](bilder/nas-meine-geraete-leer.jpg)
+![Karte „Angemeldete Geräte“: nur dieser Browser, noch keine App angemeldet](bilder/nas-meine-geraete-leer.jpg)
 
 ## Sperre nach Fehlversuchen
 
 - Nach 5 Fehlversuchen je eingegebenem Namen und je Adresse gibt es eine Sperre; Benutzername und E-Mail-Adresse derselben Person zählen getrennt. Jede weitere Sperre dauert doppelt so lang, höchstens 1 Stunde.
-- Auch je Adresse wird gezählt. Steht ein Proxy davor, muss `PFOERTNER_PROXY` gesetzt sein ([Server (Docker): compose.yaml anpassen](Server-Docker#composeyaml-anpassen)). Sonst zählen alle Anfragen über den Proxy als eine Adresse.
-- Nach sehr vielen Fehlversuchen für eine Person (aus allen Adressen zusammen) kommt sie nur noch aus Netzen hinein, über die sie sich in den letzten 30 Tagen angemeldet hat, oder mit einem Browser, mit dem sie schon angemeldet war. Aus anderen Netzen (etwa unterwegs im Mobilnetz) erst nach der Wartezeit.
+- Auch je Adresse wird gezählt. Steht ein Proxy davor, muss `ANMELDEDIENST_PROXY` gesetzt sein ([Server (Docker): compose.yaml anpassen](Server-Docker#composeyaml-anpassen)). Sonst zählen alle Anfragen über den Proxy als eine Adresse.
+- Nach sehr vielen Fehlversuchen für einen Namen (aus allen Adressen zusammen) kommt die Person nur noch aus Netzen hinein, über die sie sich in den letzten 30 Tagen angemeldet hat, oder mit einem Browser, mit dem sie schon angemeldet war. Aus anderen Netzen (etwa unterwegs im Mobilnetz) erst nach der Wartezeit.
 - Hat eine Person noch kein Passwort („Passwort offen“), zählt auch die Anmeldung eines Geräts als Fehlversuch, genau wie ein falsches Passwort. Das Konto verrät sich dabei nicht: Meldung, Sperre und Rechenzeit sind bei jedem Konto gleich. Auch die Anmeldeseite zeigt ein offenes Konto nicht an: „Passwort festlegen“ erscheint erst nach dem gültigen Einmal-Code. Den gültigen Code hält keine Sperre auf; ein falscher Code zählt als Fehlversuch.
 - Das Anlegen vieler Personen von einer Adresse aus wird gebremst.
+- **Anmeldesperren ansehen und aufheben:** Unter **Personen verwalten**, Abschnitt **Anmeldesperren**, steht jede gesperrte Person mit „gesperrt bis“ und der Art der Sperre. **Sperre aufheben** löst nach der Rückfrage die Sperren aller Namen der Person; sie kann sich sofort wieder anmelden. Gesperrte unbekannte Namen und Adressen zeigt die App nur als Anzahl. Sperren einzelner Adressen bleiben und enden von selbst.
+
+  ![Abschnitt „Anmeldesperren“: ben, gesperrt bis 28.11.2026, mit „Sperre aufheben“, darunter „Außerdem gesperrt: 2 unbekannte Namen, 1 Adresse.“](bilder/nas-anmeldesperren.jpg)
+
 - Neue Version, Sicherung des Servers und die Prüfpunkte danach: [Server (Docker): Neue Version installieren](Server-Docker#neue-version-installieren), [Server (Docker): Sichern](Server-Docker#sichern).
 
 ## Alle Admins ausgesperrt

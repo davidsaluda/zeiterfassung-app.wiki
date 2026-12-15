@@ -6,7 +6,7 @@ Die App gibt es als Programm für Windows und Android, als Web-App für iPhone, 
 
 Alle Anleitungen stehen hier im Wiki. Was sich mit jeder Version ändert, steht unter [Neuigkeiten](Neuigkeiten).
 
-![Die oberen Karten der Übersicht am Rechner](bilder/uebersicht.jpg) ![Die oberen Karten der Übersicht am Handy](bilder/handy-uebersicht.jpg)
+![Die oberen Karten des Live-Stands am Rechner](bilder/uebersicht.jpg) ![Die oberen Karten des Live-Stands am Handy](bilder/handy-uebersicht.jpg)
 
 ## Welcher Weg passt zu mir?
 
@@ -37,9 +37,9 @@ Die Seiten folgen den Gruppen der Hilfe in der App:
 | Gruppe | Seite | Worum es geht |
 |---|---|---|
 | Häufige Fragen | [Häufige Fragen](Häufige-Fragen) | kurze Antworten auf die Fragen, die am öftesten kommen |
-| Erste Schritte | [Erste Schritte](Bedienung-Erste-Schritte) | erster Start, mitten im Jahr anfangen, Aufbau der App, Übersicht, Kacheln anpassen, Demo, Rückgängig, Tastatur |
+| Erste Schritte | [Erste Schritte](Bedienung-Erste-Schritte) | erster Start, mitten im Jahr anfangen, Aufbau der App, Live-Stand, Kacheln anpassen, Demo, Rückgängig, Tastatur |
 | Zeiten buchen | [Zeiten und Stempeluhr](Bedienung-Zeiten-und-Stempeluhr) | Stempeluhr, Beginn korrigieren, Stempel-Taste, Gehen vergessen, über Mitternacht, Tag eintragen, Wochenziel, Pause, Gleitzeit |
-| Zeiten buchen | [Zu tun](Bedienung-Zu-tun) | die Karte mit Hinweisen auf der Übersicht |
+| Zeiten buchen | [Zu tun](Bedienung-Zu-tun) | die Karte mit Hinweisen auf dem Live-Stand |
 | Abwesenheit | [Urlaub](Bedienung-Urlaub) | Urlaub, Angesparter Urlaub, Gleittage, Sondertage, Urlaub planen, Brückentage, Feiertage, Jahreswechsel |
 | Abwesenheit | [Krank](Bedienung-Krank) | Kranktage, Attest, Krank im Dienst |
 | Auswertung | [Homeoffice-Quote](Bedienung-Homeoffice-Quote) | Quote, Grenze, HO-Spielraum, Homeoffice-Übersicht, Jahresrückblick |
@@ -53,7 +53,7 @@ Die Seiten folgen den Gruppen der Hilfe in der App:
 ## Was die App kann
 
 - Stempeluhr (Kommen, Gehen, Pause nach einstellbarer Pausenregel) mit „Beginn korrigieren“ und Rückfrage, wenn du Gehen vergessen hast, oder Zeiten von Hand eintragen; über Mitternacht nur, wenn du es einschaltest. Je Tag zeigt eine Leiste, woraus die Pause besteht
-- Übersicht mit Karte Heute und Kacheln für Heute, Diese Woche und Gleitzeit mit Verläufen, dazu die Quote als Ring für Monat und Jahr
+- Live-Stand mit Karte Heute und Kacheln für Heute, Diese Woche und Gleitzeit mit Verläufen, dazu die Quote als Ring für Monat und Jahr
 - Woche mit Wochenziel, Monat und Jahresrückblick mit Soll, Ist und Saldo
 
   ![Karte „Diese Woche“ mit Balken, Ist, Soll und Saldo](bilder/home-wochenziel.jpg)
@@ -64,7 +64,7 @@ Die Seiten folgen den Gruppen der Hilfe in der App:
 - Monatsnachweis für den Arbeitgeber mit Unterschrift (Ort und Datum wählbar, auf Wunsch zweite Unterschrift)
 - Homeoffice-Übersicht und Export als PDF, Excel und CSV, Monatsnachweis auch als Word, dazu Kalender (.ics)
 - Feiertage aller 16 Bundesländer, eigene freie Tage
-- Kacheln der Übersicht nach eigenem Wunsch anpassen
+- Kacheln des Live-Stands nach eigenem Wunsch anpassen
 - Module: Was du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab. Es erscheint dann nirgends mehr.
 - Teilzeit, Elternzeit, Altersteilzeit und andere Arbeitszeiten als Abschnitte
 - Synchronisieren zwischen mehreren eigenen Geräten (wenn gewünscht), immer verschlüsselt: über GitHub, den eigenen Server, einen Cloud-Ordner oder direkt von Gerät zu Gerät

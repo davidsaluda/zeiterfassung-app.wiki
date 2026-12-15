@@ -13,7 +13,7 @@ Du brauchst Android 7 oder neuer auf einem Gerät mit 64 Bit (ARM) und eine aktu
 
 ## Einrichten
 
-Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
+Beim ersten Start zeigt der Live-Stand die Karte „Erster Start“.
 
 1. „Nutzt du die App schon auf einem anderen Gerät?“: **Nein, neu beginnen**. Hast du die App schon woanders, wähle **Ja, Daten holen**. Dann holst du alles per Synchronisieren, Regeln inklusive (siehe [Synchronisieren](#synchronisieren)).
 
@@ -31,16 +31,16 @@ Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
 
 Mit **Weiter** und **Zurück** wechselst du die Schritte. **Überspringen** beendet die Einrichtung, dann gelten die Regeln der Vorlage. Alles lässt sich danach unter **Einstellungen** ändern.
 
-Erst ausprobieren? Auf der leeren Übersicht **Mit Beispieldaten ausprobieren**. Die Demo nutzt eine eigene Datenbank mit zufälligen Tagen, passend zu deinen Regeln. **Demo beenden** führt zurück, deine Daten bleiben unberührt.
+Erst ausprobieren? Auf dem leeren Live-Stand **Mit Beispieldaten ausprobieren**. Die Demo nutzt eine eigene Datenbank mit zufälligen Tagen, passend zu deinen Regeln. **Demo beenden** führt zurück, deine Daten bleiben unberührt.
 
 Gleitzeit-Stand, Urlaub und Regeln genau einstellen: [Erste Schritte](Bedienung-Erste-Schritte).
 
 ## Bedienen
 
-- Die App startet mit der **Übersicht**. Welche Karten sie zeigt, legst du unter **Einstellungen → Aussehen** fest ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
+- Die App startet mit dem **Live-Stand**. Welche Karten sie zeigt, legst du unter **Einstellungen → Aussehen** fest ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
 
-  ![Die oberen Karten der Übersicht am Handy](bilder/handy-uebersicht.jpg)
-- **Stempeluhr** auf der Übersicht: Kommen und Gehen, die Pause im Blatt der Stempeluhr. Oder Tage im **Monat** von Hand eintragen.
+  ![Die oberen Karten des Live-Stands am Handy](bilder/handy-uebersicht.jpg)
+- **Stempeluhr** auf dem Live-Stand: Kommen und Gehen, die Pause im Blatt der Stempeluhr. Oder Tage im **Monat** von Hand eintragen.
 - **Hilfe:** **Hilfe zu …** im Menü oben rechts (Gruppe **Ansicht und Hilfe**) öffnet die Hilfe zu dieser Seite beim passenden Abschnitt; oben in der Hilfe sucht ein Suchfeld über alles.
 
   ![Handy: Hilfe, über das Menü von der Seite Woche geöffnet, beim passenden Abschnitt aufgeklappt](bilder/handy-hilfe-zur-seite.jpg)
@@ -49,7 +49,7 @@ Gleitzeit-Stand, Urlaub und Regeln genau einstellen: [Erste Schritte](Bedienung-
 - **Widget:** Auf dem Startbildschirm zeigt das Widget **Stempeluhr**, seit wann die Uhr läuft, mit Knöpfen für Kommen und Gehen ([mehr](Bedienung-Zeiten-und-Stempeluhr#widget-android)). Es bucht nie selbst.
 - **Gehen vergessen?** Läuft die Stempeluhr nach dem Ende der Regelarbeitszeit und hat sie vor diesem Ende begonnen, kommt eine Benachrichtigung, auch bei geschlossener App ([mehr](Bedienung-Zeiten-und-Stempeluhr#benachrichtigung-gehen-vergessen-android)).
 - **Oben im Kopf:** Am Handy stehen oben rechts **Suche**, **Synchronisieren** (Wolke: grün = alles synchron, rot = etwas zu tun) und das **Menü**; darin stehen **Hell/Dunkel**, **Zum heutigen Tag** und **Hilfe zu …**.
-- **Zu tun** auf der Übersicht sagt, was fehlt: Sicherung, Attest, neue Version.
+- **Zu tun** auf dem Live-Stand sagt, was fehlt: Sicherung, Attest, neue Version.
 - Seiten, die du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab.
 
 Mehr dazu, in der Reihenfolge der Hilfe: [Erste Schritte](Bedienung-Erste-Schritte), [Zeiten und Stempeluhr](Bedienung-Zeiten-und-Stempeluhr), [Zu tun](Bedienung-Zu-tun), [Urlaub](Bedienung-Urlaub), [Krank](Bedienung-Krank), [Homeoffice-Quote](Bedienung-Homeoffice-Quote), [Exporte](Bedienung-Exporte), [Daten & Sync](Bedienung-Daten-und-Sync), [Einstellungen](Bedienung-Einstellungen).

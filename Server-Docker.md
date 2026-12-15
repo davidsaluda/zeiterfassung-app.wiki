@@ -9,7 +9,7 @@ Jede Person nutzt die App danach im Browser. Windows- und Android-App und die We
 | Was | Hinweis |
 |---|---|
 | Ein Rechner, der durchgehend läuft, zum Beispiel eine NAS | etwa Synology mit **Container Manager** (DSM 7.2 oder neuer) oder Linux mit Docker und Docker Compose |
-| Internet beim ersten Start | Docker lädt das Image `python:3.15-slim`. Danach braucht der Server kein Internet, nur zum Synchronisieren über GitHub und für den Hinweis auf neue Versionen (Abfrage bei GitHub, nur für Admins, abschaltbar). |
+| Internet beim ersten Start | Docker lädt das Image `python:3.15-slim` (festgeschrieben per Digest). Danach braucht der Server kein Internet, nur zum Synchronisieren über GitHub und für den Hinweis auf neue Versionen (Abfrage bei GitHub, nur für Admins, abschaltbar). |
 | Ein Name für die Seite im eigenen Netz | zum Beispiel `zeit.example.org`, als DNS-Eintrag im Router oder in der Hosts-Datei |
 | Ein Zertifikat für diesen Namen | Die Anmeldung geht nur über HTTPS (öffentliches Zertifikat oder eigene Zertifikatsstelle). |
 | `Zeiterfassung-Server-Docker.zip` | aus den [Releases](https://github.com/davidsaluda/zeiterfassung-app/releases/latest) |
@@ -48,6 +48,7 @@ Neben `compose.yaml` gehören zwei Ordner, die du vor dem ersten Start selbst an
 **Anderer Server:** den entpackten Ordner dorthin legen, wo der Server Daten halten soll, zum Beispiel `/srv/zeiterfassung`.
 
 **Rechte:** Der Container läuft nicht als root, sondern als dein Benutzer am Server (Zeile `user` in `compose.yaml`, Nummern `PUID` und `PGID` aus `.env`, siehe [Eigene ID ermitteln](#eigene-id-ermitteln)). Er muss in `data/` und `ablage/` schreiben dürfen, darum gehören beide Ordner diesem Benutzer (nächster Abschnitt). `app/` und `anmeldedienst/` bindet der Container nur lesend ein (`:ro`), er muss sie nur lesen können. Startet der Container nicht und meldet sein Protokoll `Permission denied` unter `/app` oder `/anmeldedienst`, darf dein Benutzer die per Netzlaufwerk kopierten Dateien nicht lesen; dann im Ordner mit `compose.yaml` `sudo chmod -R o+rX app anmeldedienst` und neu erstellen. Die Daten liegen nie in `app/` oder `anmeldedienst/`.
+ Seit 14.12.2026 sind alle Daten nur für deinen Benutzer lesbar (beim ersten Start einmal umgestellt, vorher gesichert). Liest eine Sicherungsaufgabe am Server als anderer Benutzer, gib ihr eigene Rechte oder lass sie als dein Benutzer laufen.
 
 ### Ordner dem Benutzer geben
 
@@ -78,22 +79,22 @@ Die Datei mit einem Texteditor öffnen. Auf einer Synology: in File Station Rech
 |---|---|
 | `HO_HOSTS` | Alle Namen, unter denen die Seite erreichbar ist, mit Komma getrennt, zum Beispiel `zeit.example.org,127.0.0.1:8000,127.0.0.1:8100`. Die Muster `<anna>.example` und `<ben>.example` durch eigene Namen ersetzen. `<server-ip>:<notfall-port-…>` nur behalten, wenn es solche Wege wirklich gibt (zum Beispiel `192.0.2.10:8100`), sonst löschen. Die Einträge mit `127.0.0.1` bleiben (Gesundheitsprüfung, Proxy auf dem Gerät). Ein anderer Name bekommt „Unbekannte Adresse“ (Fehler 421). Bleibt `HO_HOSTS` leer, antwortet die Seite nur unter IP-Adressen und `localhost`. |
 | `ports` `127.0.0.1:8100:8000` | Der Anmeldedienst. Er lauscht nur auf dem Gerät selbst, von außen geht es nur über den Reverse-Proxy. Nur ändern, wenn Port 8100 belegt ist (dann auch das Ziel des Proxys). |
-| `ports` `127.0.0.1:8099:8099` | Interner Port einer Person ohne Anmeldung, nur auf dem Gerät selbst (zum Beispiel für ein Smart-Home-System). Er gibt nur `/health`, `/api/heute` und `/api/version` heraus. Eine Person bekommt ihn nur, wenn ein Admin ihn mit `docker exec -it zeiterfassung python /anmeldedienst/anmeldedienst.py person-anlegen <benutzer> [--anzeige "<Name>"] /ablage/personen/<name> --intern 8099` einträgt. Der Datenordner muss ein absoluter Pfad im Container sein. Ohne weitere Angabe fragt der Befehl das Passwort im Terminal ab, darum `-it`. Mit `--passwort-beim-ersten-login` geht es ohne `-it`: Dann gibt der Befehl einen Einmal-Code aus, mit dem die Person ihr Passwort beim ersten Anmelden festlegt. Die Person wirkt erst nach einem Neustart des Containers (`docker restart zeiterfassung`). Wer sich selbst über „Neu anlegen“ anlegt, hat keinen, dann antwortet unter 8099 nichts. Nicht gebraucht: Zeile löschen. |
-| `PFOERTNER_SICHER=1` | Cookies nur über HTTPS. Auf `1` lassen. |
-| `PFOERTNER_PROXY` | Auskommentiert. Adresse, mit der dein Proxy beim Container ankommt, zum Beispiel `192.0.2.5`. Steht der Proxy auf demselben Gerät (etwa der Reverse-Proxy der Synology): meist das Gateway des Docker-Netzes (*Container Manager → Netzwerk*). Der Proxy muss `X-Forwarded-For` mitschicken. Ohne den Eintrag zählen alle Anfragen über den Proxy als eine Adresse, und Fremde könnten die Anmeldung für alle sperren. Außerdem nennt `/health` dann auch von innen nur Status und Version, und beim Start steht ein Hinweis im Protokoll. |
+| `ports` `127.0.0.1:8099:8099` | Interner Port einer Person ohne Anmeldung, nur auf dem Gerät selbst (zum Beispiel für ein Smart-Home-System). Seit 14.12.2026 nur mit Token: `ANMELDEDIENST_INTERN_TOKEN` in der `.env` setzen, das Smart-Home-System schickt `Authorization: Bearer <Token>`. Ohne Token antwortet der Port mit 401. Er gibt nur `/health`, `/api/heute` und `/api/version` heraus. Eine Person bekommt ihn nur, wenn ein Admin ihn mit `docker exec -it zeiterfassung python /anmeldedienst/anmeldedienst.py person-anlegen <benutzer> [--anzeige "<Name>"] /ablage/personen/<name> --intern 8099` einträgt. Der Datenordner muss ein absoluter Pfad im Container sein. Ohne weitere Angabe fragt der Befehl das Passwort im Terminal ab, darum `-it`. Mit `--passwort-beim-ersten-login` geht es ohne `-it`: Dann gibt der Befehl einen Einmal-Code aus, mit dem die Person ihr Passwort beim ersten Anmelden festlegt. Die Person wirkt erst nach einem Neustart des Containers (`docker restart zeiterfassung`). Wer sich selbst über „Neu anlegen“ anlegt, hat keinen, dann antwortet unter 8099 nichts. Nicht gebraucht: Zeile löschen. |
+| `ANMELDEDIENST_SICHER=1` | Cookies nur über HTTPS. Auf `1` lassen. |
+| `ANMELDEDIENST_PROXY` | Auskommentiert. Adresse, mit der dein Proxy beim Container ankommt, zum Beispiel `192.0.2.5`. Steht der Proxy auf demselben Gerät (etwa der Reverse-Proxy der Synology): meist das Gateway des Docker-Netzes (*Container Manager → Netzwerk*). Der Proxy muss `X-Forwarded-For` mitschicken. Ohne den Eintrag zählen alle Anfragen über den Proxy als eine Adresse, und Fremde könnten die Anmeldung für alle sperren. Außerdem nennt `/health` dann auch von innen nur Status und Version, und beim Start steht ein Hinweis im Protokoll. |
 | `dns` | Auskommentiert. Nur für Verbindungen zu GitHub (Synchronisieren über GitHub, Hinweis auf neue Versionen): Kann der Container `api.github.com` nicht auflösen, die Zeilen `# dns:` und `#   - <dns-ip>` einkommentieren und den eigenen DNS-Server eintragen, zum Beispiel `192.0.2.1`. |
-| `PFOERTNER_PROFILE` | Auskommentiert, freiwillig. Ordner mit Profilen (`*.json`), die jede neue Person zusätzlich bekommt. Dazu auch die auskommentierte Zeile `# - ./profile-vorlage:/profile-vorlage:ro` unter `volumes` einkommentieren und den Ordner `profile-vorlage` neben `compose.yaml` anlegen, sonst findet der Container keine Profile. |
+| `ANMELDEDIENST_PROFILE` | Auskommentiert, freiwillig. Ordner mit Profilen (`*.json`), die jede neue Person zusätzlich bekommt. Dazu auch die auskommentierte Zeile `# - ./profile-vorlage:/profile-vorlage:ro` unter `volumes` einkommentieren und den Ordner `profile-vorlage` neben `compose.yaml` anlegen, sonst findet der Container keine Profile. |
 | `volumes` `./data`, `./ablage` | Hier liegen die Daten. Nicht ändern, solange die Ordner neben `compose.yaml` liegen sollen. |
 | `user` | Der Container läuft als dein Benutzer (`PUID:PGID` aus `.env`), nicht als root. Nicht ändern; die Nummern stehen in `.env`, siehe [Eigene ID ermitteln](#eigene-id-ermitteln). Die Ordner `data` und `ablage` gehören diesem Benutzer, siehe [Ordner dem Benutzer geben](#ordner-dem-benutzer-geben). |
 | `mem_limit`, `pids_limit` | Grenzen gegen Überlast (2 GB, 512 Prozesse), ausgelegt für bis zu 20 Personen. |
 | `logging` | Begrenzt das Docker-Log auf drei Dateien zu je 10 MB, sonst wächst es ohne Grenze. Nicht ändern. Gilt erst nach „Erstellen“ des Containers (Projekt neu erstellen). |
 
-Der Kern der Datei, gekürzt und als Beispiel nach dem Anpassen (die Datei im Zip hat noch Platzhalter, aktive Ports 8100 und 8099 mit `PFOERTNER_INTERN_HOST`, einen `healthcheck`, `logging` und die auskommentierten Zeilen `dns` und `PFOERTNER_PROXY`):
+Der Kern der Datei, gekürzt und als Beispiel nach dem Anpassen (die Datei im Zip hat noch Platzhalter, aktive Ports 8100 und 8099 mit `ANMELDEDIENST_INTERN_HOST`, einen `healthcheck`, `logging` und die auskommentierten Zeilen `dns` und `ANMELDEDIENST_PROXY`):
 
 ```yaml
 services:
   zeiterfassung:
-    image: python:3.15-slim
+    image: python:3.15-slim@sha256:…
     container_name: zeiterfassung
     restart: unless-stopped
     user: "${PUID:?Bitte PUID in .env setzen (id <benutzer>)}:${PGID:?Bitte PGID in .env setzen}"
@@ -101,13 +102,14 @@ services:
       - "127.0.0.1:8100:8000"
     environment:
       - TZ=Europe/Berlin
-      - PFOERTNER_DATEN=/data
-      - PFOERTNER_APP=/app/server.py
-      - PFOERTNER_PERSONEN=/ablage/personen
-      - PFOERTNER_PAPIERKORB=/ablage/papierkorb
-      # - PFOERTNER_PROXY=<proxy-ip>
+      - ANMELDEDIENST_DATEN=/data
+      - ANMELDEDIENST_APP=/app/server.py
+      - ANMELDEDIENST_PERSONEN=/ablage/personen
+      - ANMELDEDIENST_PAPIERKORB=/ablage/papierkorb
+      # - ANMELDEDIENST_PROXY=<proxy-ip>
       - HO_HOSTS=zeit.example.org,127.0.0.1:8000,127.0.0.1:8100
-      - PFOERTNER_SICHER=1
+      - ANMELDEDIENST_SICHER=1
+      - ANMELDEDIENST_INTERN_TOKEN=${ANMELDEDIENST_INTERN_TOKEN:-}
     volumes:
       - ./data:/data
       - ./ablage:/ablage
@@ -125,7 +127,7 @@ services:
     command: python -u /anmeldedienst/anmeldedienst.py
 ```
 
-Die Einstellungen des Anmeldediensts beginnen mit `PFOERTNER_`, die der App mit `HO_`.
+Die Einstellungen des Anmeldediensts beginnen mit `ANMELDEDIENST_`, die der App mit `HO_`. Alte Namen werden nicht mehr gelesen: Wer den Server selbst betreibt, benennt in der `.env` und in der `compose.yaml` alle früheren Namen (mit `PFOERTNER_` am Anfang) in `ANMELDEDIENST_…` um. Ältere Apps melden sich erst nach ihrem Update wieder am Server an.
 
 ### Starten mit Synology Container Manager
 
@@ -134,7 +136,7 @@ Die Einstellungen des Anmeldediensts beginnen mit `PFOERTNER_`, die der App mit 
 3. Pfad: *Einstellen*, dann den Ordner `docker/zeiterfassung` wählen.
 4. Quelle: **„Vorhandene docker-compose.yml verwenden“**, dann *Weiter*.
 5. Das Webportal nicht einrichten (die Seite kommt über den Reverse-Proxy), *Weiter*, dann *Fertig*.
-6. Container Manager lädt `python:3.15-slim` und startet das Projekt. Unter *Container* ist `zeiterfassung` nach etwa einer Minute gesund („Healthy“).
+6. Container Manager lädt `python:3.15-slim` (festgeschrieben per Digest) und startet das Projekt. Unter *Container* ist `zeiterfassung` nach etwa einer Minute gesund („Healthy“).
 7. Fehler zeigt *Projekt → zeiterfassung → Protokoll*.
 
 ### Starten mit Docker Compose
@@ -164,14 +166,14 @@ Die Anmeldung sendet Cookies nur über HTTPS. Deshalb gehört ein Reverse-Proxy 
 Für alle Proxys gilt:
 
 - Der Kopf `Host` bleibt unverändert, sonst kommt „Unbekannte Adresse“.
-- `PFOERTNER_PROXY` auf die Adresse des Proxys setzen, auch wenn er auf demselben Gerät steht.
+- `ANMELDEDIENST_PROXY` auf die Adresse des Proxys setzen, auch wenn er auf demselben Gerät steht.
 - Die Seite nur im eigenen Netz oder über VPN anbieten, wenn es geht. Den Port nicht ins Internet freigeben, wenn du ihn nicht brauchst.
 
 Danach `https://zeit.example.org` im Browser öffnen: Die Anmeldeseite muss erscheinen.
 
 ### Was `/health` zeigt
 
-Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die letzte Nachtsicherung ist und wie viel Platz frei ist, sehen nur angemeldete Admins und Abfragen aus dem Container selbst. Für Abfragen aus dem Container klappt das nur, wenn `PFOERTNER_PROXY` eingetragen ist; ohne den Eintrag bekommen sie die kurze Antwort (angemeldete Admins sehen immer alles), und beim Start steht ein Hinweis im Protokoll. Der Healthcheck von Docker braucht nur den Status, ihm reicht die kurze Antwort.
+Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die letzte Nachtsicherung ist und wie viel Platz frei ist, sehen nur angemeldete Admins und Abfragen aus dem Container selbst. Für Abfragen aus dem Container klappt das nur, wenn `ANMELDEDIENST_PROXY` eingetragen ist; ohne den Eintrag bekommen sie die kurze Antwort (angemeldete Admins sehen immer alles), und beim Start steht ein Hinweis im Protokoll. Der Healthcheck von Docker braucht nur den Status, ihm reicht die kurze Antwort.
 
 ## Einrichten
 
@@ -181,7 +183,7 @@ Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die le
 2. **Benutzername oder E-Mail** eintragen: 3 bis 80 Zeichen, nur a bis z, 0 bis 9, Punkt, Unterstrich, Bindestrich, oder eine E-Mail-Adresse. Ohne eingerichteten E-Mail-Versand verschickt der Server keine E-Mails.
 3. **Anzeigename (freiwillig)** eintragen. Er steht in der App bei „Abmelden“ und in der Verwaltung.
 4. **E-Mail-Adresse (freiwillig, zum Anmelden)** eintragen, wenn du dich auch mit ihr anmelden willst.
-5. **Passwort (mindestens 8 Zeichen)** und **Passwort wiederholen** eintragen.
+5. **Passwort** und **Passwort wiederholen** eintragen. Unter dem Feld steht, was das Passwort braucht (ab Werk mindestens 12 Zeichen mit Groß- und Kleinbuchstaben, Zahl und Sonderzeichen; siehe [Passwort-Regeln](Server-Docker-Admin#passwort-regeln)).
 
    ![Anmeldeseite: Person anlegen mit Benutzername, Anzeigename, E-Mail-Adresse und Passwort](bilder/nas-neu-anlegen.jpg)
 
@@ -268,7 +270,7 @@ Am iPhone die Adresse mit `/mobil/` am Ende zum Home-Bildschirm hinzufügen ([Se
 **Ganzen Server wiederherstellen:**
 
 1. Zip entpacken wie unter [Installieren](#installieren).
-2. `data/` und `ablage/` aus der Sicherung zurückkopieren, dazu die eigene `compose.yaml` aus der Sicherung. Das frisch entpackte Zip enthält nur die Vorlage mit Platzhaltern (`HO_HOSTS`, `PFOERTNER_PROXY`, `dns`), mit ihr kommt „Unbekannte Adresse“ (Fehler 421).
+2. `data/` und `ablage/` aus der Sicherung zurückkopieren, dazu die eigene `compose.yaml` aus der Sicherung. Das frisch entpackte Zip enthält nur die Vorlage mit Platzhaltern (`HO_HOSTS`, `ANMELDEDIENST_PROXY`, `dns`), mit ihr kommt „Unbekannte Adresse“ (Fehler 421).
 3. Projekt starten.
 
 Die Sync-Dateien auf dem Server sind mit dem Sync-Passwort verschlüsselt. Ohne das Passwort sind sie nicht lesbar. Synchronisieren ist keine Sicherung: Windows- und Android-Geräte sichern zusätzlich selbst ([Synchronisieren: keine Sicherung](Synchronisieren#synchronisieren-ersetzt-keine-sicherung)).
@@ -313,7 +315,7 @@ Fassungen bis 20261129.0537 liefen als root, ihre Dateien in `data/` und `ablage
 2. **`HO_HOSTS`** enthält den Namen der Seite. Sonst kommt „Unbekannte Adresse“ (Fehler 421).
 3. **Interner Port:** Er gibt nur `/health`, `/api/heute` und `/api/version` heraus. Alles andere bekommt 404, auch Exporte.
 4. **„Neu anlegen“ sperren**, wenn alle Personen angelegt sind (siehe [Weitere Personen](#weitere-personen)).
-5. **`PFOERTNER_PROXY`** ist gesetzt, wenn ein Proxy davor steht.
+5. **`ANMELDEDIENST_PROXY`** ist gesetzt, wenn ein Proxy davor steht.
 
 ## Fragen und Fehler
 

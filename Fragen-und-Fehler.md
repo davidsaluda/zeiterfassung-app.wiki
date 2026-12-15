@@ -18,7 +18,7 @@ Es lässt sich nicht zurückholen, von niemandem. Auf Android und in der Web-App
 ![Synchronisieren: neues Sync-Passwort setzen](bilder/fragen-sync-passwort.jpg)
 
 **Eine Seite oder ein Knopf fehlt.**
-Das Modul ist abgeschaltet. Schalte es unter **Einstellungen → Module und Profile** wieder ein. Deine Einträge sind nicht weg. Fehlt eine Karte auf der Übersicht, ist sie unter **Einstellungen → Aussehen** ausgeblendet ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
+Das Modul ist abgeschaltet. Schalte es unter **Einstellungen → Module und Profile** wieder ein. Deine Einträge sind nicht weg. Fehlt eine Karte auf dem Live-Stand, ist sie unter **Einstellungen → Aussehen** ausgeblendet ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
 
 ![Einstellungen, Module und Profile mit den Schaltern der Module](bilder/fragen-modul-aus.jpg)
 

@@ -6,10 +6,10 @@ Die App ist für dich allein gemacht. Sie zeigt keine Werbung, misst nichts und 
 
 Die App spricht nur in diesen Fällen mit dem Internet oder anderen Geräten. Nur die Update-Prüfung (mit dem Selbst-Update der Windows- und der Android-App) ist ab Werk an, du kannst sie abschalten. Alle anderen richtest du selbst ein:
 
-![Hilfe: Liste der Verbindungen](bilder/datenschutz-hilfe-verbindungen.jpg)
+![Hilfe: die ersten Punkte der Liste der Verbindungen](bilder/datenschutz-hilfe-verbindungen.jpg)
 
 - **Update-Prüfung** (Windows, Android, Server (Docker) nur für Admins): Die App fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut), mit „Updates automatisch installieren“ täglich, nach der Nummer der neuesten Version. Die Windows- und die Android-App laden eine neuere Version dann selbst. Siehe [Update-Prüfung](#update-prüfung).
-- **Synchronisieren über GitHub:** Die App spricht nur mit `api.github.com` und deinem eigenen Repo. Dorthin gehen nur verschlüsselte Sync-Dateien. GitHub sieht deine Zeiten nicht, wohl aber, wann ein Gerät synchronisiert. Das Token bleibt auf deinem Gerät. Siehe [Synchronisieren über GitHub](GitHub-Synchronisieren).
+- **Synchronisieren über GitHub:** Die App spricht nur mit `api.github.com` und deinem eigenen Repo. Dorthin gehen nur verschlüsselte Sync-Dateien. GitHub sieht deine Zeiten nicht, wohl aber, wann ein Gerät synchronisiert. Das Token bleibt auf deinen Geräten; beim Koppeln geht es nur verschlüsselt im Koppel-Paket an dein anderes Gerät. Siehe [Synchronisieren über GitHub](GitHub-Synchronisieren).
 - **Synchronisieren mit deinem eigenen Server:** nur mit der Adresse, die du einträgst. Bei einem Server mit Anmeldung holt die App mit Benutzername oder E-Mail-Adresse und Passwort einmal einen Schlüssel für dieses Gerät. Das Passwort speichert sie nicht. Siehe [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren).
 - **Mails vom Server mit Anmeldung**, nur wenn der Admin deines Servers einen eigenen Mail-Server (SMTP) einträgt: Dein Server schickt dir dann eine Mail, um deine Adresse zu bestätigen oder dein Passwort zurückzusetzen, nur verschlüsselt und nur über den Mail-Server, den der Admin eingetragen hat. Die Adresse wird nur dafür und zum Anmelden gespeichert. Die Apps selbst verschicken nie Mails.
 - **Ein Gerät als Speicherort** (Windows, Android), nur wenn du es einschaltest: Andere Geräte im selben Netz erreichen dann auf Port 8793 nur die verschlüsselten Sync-Dateien, nicht die App. Auch zum Lesen braucht ein Gerät den Nachweis, dass es das Sync-Passwort kennt; ohne ihn bekommt es keine Datei, nur die Liste mit Namen und Prüfsummen. Die Freigabe öffnet sich von selbst nur in einem Netz, das du einmal bestätigt hast („Ist das dein Heimnetz?“). Für die Rückfrage merkt sich die App die Adresse und unter Windows die Kennung des Routers, nur auf diesem Gerät. Ältere Windows- und Android-Apps können hier nichts mehr lesen; bring alle Geräte zuerst auf die neue Version. Siehe [Speicherort im eigenen Netz](Synchronisieren#speicherort-im-eigenen-netz).
@@ -28,7 +28,7 @@ In jeder Sync-Datei stehen, verschlüsselt wie deine Einträge, auch der Name di
 
   ![Am Handy: Karte „Neue Version“ mit dem Schalter für die Update-Prüfung alle 30 Tage](bilder/datenschutz-update-pruefung.jpg)
 
-- Die Web-App fragt nicht bei GitHub. Sie holt ihre Programmdateien beim ersten Start und bei einer neuen Version von der Adresse, die sie ausliefert; auch **Jetzt auf Update prüfen** fragt nur dort. Deren Betreiber sieht dabei deine IP-Adresse, aber keine Eingaben.
+- Die Web-App ohne Server spricht nur mit dem Server, der sie ausliefert, und, wenn du es einrichtest, mit GitHub ([Synchronisieren über GitHub](GitHub-Synchronisieren)). Nach neuen Versionen fragt sie nicht bei GitHub. Sie holt ihre Programmdateien beim ersten Start und bei einer neuen Version von der Adresse, die sie ausliefert; auch **Jetzt auf Update prüfen** fragt nur dort. Deren Betreiber sieht dabei deine IP-Adresse, aber keine Eingaben.
 
 ## Web-App auf GitHub Pages
 
@@ -77,7 +77,7 @@ Das öffentliche Repo der App enthält nie Zeiten oder Namen. GitHub zählt dort
 ## Fremde Bausteine in der App
 
 - Die Android-App liest den QR-Code beim Koppeln mit einem eingebauten Baustein (ZXing). Sie baut keine Verbindung auf.
-- Die Web-App verschlüsselt mit einem eingebauten Baustein (pycryptodome), weil ihr Python im Browser keine eigene mitbringt. Sie rechnet nur und baut keine Verbindung auf. Windows-, Android- und Server-Fassung nutzen dafür OpenSSL.
+- Die Web-App verschlüsselt mit einem eingebauten Baustein (pycryptodome), weil ihr Python im Browser keine eigene mitbringt. Sie rechnet nur und baut keine Verbindung auf. Die Windows-App, die Android-App und der Server (Docker) nutzen dafür OpenSSL.
 - Der Python-Kern der Web-App ist ein eigener Bau von Pyodide mit einer neueren Datenbank (SQLite 3.55.0). Er baut keine Verbindung auf und lädt nichts nach.
 
 ![Hilfe: Bausteine und Lizenzen von ZXing bis pycryptodome](bilder/datenschutz-lizenzen.jpg)
@@ -93,5 +93,8 @@ Das öffentliche Repo der App enthält nie Zeiten oder Namen. GitHub zählt dort
 ## Server: nur mit Anmeldung oder im eigenen Netz
 
 Ohne Anmeldedienst fragt der Server nach keinem Passwort. Wer ihn im Netz erreicht, sieht die Daten. Betreibe einen Server nur in einem privaten Netz oder hinter einem geschützten Zugang. Mehr dazu: [Server (Docker)](Server-Docker).
+
+- Für die Liste deiner Anmeldungen merkt sich der Anmeldedienst je Anmeldung nur grob die Art (zum Beispiel „Browser · Chrome · Windows“ oder „Android-App“), bei Apps dazu den Gerätenamen, seit wann sie besteht und wann sie zuletzt aktiv war, nie die IP-Adresse oder den ganzen Browser-Kennsatz. Das bleibt nur so lange, wie die Anmeldung gilt; eine Sicherung des Servers enthält es, solange sie aufbewahrt wird. Unter **Einstellungen → Geräte und Anmeldung**, Karte „Angemeldete Geräte“, siehst du alle und meldest einzeln oder überall sonst ab.
+- Gegen Raten und Missbrauch zählt der Anmeldedienst je Adresse falsche Passwörter und Links, Anfragen bei „Passwort vergessen“ und neue Konten (bei IPv6 nur den Netzanteil, den eingegebenen Namen nur als Prüfsumme). Nach einer Anmeldung merkt er sich 30 Tage lang, von welcher Adresse du dich angemeldet hast. Das liegt nur im Arbeitsspeicher; ein Neustart des Servers löscht es. Nur eine laufende Sperre (höchstens eine Stunde) steht auch in einer Datei auf dem Server, damit sie einen Neustart übersteht.
 
 ![Anmeldekarte des Servers mit Anmeldedienst](bilder/datenschutz-server-anmeldung.jpg)

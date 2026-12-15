@@ -10,12 +10,12 @@ Alles liegt in deiner eigenen Datenbank auf deinem Gerät. Es gibt kein Benutzer
 
 ## Erster Start
 
-Beim ersten Start steht in der **Übersicht** die Karte **Erster Start**. Sie fragt zuerst: „Nutzt du die App schon auf einem anderen Gerät?“
+Beim ersten Start steht im **Live-Stand** die Karte **Erster Start**. Sie fragt zuerst: „Nutzt du die App schon auf einem anderen Gerät?“
 
 - **Ja, Daten holen:** Du holst deine Daten per [Synchronisieren](Synchronisieren) oder aus einer Sicherung, Regeln inklusive.
 - **Nein, neu beginnen:** Es geht mit der Einrichtung weiter.
 
-Bis „Erster Start“ erledigt ist, bleibt die Übersicht ruhig: Sie zeigt nur die Einrichtung, das Demo-Angebot und die Karte **Heute**, ohne Zahl am Symbol. Salden, Quote-Karten und „Zu tun“ kommen danach.
+Bis „Erster Start“ erledigt ist, bleibt der Live-Stand ruhig: Er zeigt nur die Einrichtung, das Demo-Angebot und die Karte **Heute**, ohne Zahl am Symbol. Salden, Quote-Karten und „Zu tun“ kommen danach.
 
 Am Handy und am Rechner:
 
@@ -57,7 +57,7 @@ Nach **Fertig** fragt die App im Blatt „Kurzer Rundgang?“, ob sie dir zeigt,
 
 ![Hilfe, Gruppe „Erste Schritte“ mit dem Knopf „Rundgang starten“](bilder/hilfe-rundgang-starten.jpg) ![Rundgang, Seite 1 von 5, mit Weiter](bilder/rundgang.jpg)
 
-Die App startet ab jetzt immer mit der **Übersicht**. Alles aus der Einrichtung änderst du später unter **Einstellungen** (siehe [Einstellungen](Bedienung-Einstellungen)):
+Die App startet ab jetzt immer mit dem **Live-Stand**. Alles aus der Einrichtung änderst du später unter **Einstellungen** (siehe [Einstellungen](Bedienung-Einstellungen)):
 
 - **Arbeitszeit und Regeln:** Bundesland, Wochenstunden, Arbeitstage, Pausenregel, Homeoffice, Feiertage, Teilzeit und andere Abschnitte.
 - **Person und Startwerte:** Kopf des Monatsnachweises (Name, Arbeitgeber, Personalnummer, Ort), Startwerte und der Stand von Gleitzeit-Konto und Freizeitkonto mit Datum.
@@ -106,7 +106,7 @@ Die App hat acht Bereiche, manche mit Reitern oben:
 
 | Bereich | Reiter |
 |---|---|
-| **Übersicht** | – |
+| **Live-Stand** | – |
 | **Zeit** | Tag, Woche, Monat, Suche |
 | **Homeoffice** | Spielraum, Jahr (ohne Homeoffice heißt der Bereich „Jahr“) |
 | **Abwesenheit** | Urlaub, Krank, Sondertage |
@@ -115,9 +115,9 @@ Die App hat acht Bereiche, manche mit Reitern oben:
 | **Einstellungen** | Arbeitszeit und Regeln, Person und Startwerte, Aussehen, Module und Profile, Geräte und Anmeldung, Über die App |
 | **Hilfe** | – |
 
-- **Am Handy** stehen unten Übersicht, Zeit, die Stempel-Taste (mittig in der Leiste), Homeoffice und Abwesenheit. Den Rest öffnest du über das **Menü** oben.
+- **Am Handy** stehen unten Live-Stand, Zeit, die Stempel-Taste (mittig in der Leiste), Homeoffice und Abwesenheit. Den Rest öffnest du über das **Menü** oben.
 
-  ![Geöffnetes Menü am Handy: Monatsnachweis, Sicherung, Synchronisieren, Auswertung, Einstellungen, Helle Darstellung, Zum heutigen Tag und Hilfe zu Übersicht](bilder/aufbau-handy-menue.jpg)
+  ![Geöffnetes Menü am Handy: Monatsnachweis, Sicherung, Synchronisieren, Auswertung, Einstellungen, Helle Darstellung, Zum heutigen Tag und Hilfe zu Live-Stand](bilder/aufbau-handy-menue.jpg)
 - **Am Rechner** stehen alle Bereiche in der Seitenleiste links.
 - Ein abgeschaltetes Modul fehlt als Reiter ganz. Der Spielraum fehlt, wenn du keine Homeoffice-Grenze hast.
 
@@ -139,9 +139,11 @@ Im Bereich **Zeit** blätterst du mit ‹ und ›, mit den Pfeiltasten oder am H
 
   ![Hilfe, über das Menü geöffnet, mit dem Knopf „Zurück zu Woche“](bilder/hilfe-zurueck.jpg)
 
-## Die Übersicht
+## Der Live-Stand
 
-Die **Übersicht** ist die Startseite. Oben steht die Karte **Heute** mit dem Datum und den Knöpfen zum Stempeln. Läuft die Uhr, steht dort „Homeoffice seit 07:30 Uhr“ und darunter „Läuft seit 05:12 Std.“, die Zeit zählt mit. Der Knopf nennt dann die Uhrzeit von jetzt, zum Beispiel **Gehen (14:32)**, und geht im Minutentakt mit. Daneben stehen **Pause** (bucht sofort, siehe [Pause machen](Bedienung-Zeiten-und-Stempeluhr#pause-machen)) und **Beginn korrigieren** (siehe [Beginn korrigieren](Bedienung-Zeiten-und-Stempeluhr#beginn-korrigieren)). Ein Hinweis nennt, wann die Pflichtpause abgeht (siehe [Pausen auf einen Blick](Bedienung-Zeiten-und-Stempeluhr#pausen-auf-einen-blick)). **Heute eintragen** steht immer dabei; ist das Modul Stempeluhr aus, ist es der Hauptknopf. Hat der Tag eine Art (zum Beispiel Urlaub), steht dort „Heute abwesend“, denn die Art steht schon groß in der Kachel **Heute**. Ist diese Kachel ausgeblendet, steht die Art in der Karte.
+Der **Live-Stand** ist die Startseite. Oben steht die Karte **Heute** mit dem Datum und den Knöpfen zum Stempeln. Läuft die Uhr seit heute, steht neben dem Titel ein kleiner Punkt „läuft mit“: Die Zahlen der Seite zählen dann mit der Uhr mit, ebenso auf den Seiten Woche, Monat und Jahr. Dazu steht dort „Homeoffice seit 07:30 Uhr“ und darunter „Läuft seit 05:12 Std.“, die Zeit zählt mit. Der Knopf nennt dann die Uhrzeit von jetzt, zum Beispiel **Gehen (14:32)**, und geht im Minutentakt mit. Daneben stehen **Pause** (bucht sofort, siehe [Pause machen](Bedienung-Zeiten-und-Stempeluhr#pause-machen)) und **Beginn korrigieren** (siehe [Beginn korrigieren](Bedienung-Zeiten-und-Stempeluhr#beginn-korrigieren)). Ein Hinweis nennt, wann die Pflichtpause abgeht (siehe [Pausen auf einen Blick](Bedienung-Zeiten-und-Stempeluhr#pausen-auf-einen-blick)). **Heute eintragen** steht immer dabei; ist das Modul Stempeluhr aus, ist es der Hauptknopf. Hat der Tag eine Art (zum Beispiel Urlaub), steht dort „Heute abwesend“, denn die Art steht schon groß in der Kachel **Heute**. Ist diese Kachel ausgeblendet, steht die Art in der Karte.
+
+![Titel „Live-Stand“ mit grünem Punkt „läuft mit“](bilder/live-punkt-laeuft.jpg)
 
 ![Karte „Heute“ bei laufender Uhr: Knopf „Gehen“ mit der Uhrzeit von jetzt](bilder/heute-gehen-uhrzeit.jpg)
 
@@ -159,7 +161,7 @@ Ganz unten in der App steht die Fußzeile in zwei Zeilen: „Version …“ und 
 
 ## Kacheln anpassen
 
-Welche Kacheln die Übersicht zeigt und in welcher Folge, legst du selbst fest:
+Welche Kacheln der Live-Stand zeigt und in welcher Folge, legst du selbst fest:
 
 **Einstellungen → Aussehen**, Karte **Kacheln anpassen**
 
@@ -170,15 +172,15 @@ Welche Kacheln die Übersicht zeigt und in welcher Folge, legst du selbst fest:
 3. Mit dem Schalter am Ende der Zeile blendest du eine Karte aus oder wieder ein.
 4. **Standard** stellt die Reihenfolge und alle Karten wie ab Werk her. Deine gespeicherte Anordnung bleibt, bis du **Standard** wählst.
 
-Schneller kommst du mit dem Knopf **Kacheln anpassen** (ein unauffälliger Knopf mit Regler-Symbol, mittig unter den Kacheln) hin: Er führt direkt zu **Einstellungen → Aussehen → Kacheln anpassen**. Die Zahl am Symbol der Übersicht erscheint nur, wenn die Karte „Zu tun“ eingeblendet ist. Die Anordnung gilt nur auf diesem Gerät. Die Karte **Heute** mit der Stempeluhr steht immer über den Karten, die du anordnest. Nur auf der leeren App beim ersten Start stehen die Karten „Erster Start“ und „Erst einmal ausprobieren?“ noch darüber. Blendest du „Zu tun“ aus, ist es ganz aus: keine Einträge auf der Übersicht, auch keine roten, und keine Zahl am Symbol. Ob Monat oder Jahr über der Grenze liegen, zeigen die [Quote-Ampeln](Bedienung-Homeoffice-Quote#quote-ampel) in den beiden Quote-Karten. Die frühere Warnkarte „Jahres-Prognose über … %“ gibt es nicht mehr (entfernt am 29.11.2026). Deine Wahl aus älteren Versionen bleibt gültig: Ampel und Ring eines Zeitraums sind jetzt eine Karte. Sie ist nur ausgeblendet, wenn du früher jeden ihrer Teile ausgeblendet hattest. Am Rechner stehen ab Werk die Kacheln Heute, Diese Woche und Gleitzeit in einer Reihe. Das Band der laufenden Stempeluhr fehlt auf der Übersicht, dort zeigt die Karte **Heute** die laufende Zeit.
+Schneller kommst du mit dem Knopf **Kacheln anpassen** (ein unauffälliger Knopf mit Regler-Symbol, mittig unter den Kacheln) hin: Er führt direkt zu **Einstellungen → Aussehen → Kacheln anpassen**. Die Zahl am Symbol des Live-Stands erscheint nur, wenn die Karte „Zu tun“ eingeblendet ist. Die Anordnung gilt nur auf diesem Gerät. Die Karte **Heute** mit der Stempeluhr steht immer über den Karten, die du anordnest. Nur auf der leeren App beim ersten Start stehen die Karten „Erster Start“ und „Erst einmal ausprobieren?“ noch darüber. Blendest du „Zu tun“ aus, ist es ganz aus: keine Einträge auf dem Live-Stand, auch keine roten, und keine Zahl am Symbol. Ob Monat oder Jahr über der Grenze liegen, zeigen die [Quote-Ampeln](Bedienung-Homeoffice-Quote#quote-ampel) in den beiden Quote-Karten. Die frühere Warnkarte „Jahres-Prognose über … %“ gibt es nicht mehr (entfernt am 29.11.2026). Deine Wahl aus älteren Versionen bleibt gültig: Ampel und Ring eines Zeitraums sind jetzt eine Karte. Sie ist nur ausgeblendet, wenn du früher jeden ihrer Teile ausgeblendet hattest. Am Rechner stehen ab Werk die Kacheln Heute, Diese Woche und Gleitzeit in einer Reihe. Das Band der laufenden Stempeluhr fehlt auf dem Live-Stand, dort zeigt die Karte **Heute** die laufende Zeit.
 
-![Übersicht mit Krank direkt unter der Karte Heute, Gleitzeit und Zu tun ausgeblendet](bilder/uebersicht-angeordnet.jpg)
+![Live-Stand mit Krank direkt unter der Karte Heute, Gleitzeit und Zu tun ausgeblendet](bilder/uebersicht-angeordnet.jpg)
 
 ## Mit Beispieldaten ausprobieren (Demo)
 
-Auf der leeren Übersicht steht die Karte „Erst einmal ausprobieren?“ mit **Mit Beispieldaten ausprobieren** und **Eigene Regeln einrichten**. Sie erscheint, sobald du die Einrichtung „Erster Start“ abgeschlossen, übersprungen oder eine Vorlage gewählt hast, und nur, solange die App leer ist und nicht synchronisiert. Dasselbe gilt für die Karte **Demo-Modus** unter **Einstellungen**.
+Auf dem leeren Live-Stand steht die Karte „Erst einmal ausprobieren?“ mit **Mit Beispieldaten ausprobieren** und **Eigene Regeln einrichten**. Sie erscheint, sobald du die Einrichtung „Erster Start“ abgeschlossen, übersprungen oder eine Vorlage gewählt hast, und nur, solange die App leer ist und nicht synchronisiert. Dasselbe gilt für die Karte **Demo-Modus** unter **Einstellungen**.
 
-![Übersicht der leeren App mit der Karte „Erst einmal ausprobieren?“](bilder/demo-angebot.jpg)
+![Live-Stand der leeren App mit der Karte „Erst einmal ausprobieren?“](bilder/demo-angebot.jpg)
 
 - Die Demo nutzt eine eigene, getrennte Datenbank. Deine echten Daten bleiben unberührt.
 - Ihre Beispieltage sind zufällig und passen zu deinen Regeln: kein Homeoffice, wenn dein Profil keins hat, nur deine Arbeitstage, nichts aus abgeschalteten Modulen.
@@ -231,11 +233,13 @@ Am Handy blätterst du in Tag, Woche und Monat auch durch **Wischen** nach links
 - **Enter** oder die **Leertaste** öffnet den gewählten Tag. **Enter** springt im Tag zum nächsten Feld, im letzten Feld speichert es. **Strg+Enter** (Mac: **⌘+Enter**) speichert aus jedem Feld.
 - Im Bereich Zeit blättern die **Pfeiltasten** links und rechts, **T** springt zu heute, **N** trägt heute ein (fragt vorher, wenn du in der Spalte etwas geändert hast).
 - **K**, **G** und **P** öffnen die Stempeluhr für Kommen, Gehen und Pause (nach einer Pause: Weiter). Gebucht wird erst mit **Enter** im Blatt. **?** zeigt alle Kürzel. K, G, P und ? schaltest du unter **Einstellungen → Aussehen**, Karte **Tastenkürzel**, ab. Das gilt nur für dieses Gerät.
+
+  ![Blatt „Tastenkürzel“ mit Kommen K, Gehen G, Pause oder Weiter P, Heute eintragen N, Zu heute springen T, Blatt schließen Esc, Rückgängig Strg+Z und Diese Liste ?](bilder/tastatur-kuerzel-liste.jpg)
 - **Esc** schließt ein geöffnetes Blatt. Danach steht der Fokus wieder auf dem Knopf, der es geöffnet hat. Solange ein Blatt offen ist, bleibt **Tab** im Blatt.
 - Der erste Druck auf **Tab** zeigt oben links **Zum Inhalt springen**. Damit überspringst du das Menü.
 
   ![Knopf „Zum Inhalt springen“ oben links nach dem ersten Tab](bilder/tastatur-zum-inhalt.jpg)
-- Die laufende Stempeluhr (das Band oben, auf allen Seiten außer der Übersicht) erreichst du mit **Tab** und öffnest sie mit **Enter**.
+- Die laufende Stempeluhr (das Band oben, auf allen Seiten außer dem Live-Stand) erreichst du mit **Tab** und öffnest sie mit **Enter**.
 - **Strg+Z** (Mac: **⌘+Z**) macht den letzten Schritt rückgängig (siehe [Rückgängig](#rückgängig)).
 - Das Menü am Handy hat einen Knopf **Schließen**.
 

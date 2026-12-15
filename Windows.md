@@ -17,7 +17,7 @@ Du brauchst Windows 10 oder 11 mit 64 Bit. Geprüft ist die App unter Windows 11
 
 ## Einrichten
 
-Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
+Beim ersten Start zeigt der Live-Stand die Karte „Erster Start“.
 
 1. „Nutzt du die App schon auf einem anderen Gerät?“: **Nein, neu beginnen**. Hast du die App schon woanders, wähle **Ja, Daten holen**. Dann holst du alles per Synchronisieren, Regeln inklusive (siehe [Synchronisieren](#synchronisieren)).
 
@@ -35,20 +35,20 @@ Beim ersten Start zeigt die Übersicht die Karte „Erster Start“.
 
 Mit **Weiter** und **Zurück** wechselst du die Schritte. **Überspringen** beendet die Einrichtung, dann gelten die Regeln der Vorlage. Alles lässt sich danach unter **Einstellungen** ändern.
 
-Erst ausprobieren? Auf der leeren Übersicht **Mit Beispieldaten ausprobieren**. Die Demo nutzt eine eigene Datenbank mit zufälligen Tagen, passend zu deinen Regeln. **Demo beenden** führt zurück, deine Daten bleiben unberührt.
+Erst ausprobieren? Auf dem leeren Live-Stand **Mit Beispieldaten ausprobieren**. Die Demo nutzt eine eigene Datenbank mit zufälligen Tagen, passend zu deinen Regeln. **Demo beenden** führt zurück, deine Daten bleiben unberührt.
 
 Gleitzeit-Stand, Urlaub und Regeln genau einstellen: [Erste Schritte](Bedienung-Erste-Schritte).
 
 ## Bedienen
 
-- Die App startet mit der **Übersicht**. Welche Karten sie zeigt, legst du unter **Einstellungen → Aussehen** fest ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
-- **Stempeluhr** auf der Übersicht: Kommen und Gehen, die Pause im Blatt der Stempeluhr. Oder Tage im **Monat** von Hand eintragen.
+- Die App startet mit dem **Live-Stand**. Welche Karten sie zeigt, legst du unter **Einstellungen → Aussehen** fest ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
+- **Stempeluhr** auf dem Live-Stand: Kommen und Gehen, die Pause im Blatt der Stempeluhr. Oder Tage im **Monat** von Hand eintragen.
 - **Hilfe:** **Hilfe** in der Seitenleiste öffnet die Hilfe zu dieser Seite beim passenden Abschnitt; oben in der Hilfe sucht ein Suchfeld über alles.
 
   ![Die Seitenleiste mit dem Eintrag Hilfe](bilder/symbolleiste-hilfe.jpg)
 
 - **Oben im Kopf** stehen rechts **Suche**, **Synchronisieren** (wenn eingerichtet; Wolke: grün = alles synchron, rot = etwas zu tun), **Hell/Dunkel** und **Heute** (öffnet den heutigen Tag). Sie stehen auf jeder Seite an denselben Plätzen.
-- **Zu tun** auf der Übersicht sagt, was fehlt: Sicherung, Attest, neue Version.
+- **Zu tun** auf dem Live-Stand sagt, was fehlt: Sicherung, Attest, neue Version.
 - Seiten, die du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab.
 
 Mehr dazu, in der Reihenfolge der Hilfe: [Erste Schritte](Bedienung-Erste-Schritte), [Zeiten und Stempeluhr](Bedienung-Zeiten-und-Stempeluhr), [Zu tun](Bedienung-Zu-tun), [Urlaub](Bedienung-Urlaub), [Krank](Bedienung-Krank), [Homeoffice-Quote](Bedienung-Homeoffice-Quote), [Exporte](Bedienung-Exporte), [Daten & Sync](Bedienung-Daten-und-Sync), [Einstellungen](Bedienung-Einstellungen).
@@ -120,7 +120,7 @@ Synchronisierst du, bring alle Geräte auf dieselbe Version.
 
 Deine Daten bleiben dabei erhalten.
 
-**Welcher Browser zeigt das Fenster?** Normalerweise keiner: Die App öffnet ihr eigenes Fenster und fragt nichts. Nur wenn das eigene Fenster nicht geht, zeigt sie sich in einem installierten Browser. Hast du dann noch keinen gewählt und gibt es mindestens zwei, fragt sie auf der Übersicht „Welchen Browser bevorzugst du?“ (Microsoft Edge, Google Chrome, Firefox oder Standardbrowser als Tab). Ändern kannst du das unter **Einstellungen → Aussehen**, Karte **Browser für das Fenster der App** (nur ohne eigenes Fenster). Die Wahl gilt ab dem nächsten Start.
+**Welcher Browser zeigt das Fenster?** Normalerweise keiner: Die App öffnet ihr eigenes Fenster und fragt nichts. Nur wenn das eigene Fenster nicht geht, zeigt sie sich in einem installierten Browser. Hast du dann noch keinen gewählt und gibt es mindestens zwei, fragt sie auf dem Live-Stand „Welchen Browser bevorzugst du?“ (Microsoft Edge, Google Chrome, Firefox oder Standardbrowser als Tab). Ändern kannst du das unter **Einstellungen → Aussehen**, Karte **Browser für das Fenster der App** (nur ohne eigenes Fenster). Die Wahl gilt ab dem nächsten Start.
 
 ![Karte „Welchen Browser bevorzugst du?“ in der Windows-App](bilder/browser-wahl.jpg)
 

@@ -47,19 +47,22 @@ Sie brauchen keine eigene App.
 
 3. In Safari über *Teilen* **Zum Home-Bildschirm** wählen und die App immer von dort starten.
 4. In der Web-App unter **Daten → Sicherung**, Karte „Sichern“, Abschnitt „Passwort der Sicherung“, dasselbe Passwort wie auf den anderen Geräten festlegen (**Passwort festlegen**). Unter **Daten → Synchronisieren** gibt es dafür kein eigenes Feld.
-5. Fertig. Die Web-App synchronisiert von selbst mit dem Server: beim Öffnen (erst wenn die Übersicht steht, ohne Netz gar nicht), beim Zurückkehren in die App (höchstens einmal je Minute), alle 15 Minuten und mit **Jetzt synchronisieren**. Antwortet der Server nicht, bricht die App nach 15 Sekunden ab. Ohne Verbindung arbeitest du weiter, das Synchronisieren holt es später nach. Wie lange eine Änderung bis zum anderen Gerät braucht: [Wann synchronisiert wird](Synchronisieren#wann-synchronisiert-wird).
+5. Fertig. Die Web-App synchronisiert von selbst mit dem Server: beim Öffnen (erst wenn der Live-Stand steht, ohne Netz gar nicht), beim Zurückkehren in die App (höchstens einmal je Minute), alle 15 Minuten und mit **Jetzt synchronisieren**. Antwortet der Server nicht, bricht die App nach 15 Sekunden ab. Ohne Verbindung arbeitest du weiter, das Synchronisieren holt es später nach. Wie lange eine Änderung bis zum anderen Gerät braucht: [Wann synchronisiert wird](Synchronisieren#wann-synchronisiert-wird).
 
 Die Web-App fürs Handy braucht eine https-Adresse, der das Handy vertraut. Ist die Seite nur über http mit IP und Port erreichbar, am iPhone die normale Seite benutzen (mit Verbindung, auch über VPN) und zum Home-Bildschirm hinzufügen.
 
 ## Geräte verwalten
 
 1. Am Server im Browser **Einstellungen → Geräte und Anmeldung** öffnen.
-2. Die Karte **Meine Geräte** zeigt jedes Gerät mit „angemeldet seit“ und Datum. Ist noch keines angemeldet, steht dort „Noch kein Gerät angemeldet …“.
-3. Ein verlorenes oder altes Gerät mit **Entfernen** abmelden und die Rückfrage mit **Gerät entfernen** bestätigen. Das Gerät ist sofort abgemeldet und synchronisiert erst nach einer neuen Anmeldung wieder.
+2. Die Karte **Angemeldete Geräte** zeigt jeden Browser und jede App, mit der du angemeldet bist, mit Art, „angemeldet seit“ und „zuletzt aktiv“. Dein aktuelles Gerät ist als **Dieses Gerät** markiert.
+3. Ein verlorenes oder altes Gerät mit **Abmelden** abmelden und die Rückfrage mit **Gerät abmelden** bestätigen. Es ist sofort abgemeldet und meldet sich nur mit Passwort neu an.
+4. **Alle anderen Geräte abmelden** meldet alle anderen Browser und Apps ab, dieses Gerät bleibt angemeldet.
 
-   ![Rückfrage „Windows Arbeitsrechner entfernen?“ mit „Gerät entfernen“](bilder/nas-geraet-entfernen.jpg)
+   ![Karte „Angemeldete Geräte“: dieser Browser als „Dieses Gerät“, ein anderer Browser und zwei Apps je mit „Abmelden“, unten „Alle anderen Geräte abmelden“](bilder/nas-angemeldete-geraete.jpg)
 
-- Höchstens **10 Geräte** je Person. Kommt ein elftes dazu, fällt das älteste weg.
+   ![Rückfrage „Windows Arbeitsrechner (Windows-App) abmelden?“ mit „Gerät abmelden“](bilder/nas-geraet-entfernen.jpg)
+
+- Höchstens **10 Apps** je Person. Kommt eine elfte dazu, fällt die älteste weg. Browser zählen nicht mit.
 - Ein **neues Passwort** oder **Passwort zurücksetzen** meldet **alle** Geräte der Person ab. Eine **Sperre** durch den Admin löscht ihre Geräte. Danach auf jedem Gerät neu anmelden.
 
 ## Server ohne Anmeldung

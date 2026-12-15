@@ -4,13 +4,13 @@
 
 Mit der Stempeluhr buchst du deine Zeit, während du arbeitest: **Kommen** beim Anfangen, **Gehen** am Ende.
 
-**Übersicht**, Karte **Heute** → **Kommen**
+**Live-Stand**, Karte **Heute** → **Kommen**
 
 ![Blatt „Stempeluhr“ vor dem Kommen mit Ort und Beginn](bilder/stempeluhr-kommen.jpg)
 
 1. **Kommen** öffnet das Blatt **Stempeluhr**.
 2. Dort wählst du den Ort (nur, wenn es bei dir Homeoffice und Büro gibt). Der Beginn ist mit „jetzt“ vorbelegt, du kannst ihn ändern.
-3. **Kommen** im Blatt startet die Uhr. Mit **Heute von Hand eintragen** daneben trägst du den Tag stattdessen von Hand ein. Solange sie läuft, steht oben ein Band mit Ort und Zeit, zum Beispiel „HO seit 07:30“ oder „Büro seit 07:30“ (nicht auf der Übersicht, dort zeigt die Karte **Heute** „Homeoffice seit 07:30 Uhr“ und „Läuft seit 05:12 Std.“, die Zeit zählt mit). Ein Tipp auf Ort oder Zeit im Band öffnet die [Korrektur des Beginns](#beginn-korrigieren), „Gehen ›“ im Band öffnet das Blatt der Stempeluhr. Darunter steht, wann du fertig bist: „Soll erreicht um 14:30 · 10-Stunden-Grenze um 16:30“ (die Karte **Heute** der Übersicht nennt „Bis 16:12 für dein Tagessoll“ und darunter die „10-Stunden-Grenze um 16:30“). Der Name der Grenze folgt deiner Tagesgrenze, etwa „9-Stunden-Grenze“ oder „Tagesgrenze 9:15 h“; ist die Tagesgrenze abgeschaltet, steht keine Zeile. Die App rechnet dafür die Pause, deine Teilzeit und schon gebuchte Einträge ein. Die laufende Uhr zählt nicht in den [Gleitzeit-Verlauf](#gleitzeit-verlauf).
+3. **Kommen** im Blatt startet die Uhr. Mit **Heute von Hand eintragen** daneben trägst du den Tag stattdessen von Hand ein. Solange sie läuft, steht oben ein Band mit Ort und Zeit, zum Beispiel „HO seit 07:30“ oder „Büro seit 07:30“ (nicht auf dem Live-Stand, dort zeigt die Karte **Heute** „Homeoffice seit 07:30 Uhr“ und „Läuft seit 05:12 Std.“, die Zeit zählt mit). Ein Tipp auf Ort oder Zeit im Band öffnet die [Korrektur des Beginns](#beginn-korrigieren), „Gehen ›“ im Band öffnet das Blatt der Stempeluhr. Darunter steht, wann du fertig bist: „Soll erreicht um 14:30 · 10-Stunden-Grenze um 16:30“ (die Karte **Heute** des Live-Stands nennt „Bis 16:12 für dein Tagessoll“ und darunter die „10-Stunden-Grenze um 16:30“). Der Name der Grenze folgt deiner Tagesgrenze, etwa „9-Stunden-Grenze“ oder „Tagesgrenze 9:15 h“; ist die Tagesgrenze abgeschaltet, steht keine Zeile. Die App rechnet dafür die Pause, deine Teilzeit und schon gebuchte Einträge ein. Die laufende Uhr zählt nicht in den [Gleitzeit-Verlauf](#gleitzeit-verlauf).
 
 ![Band oben bei laufender Stempeluhr](bilder/stempeluhr.jpg)
 
@@ -30,13 +30,13 @@ Die App rechnet **minutengenau und rundet nie**: Sekunden fallen bei Beginn und 
 - Für eine Pause zwischendurch gibt es **Pause** und **Weiter** (siehe [Pause machen](#pause-machen)).
 - Gebucht wird immer auf den Tag des Beginns. Ab Werk geht Gehen bis 23:59 an diesem Tag. Wer über Mitternacht stempelt, schaltet unter **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Pause und Kappzeit**, „Stempeluhr über Mitternacht erlauben“ ein (siehe [Über Mitternacht](#über-mitternacht)).
 - Ein Eintrag darf nicht in der Zeit liegen, in der die Uhr schon läuft, sonst zählte die Zeit doppelt. Speichern, Import, Wiederherstellen aus dem Papierkorb und **Rückgängig** lehnen ihn ab („… überschneidet sich mit der laufenden Stempeluhr …“), deine Eingabe bleibt. Bringt das Synchronisieren so einen Tag von einem anderen Gerät, übernimmt die App ihn und meldet ihn unter **Zu tun** und in [Daten prüfen](Bedienung-Daten-und-Sync#daten-prüfen). Ändere dann den Tag, sonst lehnt **Gehen** die doppelte Zeit ab.
-- Ist die Stempeluhr abgeschaltet (Modul „Stempeluhr“), trägst du die Zeit im Tag ein (siehe [Tag schnell eintragen](#tag-schnell-eintragen)). **Heute eintragen** in der Übersicht öffnet den heutigen Tag.
+- Ist die Stempeluhr abgeschaltet (Modul „Stempeluhr“), trägst du die Zeit im Tag ein (siehe [Tag schnell eintragen](#tag-schnell-eintragen)). **Heute eintragen** auf dem Live-Stand öffnet den heutigen Tag.
 
 ![Karte „Heute“ ohne Stempeluhr mit dem Knopf „Heute eintragen“](bilder/stempeluhr-heute-eintragen.jpg)
 
 ## Pause machen
 
-Willst du zwischendurch pausieren und danach weitermachen, nimm **Pause** und danach **Weiter**. Bei laufender Uhr hat die Karte **Heute** auf der Übersicht einen Knopf **Pause**, der sofort bucht. **Pause** steht auch im Blatt der laufenden Stempeluhr. Du öffnest es mit **Gehen** in der Karte **Heute**, mit „Gehen ›“ im Band oben oder mit der Taste **P**.
+Willst du zwischendurch pausieren und danach weitermachen, nimm **Pause** und danach **Weiter**. Bei laufender Uhr hat die Karte **Heute** auf dem Live-Stand einen Knopf **Pause**, der sofort bucht. **Pause** steht auch im Blatt der laufenden Stempeluhr. Du öffnest es mit **Gehen** in der Karte **Heute**, mit „Gehen ›“ im Band oben oder mit der Taste **P**.
 
 - **Pause** bucht **Gehen**: Der Eintrag endet mit seinem Ort. Die Leiste meldet „Pause um 10:00 Uhr gebucht · 02:00 Std.“, das Band zeigt „Pause seit 10:00“.
 - **Weiter** bucht **Kommen**: Ein neuer Eintrag beginnt. Der Ort ist mit dem davor vorbelegt, bei Homeoffice und Büro kannst du ihn wählen.
@@ -48,7 +48,7 @@ Willst du zwischendurch pausieren und danach weitermachen, nimm **Pause** und da
 
 Hast du zu spät oder zu früh gestempelt, ändert **Beginn korrigieren** den Beginn der laufenden Uhr.
 
-**Übersicht**, Karte **Heute** → **Beginn korrigieren** (auch im Blatt „Stempeluhr läuft“ und mit einem Tipp auf Ort oder Zeit im Band oben)
+**Live-Stand**, Karte **Heute** → **Beginn korrigieren** (auch im Blatt „Stempeluhr läuft“ und mit einem Tipp auf Ort oder Zeit im Band oben)
 
 - Du änderst nur den Beginn, früher oder später.
 - Er darf nicht in der Zukunft liegen und sich nicht mit einem anderen Eintrag überschneiden. Sonst steht der Grund im Blatt, deine Eingabe bleibt.
@@ -72,7 +72,7 @@ Am Handy steht die **Stempel-Taste** in der Mitte der unteren Leiste. Ihr Symbol
 - **Pause von heute:** Die Taste bucht **Weiter**, nicht ein neues Kommen. Der Ort vor der Pause bleibt (siehe [Pause machen](#pause-machen)).
 - **Stempeluhr aus:** Die Taste öffnet „Heute eintragen“.
 
-Am Rechner stempelst du mit **Kommen** und **Gehen** in der Karte **Heute** der Übersicht.
+Am Rechner stempelst du mit **Kommen** und **Gehen** in der Karte **Heute** des Live-Stands.
 
 ## Gehen vergessen
 
@@ -182,7 +182,7 @@ Am Rechner steht der Tag auf der Seite Tag rechts daneben. Hast du etwas geände
 
   ![Feiertage im Monat: gestrichelter Rand und Legende „Feiertag oder freier Tag“](bilder/monat-feiertag.jpg)
 
-- Der Monat hat keinen Hinweis „Noch nichts eingetragen“ und keinen Knopf **Heute eintragen** mehr, auch nicht im laufenden Monat (entfernt am 29.11.2026). Einen Tag trägst du über die Seite Tag ein, heute auch mit **Heute eintragen** auf der Übersicht oder der Taste **N**.
+- Der Monat hat keinen Hinweis „Noch nichts eingetragen“ und keinen Knopf **Heute eintragen** mehr, auch nicht im laufenden Monat (entfernt am 29.11.2026). Einen Tag trägst du über die Seite Tag ein, heute auch mit **Heute eintragen** auf dem Live-Stand oder der Taste **N**.
 - Mit dem Schalter **Raster | Liste** wechselst du zur Liste. Die App merkt sich deine Wahl auf diesem Gerät.
 
 ![Anfang der Liste nach dem Schalter Raster | Liste](bilder/monat-liste.jpg)
@@ -226,7 +226,7 @@ Das Wochenziel zeigt, wie weit du mit dem Soll der Woche bist:
 
 Die Woche zählt das volle Soll jedes Arbeitstags, das Gleitzeit-Konto erst ab seinem Beginn (Startwerte oder erster Eintrag). In der ersten Woche können beide darum voneinander abweichen.
 
-Was heute noch fehlt, zeigt die Kachel **Heute** auf der Übersicht:
+Was heute noch fehlt, zeigt die Kachel **Heute** auf dem Live-Stand:
 
 ![Kachel „Heute“ mit laufender Uhr: gearbeitet, Tagessoll, Saldo heute und „Bis … für dein Tagessoll“](bilder/wochenziel-uebersicht.jpg)
 
@@ -234,7 +234,7 @@ Was heute noch fehlt, zeigt die Kachel **Heute** auf der Übersicht:
 - **Uhr aus:** „Noch 03:12 bis Tagessoll“.
 - Dazu „Saldo heute“.
 
-Die Karte „Heute“ oben auf der Übersicht zeigt bei laufender Uhr den Beginn („Homeoffice seit 08:00 Uhr“), die laufende Zeit, den Hinweis zur [Pflichtpause](#pausen-auf-einen-blick) und die Knöpfe **Gehen** und **Pause**. Ein Satz zum Wochensoll steht nirgends mehr.
+Die Karte „Heute“ oben auf dem Live-Stand zeigt bei laufender Uhr den Beginn („Homeoffice seit 08:00 Uhr“), die laufende Zeit, den Hinweis zur [Pflichtpause](#pausen-auf-einen-blick) und die Knöpfe **Gehen** und **Pause**. Ein Satz zum Wochensoll steht nirgends mehr.
 
 Eine Woche ohne Soll (zum Beispiel ganz Urlaub oder Elternzeit) hat keinen Balken. Die Stunden stehen im Zeitformat deiner Einstellung.
 
@@ -250,7 +250,7 @@ Vergessene Tage trägst du im Monat oder in der Woche nach:
 
 4. Speichern.
 
-**Heute eintragen** in der Übersicht öffnet gleich den heutigen Tag. Arbeitstage ohne Eintrag der letzten 31 Tage meldet [Zu tun](Bedienung-Zu-tun) mit **Nachtragen**. Öffnest du einen fehlenden Tag aus Zu tun, steht neben **Speichern** der Knopf **Speichern und nächster fehlender Tag** mit der Zahl der übrigen Tage, zum Beispiel „(noch 3)“. Er speichert und öffnet gleich den nächsten Tag ohne Eintrag. Beim letzten Tag fehlt er.
+**Heute eintragen** auf dem Live-Stand öffnet gleich den heutigen Tag. Arbeitstage ohne Eintrag der letzten 31 Tage meldet [Zu tun](Bedienung-Zu-tun) mit **Nachtragen**. Öffnest du einen fehlenden Tag aus Zu tun, steht neben **Speichern** der Knopf **Speichern und nächster fehlender Tag** mit der Zahl der übrigen Tage, zum Beispiel „(noch 3)“. Er speichert und öffnet gleich den nächsten Tag ohne Eintrag. Beim letzten Tag fehlt er.
 
 ## Pause
 
@@ -265,7 +265,7 @@ Arbeitszeit = Gehen minus Kommen minus Pause.
 - **Lücken zwischen den Einträgen** und **Pausen von Hand** (Feld Pause im Eintrag) zählen auf die Mindestpause an. Nur der fehlende Rest wird abgezogen, nie doppelt.
 - **Pausenfeld leer** heißt: nach Pausenregel. Trägst du bei einem Eintrag ausdrücklich **0** ein, bekommt dieser Eintrag keine Pflichtpause; der Rest geht dann von den anderen Einträgen ab, der letzte zuerst. Haben alle Einträge 0, gilt an dem Tag keine Pflichtpause.
 - Der Rest kommt vom **letzten Eintrag**. Reicht dessen Dauer nicht, geht der Abzug rückwärts auf den Eintrag davor. Kein Eintrag wird negativ. Der Abzug zählt zur Art des Eintrags (Homeoffice oder Büro) und damit in die Quote.
-- Die Rechnung gilt gleich für Stempeluhr, Pause-Knopf, Blatt, „+ neuer Eintrag“ und Synchronisieren. Bei laufender Uhr rechnet die App den Rest schon ein: Kommst du nach 06:00–12:30 um 13:15 wieder, deckt die Lücke von 45 Minuten die Pause, und der erste Eintrag zeigt keine Pause mehr (Tag, Woche, Monat, Übersicht). Sie gilt für Tage ab 26.11.2026; ältere Tage bleiben, wie sie sind.
+- Die Rechnung gilt gleich für Stempeluhr, Pause-Knopf, Blatt, „+ neuer Eintrag“ und Synchronisieren. Bei laufender Uhr rechnet die App den Rest schon ein: Kommst du nach 06:00–12:30 um 13:15 wieder, deckt die Lücke von 45 Minuten die Pause, und der erste Eintrag zeigt keine Pause mehr (Tag, Woche, Monat, Live-Stand). Sie gilt für Tage ab 26.11.2026; ältere Tage bleiben, wie sie sind.
 - Ohne Pausenregel bucht die App keine Pause.
 
 ### Pausen auf einen Blick
@@ -322,8 +322,8 @@ Die Uhr zeigt dir vorher, wann es so weit ist: „10-Stunden-Grenze um 16:30“ 
 
 ## Gleitzeit-Konto und Freizeitkonto
 
-- **Gleitzeit-Konto:** Ist minus Soll über alle Tage plus dein Anfangsstand. Du siehst es auf der Übersicht (Kachel **Gleitzeit** mit dem Verlauf der letzten 3 Wochen) und als Verlauf in der Woche. Stimmt der Stand nicht, trägst du unter **Einstellungen → Person und Startwerte** den richtigen Stand mit Datum ein. Die App rechnet ab dort weiter.
-- **Freizeitkonto:** Arbeit am Samstag, Sonntag oder Feiertag zählt nicht zur Gleitzeit, sondern hierhin. Du trägst die Zeit wie gewohnt im Tag ein. Abgebaut wird das Konto mit der Art **Freizeitausgleich** an einem Arbeitstag: Das Tagessoll geht vom Freizeitkonto ab, die Gleitzeit bleibt unberührt. Den Stand siehst du unter **Abwesenheit → Sondertage**, Karte **Freizeitkonto**: Stand heute, darunter seit Beginn der Konten jeder Tag, an dem du Zeit aufgebaut („Geleistet“) oder genommen hast, mit Summen. Lange Listen kürzt die App auf 20 Zeilen, **Alle zeigen** klappt den Rest auf. Die Kachel **Freizeitkonto** der Übersicht führt dorthin. Den Startstand legst du weiter unter **Einstellungen → Person und Startwerte** fest (Knopf **Stand festlegen** in der Karte). Früher stand das Freizeitkonto nur dort (geändert am 29.11.2026).
+- **Gleitzeit-Konto:** Ist minus Soll über alle Tage plus dein Anfangsstand. Du siehst es auf dem Live-Stand (Kachel **Gleitzeit** mit dem Verlauf der letzten 3 Wochen) und als Verlauf in der Woche. Stimmt der Stand nicht, trägst du unter **Einstellungen → Person und Startwerte** den richtigen Stand mit Datum ein. Die App rechnet ab dort weiter.
+- **Freizeitkonto:** Arbeit am Samstag, Sonntag oder Feiertag zählt nicht zur Gleitzeit, sondern hierhin. Du trägst die Zeit wie gewohnt im Tag ein. Abgebaut wird das Konto mit der Art **Freizeitausgleich** an einem Arbeitstag: Das Tagessoll geht vom Freizeitkonto ab, die Gleitzeit bleibt unberührt. Den Stand siehst du unter **Abwesenheit → Sondertage**, Karte **Freizeitkonto**: Stand heute, darunter seit Beginn der Konten jeder Tag, an dem du Zeit aufgebaut („Geleistet“) oder genommen hast, mit Summen. Lange Listen kürzt die App auf 20 Zeilen, **Alle zeigen** klappt den Rest auf. Die Kachel **Freizeitkonto** des Live-Stands führt dorthin. Läuft die Stempeluhr an einem freien Tag, zählt das Freizeitkonto auf dem Live-Stand und unter Sondertage mit (Pflichtpause und Kappzeit schon abgezogen). Den Startstand legst du weiter unter **Einstellungen → Person und Startwerte** fest (Knopf **Stand festlegen** in der Karte). Früher stand das Freizeitkonto nur dort (geändert am 29.11.2026).
 
 ![Karte „Freizeitkonto“ unter Sondertage: Stand, Startsaldo, Listen „Geleistet“ und „Genommen“](bilder/sondertage-freizeitkonto.jpg)
 
@@ -354,7 +354,7 @@ Beispiel: Am Stichtag stehen 57:30 Std. auf dem Konto, die Grenze ist 50:00. Das
 
 - Die Linie zeigt den Stand deines Gleitzeit-Kontos. Die Karte zeigt auf der Seite **Tag** die letzten **10 Tage**, in der **Woche** die letzten **3 Wochen**, im **Monat** die letzten **3 Monate** und auf der Seite **Jahr** das ganze Jahr. Künftige Tage fehlen. Liegt der ganze Zeitraum noch in der Zukunft (etwa ein späterer Monat), steht dort „Dieser Zeitraum liegt noch in der Zukunft.“ Die laufende Uhr zählt nicht mit. Links stehen die Stunden (zum Beispiel „40 h“, „0 h“ und „−40 h“, die Nulllinie ist kräftiger). Beschriftet sind außerdem die zwei gestrichelten Grenzen (zum Beispiel „Grenze +40:00“ und „Grenze −40:00“) und die Achse mit Tagen, Kalenderwochen oder Monaten.
 - Unter **Werte als Tabelle** stehen die Zahlen je Woche. Jede Zeile nennt die Kalenderwoche und ihren Zeitraum von Montag bis Sonntag, zum Beispiel „KW 1 · 29.12.2025–04.01.2026“.
-- Die Kachel **Gleitzeit** der Übersicht zeigt denselben Verlauf der letzten 3 Wochen, die Stunden links nur an der obersten und untersten Stufe und bei 0, den Zeitraum (zum Beispiel „KW 47“) unten. Anders als die Karte zählt sie die laufende Uhr mit. Ein Tipp darauf öffnet die Karte in der Woche. Mini-Balken in den Kacheln „Heute“ und „Diese Woche“ gibt es nicht mehr.
+- Die Kachel **Gleitzeit** des Live-Stands zeigt denselben Verlauf der letzten 3 Wochen, die Stunden links nur an der obersten und untersten Stufe und bei 0, den Zeitraum (zum Beispiel „KW 47“) unten. Anders als die Karte zählt sie die laufende Uhr mit. Ein Tipp darauf öffnet die Karte in der Woche. Mini-Balken in den Kacheln „Heute“ und „Diese Woche“ gibt es nicht mehr.
 
 Die Grenzen liegen ab Werk bei 40 Stunden Plus und 40 Stunden Minus, änderbar von 0 bis 999 unter **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Hinweise** („Hinweis ab Plus (Stunden)“ und „Hinweis ab Minus (Stunden)“). 0 heißt: kein Hinweis für diese Richtung und keine Grenzlinie im Gleitzeit-Verlauf. Einen alten Wert Minus 0 hat die App auf den Plus-Wert umgestellt. Liegt das Konto über der Plus- oder unter der Minus-Grenze, steht ein Hinweis in [Zu tun](Bedienung-Zu-tun). Genau auf der Grenze gibt es keinen.
 
