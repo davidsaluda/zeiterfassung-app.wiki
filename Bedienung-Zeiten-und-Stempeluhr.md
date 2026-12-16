@@ -224,14 +224,14 @@ Das Wochenziel zeigt, wie weit du mit dem Soll der Woche bist:
 - In der laufenden Woche zeigt ein **Strich** auf dem Balken das Soll bis heute: das Soll von Montag bis einschließlich heute. Als Text steht der Wert nur für Screenreader an der Marke.
 - Darunter stehen Ist, Soll und der Saldo der Woche, jeweils für die ganze Woche.
 
-Die Woche zählt das volle Soll jedes Arbeitstags, das Gleitzeit-Konto erst ab seinem Beginn (Startwerte oder erster Eintrag). In der ersten Woche können beide darum voneinander abweichen.
+Die Woche zählt Soll und Saldo wie das Gleitzeit-Konto erst ab seinem Beginn (Startwerte, sonst erster Eintrag, spätestens heute); Tage davor zählen nicht.
 
 Was heute noch fehlt, zeigt die Kachel **Heute** auf dem Live-Stand:
 
 ![Kachel „Heute“ mit laufender Uhr: gearbeitet, Tagessoll, Saldo heute und „Bis … für dein Tagessoll“](bilder/wochenziel-uebersicht.jpg)
 
 - **Uhr läuft:** „Bis 16:12 für dein Tagessoll“. Bleibst du bis dahin, ist dein Tagessoll mit Pause erfüllt. Ist es erreicht, steht „Tagessoll erreicht (+00:20)“.
-- **Uhr aus:** „Noch 03:12 bis Tagessoll“.
+- **Uhr aus oder Soll heute nicht mehr erreichbar** (etwa nach dem Ende der Regelarbeitszeit oder über der Tagesgrenze): „Noch 03:12 bis Tagessoll“. Läuft die Uhr, zählt der Satz jede Minute herunter.
 - Dazu „Saldo heute“.
 
 Die Karte „Heute“ oben auf dem Live-Stand zeigt bei laufender Uhr den Beginn („Homeoffice seit 08:00 Uhr“), die laufende Zeit, den Hinweis zur [Pflichtpause](#pausen-auf-einen-blick) und die Knöpfe **Gehen** und **Pause**. Ein Satz zum Wochensoll steht nirgends mehr.

@@ -2,6 +2,7 @@
 
 Was ist neu in der App? Für jede Version gibt es eine eigene Seite.
 
+- **[Version 20261216.0028](Neu-in-20261216.0028)**: Live-Stand statt Übersicht, Monat und Jahr live, Angemeldete Geräte und mehr.
 - **[Version 20261215.1746](Neu-in-20261215.1746)**: Live-Stand statt Übersicht, Monat und Jahr live, Angemeldete Geräte und mehr.
 - **[Version 20261213.2010](Neu-in-20261213.2010)**: Anmelden mit Benutzername oder E-Mail, E-Mails vom Server, Papierkorb: endgültig löschen und mehr.
 - **[Version 20261211.0255](Neu-in-20261211.0255)**: Neue Startseite, Neuer Kopf und Seitenleiste, Tagesblatt und mehr.
