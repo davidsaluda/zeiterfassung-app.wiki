@@ -2,7 +2,9 @@
 
 Mit dieser Anleitung haben alle deine Geräte denselben Stand: iPhone, iPad, Windows, Android, der Browser und, falls vorhanden, ein eigener Server. Gemeinsam ist ein **privates Repo** in deinem eigenen GitHub-Konto. Du brauchst etwa zehn Minuten.
 
-Welche Geräte du verbindest, ist frei: zwei Rechner, Rechner und Handy, nur Android-Geräte und so weiter. Auch mit nur einem Gerät lohnt es sich: Das Repo ist dann eine verschlüsselte Kopie deiner Einträge außer Haus. Eine Sicherung ersetzt es nicht ([Keine Sicherung](Synchronisieren#synchronisieren-ersetzt-keine-sicherung)).
+Welche Geräte du verbindest, ist frei: zwei Rechner, Rechner und Handy, nur Android-Geräte und so weiter.
+
+Auch mit nur einem Gerät lohnt es sich. Das Repo ist dann eine verschlüsselte Kopie deiner Einträge außer Haus. Eine Sicherung ersetzt es nicht ([Keine Sicherung](Synchronisieren#synchronisieren-ersetzt-keine-sicherung)).
 
 Andere Wege (Cloud-Ordner, eigener Server, Koppeln): [Synchronisieren: Überblick](Synchronisieren).
 
@@ -70,29 +72,29 @@ Ist noch nichts eingerichtet:
 4. **Token:** das kopierte Token einsetzen, dann **Weiter**.
 
    ![Schritt 2 von 4: Repo und Token für GitHub](bilder/sync-einrichten-github.jpg)
-5. „Sync-Passwort festlegen“, bei schon vorhandenen Sync-Dateien im Repo „Sync-Passwort eingeben“ (entfällt, wenn schon ein Passwort festgelegt ist, z. B. das Passwort der Sicherung): Passwort zweimal eingeben, auf einem weiteren Gerät dasselbe wie auf den anderen, **Weiter**.
+5. „Sync-Passwort festlegen“: Passwort zweimal eingeben, **Weiter**. Liegen im Repo schon Sync-Dateien, heißt der Schritt „Sync-Passwort eingeben“: Gib einmal dasselbe Passwort ein wie auf den anderen Geräten, dann **Weiter**. Der Schritt entfällt, wenn schon ein Passwort festgelegt ist, zum Beispiel das Passwort der Sicherung.
 
    ![Schritt 3 von 4: Sync-Passwort festlegen](bilder/sync-einrichten-passwort.jpg)
 6. „Zum ersten Mal synchronisieren“: **Jetzt synchronisieren**, danach **Fertig**.
 
    ![Schritt 4 von 4: Zum ersten Mal synchronisieren](bilder/sync-einrichten-erste.jpg)
 
-Ist schon ein anderer Weg eingerichtet: auf der Seite **Anderen Speicherort einrichten** aufklappen, in der Karte **GitHub als Speicherort** Repo und Token eintragen und **Mit GitHub verbinden**.
+Ist schon ein anderer Weg eingerichtet: auf der Seite **Anderen Speicherort einrichten** aufklappen, in der Kachel **GitHub als Speicherort** Repo und Token eintragen und **Mit GitHub verbinden**.
 
 ### Web-App (iPhone, iPad, Browser)
 
 Das gilt für die Web-App von GitHub Pages. Die Web-App vom eigenen Server synchronisiert nur mit diesem Server, nicht über GitHub.
 
 1. Am iPhone und iPad die Web-App erst zum Home-Bildschirm legen und nur von dort starten: [Installieren](iPhone-iPad-Browser#installieren).
-2. **Daten → Sicherung** öffnen. In der Karte „Sichern“, Abschnitt „Passwort der Sicherung“, das Sync-Passwort (mindestens 12 Zeichen) zweimal eingeben und **Passwort festlegen**. Safaris „starkes Passwort“ **nicht** übernehmen.
+2. **Daten → Sicherung** öffnen. In der Kachel „Sichern“, Abschnitt „Passwort der Sicherung“, das Sync-Passwort (mindestens 12 Zeichen) zweimal eingeben und **Passwort festlegen**. Safaris „starkes Passwort“ **nicht** übernehmen.
 
    ![Web-App am Handy: Abschnitt „Passwort der Sicherung“ zum Festlegen des Sync-Passworts](bilder/github-webapp-passwort.jpg)
 
 3. **Daten → Synchronisieren** öffnen.
-4. In der Karte **GitHub als Speicherort** unter **Repo (konto/name)** das Repo und unter **Token** das Token eintragen.
+4. In der Kachel **GitHub als Speicherort** unter **Repo (konto/name)** das Repo und unter **Token** das Token eintragen.
 5. **Mit GitHub verbinden**.
 
-   ![Web-App am Handy: Karte „GitHub als Speicherort“ mit Repo, Token und „Mit GitHub verbinden“](bilder/github-webapp-verbinden.jpg)
+   ![Web-App am Handy: Kachel „GitHub als Speicherort“ mit Repo, Token und „Mit GitHub verbinden“](bilder/github-webapp-verbinden.jpg)
 
 6. **Jetzt synchronisieren**.
 
@@ -103,9 +105,9 @@ Auch ein eigener Server kann über GitHub synchronisieren, rund um die Uhr. Jede
 1. Die Seite des Servers im Browser öffnen und anmelden.
 2. **Daten → Synchronisieren** öffnen.
 3. Unter „Passwort für Synchronisieren und Sicherung“ das Sync-Passwort zweimal eingeben, **Passwort festlegen**.
-4. In der Karte **GitHub als Speicherort** Repo und Token eintragen, **Mit GitHub verbinden**.
+4. In der Kachel **GitHub als Speicherort** Repo und Token eintragen, **Mit GitHub verbinden**.
 
-   ![Seite des eigenen Servers: unter „Anderen Speicherort einrichten“ die Karte „GitHub als Speicherort“ mit Repo, Token und „Mit GitHub verbinden“](bilder/github-server-verbinden.jpg)
+   ![Seite des eigenen Servers: unter „Anderen Speicherort einrichten“ die Kachel „GitHub als Speicherort“ mit Repo, Token und „Mit GitHub verbinden“](bilder/github-server-verbinden.jpg)
 
 5. **Jetzt synchronisieren**.
 
@@ -115,18 +117,23 @@ Der Container braucht dafür eine Namensauflösung für `api.github.com`. Fehlt 
 
 - Die App zeigt **Verbunden mit … privates Repo**. Steht dort „öffentliches Repo“, ist das Repo öffentlich. Bei GitHub im Repo unter **Settings → General → Danger Zone** auf privat stellen.
 
-  ![Karte „GitHub als Speicherort“: Verbunden mit privatem Repo](bilder/sync-github-verbunden.jpg)
-- Die Statuszeile oben in der Karte zeigt, wann zuletzt synchronisiert wurde (zum Beispiel „zuletzt vor 5 Min.“), wie viele Geräte dabei sind und wie viele Geräte gelesen wurden.
+  ![Kachel „GitHub als Speicherort“: Verbunden mit privatem Repo](bilder/sync-github-verbunden.jpg)
+- Die Statuszeile oben in der Kachel zeigt, wann zuletzt synchronisiert wurde (zum Beispiel „zuletzt vor 5 Min.“), wie viele Geräte dabei sind und wie viele Geräte gelesen wurden.
 - **Automatisch synchronisieren** ist nach dem Verbinden eingeschaltet. Wer das nicht möchte, schaltet es aus und synchronisiert nur noch mit **Jetzt synchronisieren** oder der Wolke oben.
 - Wann die App von selbst synchronisiert und wie lange eine Änderung bis zum anderen Gerät braucht: [Wann synchronisiert wird](Synchronisieren#wann-synchronisiert-wird).
 
-Fehlt die Karte „GitHub als Speicherort“: unter **Einstellungen → Module und Profile** den Schalter **Synchronisieren über GitHub** einschalten.
+Fehlt die Kachel „GitHub als Speicherort“: unter **Einstellungen → Module und Profile** den Schalter **Synchronisieren über GitHub** einschalten.
 
 ## Schritt 4: Weitere Geräte verbinden
 
 **Weg A, auf jedem Gerät von Hand:** wie in [Schritt 3](#schritt-3-verbinden), mit demselben Sync-Passwort, demselben Repo und demselben (oder einem eigenen) Token.
 
-**Weg B, Koppeln per Code (Windows, Android):** Beide Geräte im selben WLAN oder VPN. Am verbundenen Gerät **Code anzeigen**, am neuen Gerät den Code eingeben oder scannen, **Koppeln**. Repo, Token und Sync-Passwort kommen von selbst mit (GitHub nur mit fein abgestuftem Token und privatem Repo; sonst nennt die App den Grund). Einzelheiten: [Koppeln per Code](Synchronisieren#koppeln-per-code).
+**Weg B, Koppeln per Code (Windows, Android):** Beide Geräte müssen im selben WLAN oder VPN sein.
+
+1. Am verbundenen Gerät **Code anzeigen** wählen.
+2. Am neuen Gerät den Code eingeben oder scannen, dann **Koppeln**.
+
+Repo, Token und Sync-Passwort kommen von selbst mit. GitHub kommt nur mit, wenn es ein fein abgestuftes Token und ein privates Repo ist. Sonst nennt die App den Grund. Einzelheiten: [Koppeln per Code](Synchronisieren#koppeln-per-code).
 
 ![Am Handy: QR-Code und Code zum Koppeln, Repo und Token kommen von selbst mit](bilder/github-koppeln-handy.jpg)
 
@@ -148,7 +155,7 @@ Wie das Synchronisieren weiterläuft, steht im Überblick:
 1. Bei GitHub ein neues Token anlegen ([Schritt 2](#schritt-2-token-anlegen)).
 2. In der App bei „GitHub als Speicherort“ **Verbindung trennen**.
 
-   ![Karte „GitHub als Speicherort“: verbunden mit konto/zeiterfassung-daten, Knopf „Verbindung trennen“](bilder/github-trennen.jpg)
+   ![Kachel „GitHub als Speicherort“: verbunden mit konto/zeiterfassung-daten, Knopf „Verbindung trennen“](bilder/github-trennen.jpg)
 
 3. Repo und neues Token eintragen, **Mit GitHub verbinden**.
 4. Auf den anderen Geräten genauso, oder das Token per Koppeln übertragen.
@@ -166,7 +173,7 @@ Alte Dateien in der Geschichte des Repos bleiben mit dem alten Passwort lesbar. 
 
 ## Meldungen
 
-Fehler beim Verbinden stehen am Feld (Repo oder Token), in der Karte „GitHub als Speicherort“. Fehler beim Synchronisieren stehen in der Statuszeile oben in der Karte („Bitte prüfen“).
+Fehler beim Verbinden stehen am Feld (Repo oder Token), in der Kachel „GitHub als Speicherort“. Fehler beim Synchronisieren stehen in der Statuszeile oben in der Kachel („Bitte prüfen“).
 
 | Meldung oder Zeichen | Ursache und Abhilfe |
 |---|---|

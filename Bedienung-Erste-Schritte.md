@@ -10,16 +10,16 @@ Alles liegt in deiner eigenen Datenbank auf deinem Gerät. Es gibt kein Benutzer
 
 ## Erster Start
 
-Beim ersten Start steht im **Live-Stand** die Karte **Erster Start**. Sie fragt zuerst: „Nutzt du die App schon auf einem anderen Gerät?“
+Beim ersten Start steht im **Live-Stand** die Kachel **Erster Start**. Sie fragt zuerst: „Nutzt du die App schon auf einem anderen Gerät?“
 
 - **Ja, Daten holen:** Du holst deine Daten per [Synchronisieren](Synchronisieren) oder aus einer Sicherung, Regeln inklusive.
 - **Nein, neu beginnen:** Es geht mit der Einrichtung weiter.
 
-Bis „Erster Start“ erledigt ist, bleibt der Live-Stand ruhig: Er zeigt nur die Einrichtung, das Demo-Angebot und die Karte **Heute**, ohne Zahl am Symbol. Salden, Quote-Karten und „Zu tun“ kommen danach.
+Bis „Erster Start“ erledigt ist, bleibt der Live-Stand ruhig. Er zeigt nur die Einrichtung, das Demo-Angebot und die Hauptkachel, ohne Zahl am Symbol. Salden, Quote-Kacheln und „Zu tun“ kommen danach.
 
 Am Handy und am Rechner:
 
-![Karte „Erster Start“ am Handy mit der Frage nach einem anderen Gerät](bilder/erster-start-handy.jpg) ![Karte „Erster Start“ mit der Frage „Nutzt du die App schon auf einem anderen Gerät?“](bilder/erster-start.jpg)
+![Kachel „Erster Start“ am Handy mit der Frage nach einem anderen Gerät](bilder/erster-start-handy.jpg) ![Kachel „Erster Start“ mit der Frage „Nutzt du die App schon auf einem anderen Gerät?“](bilder/erster-start.jpg)
 
 Die Einrichtung hat bis zu sechs Schritte (oben steht etwa „Schritt 2 von 6“):
 
@@ -32,7 +32,12 @@ Die Einrichtung hat bis zu sechs Schritte (oben steht etwa „Schritt 2 von 6“
 2. **Bundesland** wählen. Danach richten sich die Feiertage.
 
    ![Schritt 2: Bundesland wählen](bilder/einrichtung-bundesland.jpg)
-3. **Arbeitszeit:** Stunden pro Woche und Arbeitstage eintragen. Schneller geht es mit einer **Arbeitszeit-Vorlage**: Vollzeit 40 Std., Vollzeit 40,5 Std., Teilzeit 30 Std. oder Teilzeit 20 Std. (immer Montag bis Freitag). Eine Vorlage setzt nur Stunden und Tage. Darunter wählst du dein **Dienstverhältnis** (ab Werk „Angestellte und andere“). Es bestimmt die Frist für den Resturlaub. Wählst du „Beamte Bayern“, stellt die App auch Kind krank auf Beamte Bayern um (2024 bis 2026: 12 Tage, sonst 8). Unter Einstellungen änderst du beides getrennt.
+3. **Arbeitszeit:** Trag die Stunden pro Woche und die Arbeitstage ein.
+   - Schneller geht es mit einer **Arbeitszeit-Vorlage**: Vollzeit 40 Std., Vollzeit 40,5 Std., Teilzeit 30 Std. oder Teilzeit 20 Std. (immer Montag bis Freitag). Eine Vorlage setzt nur Stunden und Tage.
+   - Darunter wählst du dein **Dienstverhältnis** (ab Werk „Angestellte und andere“). Es bestimmt die Frist für den Resturlaub.
+   - Wählst du „Beamte Bayern“, stellt die App auch Kind krank auf Beamte Bayern um (2024 bis 2026: 12 Tage, sonst 8).
+   - Unter Einstellungen änderst du Dienstverhältnis und Kind krank getrennt.
+   - Teilzeit mit Stunden je Tag trägst du später unter **Einstellungen → Arbeitszeit und Regeln**, Kachel **Arbeitszeit-Abschnitte**, ein.
 
    ![Schritt 3: Wochenstunden und Arbeitstage](bilder/einrichtung-arbeitszeit.jpg)
 4. **Homeoffice-Grenze** in Prozent. Diesen Schritt gibt es nur bei einem Profil mit Grenze.
@@ -41,7 +46,10 @@ Die Einrichtung hat bis zu sechs Schritte (oben steht etwa „Schritt 2 von 6“
 5. **Urlaubstage** im Jahr eintragen.
 
    ![Schritt 5: Urlaubstage im Jahr](bilder/einrichtung-urlaubstage.jpg)
-6. **Seit wann erfasst du hier?** **Ab heute** (ab Werk) ändert nichts an früheren Daten. Deinen Stand dieses Jahres bis gestern trägst du dann als Startwerte ein (siehe [Mitten im Jahr anfangen](#mitten-im-jahr-anfangen)). Bei **Seit Jahresbeginn** trägst du die Tage seit dem 1.1. selbst nach. Dann **Fertig**, oder **Fertig, dann zu den Startwerten**: Das speichert und öffnet gleich **Einstellungen → Person und Startwerte**.
+6. **Seit wann erfasst du hier?**
+   - **Ab heute** (ab Werk) ändert nichts an früheren Daten. Deinen Stand dieses Jahres bis gestern trägst du dann als Startwerte ein (siehe [Mitten im Jahr anfangen](#mitten-im-jahr-anfangen)).
+   - Bei **Seit Jahresbeginn** trägst du die Tage seit dem 01.01. selbst nach.
+   - Dann tippst du **Fertig**. **Fertig, dann zu den Startwerten** speichert und öffnet gleich **Einstellungen → Person und Startwerte**.
 
    ![Schritt 6: Seit wann erfasst du hier?](bilder/einrichtung-seit-wann.jpg)
 
@@ -51,7 +59,7 @@ Die Knöpfe unten: **Zurück** und **Überspringen** sind leise Textknöpfe, der
 - **Zurück** geht einen Schritt zurück. Bei der ersten Frage gibt es kein Zurück.
 - **Überspringen** gibt es in jedem Schritt und beendet die Einrichtung. Dann gelten die Regeln der Vorlage. Überspringst du schon die Wahl der Vorlage, gilt „Büro + Homeoffice“.
 
-Nach **Fertig** fragt die App im Blatt „Kurzer Rundgang?“, ob sie dir zeigt, wo was steht. **Rundgang starten** startet ihn, **Später** schließt die Frage. Nach **Fertig, dann zu den Startwerten** kommt die Frage nicht. Den Rundgang startest du jederzeit wieder (nach einem Update zeigt die App zusätzlich einen kurzen Hinweis auf die Neuigkeiten, siehe [Neu in dieser Version](#neu-in-dieser-version)):
+Nach **Fertig** fragt die App im Blatt „Kurzer Rundgang?“, ob sie dir zeigt, wo was steht. **Rundgang starten** startet ihn, **Später** schließt die Frage. Nach **Fertig, dann zu den Startwerten** kommt die Frage nicht. Den Rundgang startest du jederzeit wieder. Der Rundgang hat vier oder fünf kurze Seiten. Arbeitest du nur im Büro, fällt die Seite zum Homeoffice weg. Nach einem Update zeigt die App zusätzlich einen kurzen Hinweis auf die Neuigkeiten (siehe [Neu in dieser Version](#neu-in-dieser-version)).
 
 **Hilfe**, Gruppe „Erste Schritte“, Knopf **Rundgang starten**
 
@@ -71,9 +79,9 @@ Ab jetzt buchst du mit der Stempeluhr oder trägst Tage nach (siehe [Zeiten und 
 
 Fängst du nicht am 1. Januar an, trägst du deinen Stand des Jahres bis dahin ein:
 
-**Einstellungen → Person und Startwerte**, Karte **Erfassung gültig ab**
+**Einstellungen → Person und Startwerte**, Kachel **Erfassung gültig ab**
 
-![Einstellungen, Karte „Erfassung gültig ab“ mit dem Stand bis zum Vortag](bilder/einstellungen-startwerte.jpg)
+![Einstellungen, Kachel „Erfassung gültig ab“ mit dem Stand bis zum Vortag](bilder/einstellungen-startwerte.jpg)
 
 1. Bei **Erfassung gültig ab** das Datum eintragen, ab dem du mit der App erfasst. Es darf nicht in der Zukunft liegen.
 
@@ -81,10 +89,10 @@ Fängst du nicht am 1. Januar an, trägst du deinen Stand des Jahres bis dahin e
 2. Darunter steht „Stand bis“ mit dem Tag davor. Trage dort ein, was im Jahr bis dahin war:
    - **HO-Zeit (Stunden)** und **Büro-Zeit (Stunden)** (ohne Homeoffice nur die Büro-Zeit, bei „Nur Homeoffice“ nur die HO-Zeit)
    - schon genommenen Urlaub, Gleittage, Kranktage und Tage „Kind krank“ (nur die Felder, deren Modul an ist)
-   - den **Gleitzeit-Saldo** (hh:mm, auch negativ)
+   - den **Gleitzeit-Saldo** (hh:mm, auch negativ, zum Beispiel −03:15). Lässt du das Feld leer, gilt der Stand der App am Vortag.
 3. **Startwerte speichern** tippen.
 
-Zeiten nimmt die App als „8:30“ oder „8,5“. Am 01.01. gibt es keinen Stand davor, dann trägst du nur den Gleitzeit-Saldo ein.
+Zeiten nimmt die App als „8:30“ oder „8,5“. Am 01.01. gibt es keinen Stand davor. Dann trägst du nur den Gleitzeit-Saldo ein.
 
 ![Startwerte ab 01.01.: nur der Gleitzeit-Saldo (①) ist eintragbar](bilder/startwerte-erster-januar.jpg)
 
@@ -94,7 +102,12 @@ So rechnet die App damit:
 - Die Quote im ersten Jahr ist: Homeoffice vor dem Datum plus erfasstes Homeoffice, geteilt durch die ganze Zeit vor dem Datum plus die erfasste Zeit.
 - Die Startwerte gelten nur im Jahr des Datums. Das Gleitzeit-Konto läuft danach weiter.
 - **Startwerte löschen** (erscheint, sobald Startwerte gespeichert sind) nimmt sie nach einer Rückfrage wieder heraus. Dann rechnet die App wieder mit allen erfassten Tagen.
-- Tage vor dem Datum bleiben gespeichert und sichtbar, zählen aber nicht. Sie tragen den Hinweis „vor Beginn der Erfassung“. Das gilt auch für vergangene Jahre. Die Seite Tag zeigt an einem solchen Arbeitstag „Vor dem Erfassungsbeginn – kein Soll“. Speicherst du einen Tag vor dem Datum, fragt die App: „Beginn vorverlegen?“ **Zu den Startwerten** öffnet die Karte **Erfassung gültig ab**, **Nicht jetzt** lässt es, wie es ist. Gespeichert ist der Tag in beiden Fällen. Liegt ein ganzes Jahr davor, zeigen die Seiten Jahr, Urlaub, Sondertage, Krank und Steuer nur „Vor dem Erfassungsbeginn (TT.MM.JJJJ) – hier gibt es noch nichts zu zählen.“ Liegt ein ganzer Monat oder eine ganze Woche davor, steht der Satz auf den Seiten Monat und Woche über den Tagen; die Tage kannst du dort nachtragen.
+- Tage vor dem Datum bleiben gespeichert und sichtbar, zählen aber nicht. Das gilt auch für vergangene Jahre.
+  - Sie tragen den Hinweis „vor Beginn der Erfassung“.
+  - Die Seite Tag zeigt an einem solchen Arbeitstag „Vor dem Erfassungsbeginn“ und „kein Soll“.
+  - Speicherst du einen Tag vor dem Datum, fragt die App: „Beginn vorverlegen?“ **Zu den Startwerten** öffnet die Kachel **Erfassung gültig ab**. **Nicht jetzt** lässt alles, wie es ist. Gespeichert ist der Tag in beiden Fällen.
+  - Liegt ein ganzes Jahr davor, zeigen die Seiten Jahr, Urlaub, Sondertage, Krank und Steuer nur „Vor dem Erfassungsbeginn (TT.MM.JJJJ) – hier gibt es noch nichts zu zählen.“
+  - Liegt ein ganzer Monat oder eine ganze Woche davor, steht dieser Satz auf den Seiten Monat und Woche über den Tagen. Die Tage kannst du dort nachtragen.
 
   ![Kranktage mit dem Hinweis „vor Beginn der Erfassung“](bilder/krank-vor-beginn.jpg)
 - Setzt oder änderst du das Datum, behalten Gleitzeit-Konto und Freizeitkonto ihren Stand. Hat die App Resturlaub in dieses Jahr übertragen, bleibt die Zahl danach fest, als hättest du sie selbst eingetragen.
@@ -127,12 +140,12 @@ Im Bereich **Zeit** blätterst du mit ‹ und ›, mit den Pfeiltasten oder am H
 
 ![Monat am Handy nach dem Wischen zum nächsten Monat](bilder/aufbau-handy-wischen.jpg) ![Bereich Zeit am Rechner, der gewählte Tag steht rechts zum Bearbeiten](bilder/aufbau-tag-daneben.jpg)
 
-**Hilfe in der App:** Unter **Hilfe** stehen kurze Antworten in acht Gruppen: [Häufige Fragen](Häufige-Fragen), Erste Schritte, Zeiten buchen, Abwesenheit, Auswertung, Daten & Sync, Einstellungen und Datenschutz. Die Zahlen darin sind deine eigenen Werte, zum Beispiel deine Pausenregel oder deine Homeoffice-Grenze. Jeder Abschnitt endet mit dem Link „Schritt für Schritt mit Bildern im Wiki“ auf die passende Stelle hier.
+**Hilfe in der App:** Unter **Hilfe** stehen kurze Antworten in acht Gruppen: [Häufige Fragen](Häufige-Fragen), Erste Schritte, Zeiten buchen, Abwesenheit, Auswertung, Daten & Sync, Einstellungen und Datenschutz. Die Zahlen darin sind deine eigenen Werte, zum Beispiel deine Pausenregel oder deine Homeoffice-Grenze. Jeder Abschnitt endet mit dem Link „Schritt für Schritt mit Bildern im Wiki“. Er führt auf die passende Stelle hier.
 
-- **Suchen:** Oben in der Hilfe steht ein Suchfeld. Es sucht über alle Gruppen, Groß und klein egal, Umlaute darfst du umschreiben (ue oder u für ü). Darunter steht die Liste der Treffer; ein Tipp darauf springt zum Abschnitt. Ohne Treffer steht dort „Nichts gefunden“.
+- **Suchen:** Oben in der Hilfe steht ein Suchfeld. Es sucht über alle Gruppen. Groß- und Kleinschreibung ist egal, Umlaute darfst du umschreiben (ue oder u für ü). Darunter steht die Liste der Treffer. Ein Tipp darauf springt zum Abschnitt. Ohne Treffer steht dort „Nichts gefunden. Versuch ein anderes Wort.“
 
   ![Hilfe mit Suchwort und der Liste der Treffer](bilder/hilfe-suchen.jpg)
-- **Hilfe zur Seite:** Am Handy öffnest du sie im Menü oben rechts (Gruppe **Ansicht und Hilfe**) mit **Hilfe zu …**, am Rechner mit **Hilfe** in der Seitenleiste. Sie öffnet die Hilfe gleich beim passenden Abschnitt, zum Beispiel auf der Seite Urlaub bei „Urlaub“. Ist dieser Abschnitt bei dir abgeschaltet, öffnet sie den nächsten passenden.
+- **Hilfe zur Seite:** Am Handy öffnest du sie im Menü oben rechts (Gruppe **Ansicht und Hilfe**) mit **Hilfe zu …**, am Rechner mit **Hilfe** in der Seitenleiste. Sie öffnet die Hilfe gleich beim passenden Abschnitt, zum Beispiel auf der Seite Urlaub bei „Urlaub“. Ist dieser Abschnitt bei dir abgeschaltet, öffnet sie einen Ersatz, zum Beispiel den Abschnitt zur Quote statt zum Spielraum. Gibt es keinen Ersatz, öffnet sie den Abschnitt zum Aufbau der App.
 
   ![Woche am Rechner: Seitenleiste mit dem Eintrag Hilfe (①)](bilder/hilfe-fragezeichen.jpg)
 - **Zurück:** Bist du über **Hilfe zu …** oder **Hilfe** gekommen, steht oben in der Hilfe der Knopf **Zurück zu …** mit dem Namen der Seite, von der du kamst. Er führt genau dorthin zurück, an dieselbe Stelle der Seite. Die Zurück-Taste des Browsers oder die Zurück-Geste am Handy tun dasselbe.
@@ -141,60 +154,96 @@ Im Bereich **Zeit** blätterst du mit ‹ und ›, mit den Pfeiltasten oder am H
 
 ## Der Live-Stand
 
-Der **Live-Stand** ist die Startseite. Oben steht die Karte **Heute** mit dem Datum und den Knöpfen zum Stempeln. Läuft die Uhr seit heute, steht neben dem Titel ein kleiner Punkt „zählt live mit“: Die Zahlen der Seite zählen dann mit der Uhr mit, ebenso auf den Seiten Woche, Monat und Jahr. Dazu steht dort „Homeoffice seit 07:30 Uhr“ und darunter „Läuft seit 05:12 Std.“, die Zeit zählt mit. Der Knopf nennt dann die Uhrzeit von jetzt, zum Beispiel **Gehen (14:32)**, und geht im Minutentakt mit. Gibt es bei dir nur einen Ort (Profil nur Büro oder nur Homeoffice), bucht der Hauptknopf Kommen und Gehen sofort wie die Stempel-Taste, mit **Rückgängig**; das Blatt der Stempeluhr öffnet dann der Textknopf **Stempeluhr**. Mit zwei Orten öffnet **Kommen** das Blatt mit der Wahl des Orts, vorbelegt mit dem Ort der letzten Buchung. Daneben stehen **Pause** (bucht sofort, siehe [Pause machen](Bedienung-Zeiten-und-Stempeluhr#pause-machen)) und **Beginn korrigieren** (siehe [Beginn korrigieren](Bedienung-Zeiten-und-Stempeluhr#beginn-korrigieren)). Ein Hinweis nennt, wann die Pflichtpause abgeht (siehe [Pausen auf einen Blick](Bedienung-Zeiten-und-Stempeluhr#pausen-auf-einen-blick)). **Heute eintragen** steht immer dabei; ist das Modul Stempeluhr aus, ist es der Hauptknopf. Hat der Tag eine Art (zum Beispiel Urlaub), steht dort „Heute abwesend“, denn die Art steht schon groß in der Kachel **Heute**. Ist diese Kachel ausgeblendet, steht die Art in der Karte.
+Der **Live-Stand** ist die Startseite. Oben steht die **Hauptkachel** mit dem Datum und den Knöpfen zum Stempeln. Darunter stehen die weiteren Kacheln.
+
+### Die Hauptkachel
+
+- **Laufende Uhr:** Läuft die Uhr seit heute, steht neben dem Titel ein kleiner Punkt „zählt live mit“. Die Zahlen der Seite zählen dann mit der Uhr mit, ebenso auf den Seiten Woche, Monat und Jahr. In der Hauptkachel steht „Homeoffice seit 07:30 Uhr“ und darunter „Läuft seit 05:12 Std.“. Diese Zeit zählt mit.
+- **Hauptknopf:** Ohne laufende Uhr heißt er **Kommen**, nach einer Pause von heute **Weiter**. Bei laufender Uhr nennt er die Uhrzeit von jetzt, zum Beispiel **Gehen (14:32)**, und geht im Minutentakt mit.
+  - Mit nur einem Ort (Profil nur Büro oder nur Homeoffice) bucht der Hauptknopf sofort, wie die Stempel-Taste, mit **Rückgängig**. Das Blatt der Stempeluhr öffnet dann der Textknopf **Stempeluhr**.
+  - Mit zwei Orten öffnet **Kommen** das Blatt mit der Wahl des Orts. Vorbelegt ist der Ort der letzten Buchung.
+- **Textknöpfe daneben:** **Pause** bucht die laufende Zeit sofort aus (siehe [Pause machen](Bedienung-Zeiten-und-Stempeluhr#pause-machen)). **Beginn korrigieren** ändert den Beginn (siehe [Beginn korrigieren](Bedienung-Zeiten-und-Stempeluhr#beginn-korrigieren)). Beide stehen nur bei laufender Uhr da. **Heute eintragen** steht immer da. Ist das Modul Stempeluhr aus, ist **Heute eintragen** der Hauptknopf.
+- **Pflichtpause:** Bei laufender Uhr nennt ein Hinweis, wann die Pflichtpause abgeht (siehe [Pausen auf einen Blick](Bedienung-Zeiten-und-Stempeluhr#pausen-auf-einen-blick)).
+- **Notiz:** Der Knopf **Notiz** öffnet ein Feld für einen freien Text zu heute, höchstens 300 Zeichen. Steht schon eine Notiz da, zeigt der Knopf ihre erste Zeile. **Speichern** oder Enter schreibt die Notiz, mit **Rückgängig**. **Abbrechen** oder Escape verwirft die Eingabe. Hast du heute Homeoffice und Büro in einem Kommen–Gehen, öffnet der Knopf das Tag-Blatt.
+- **Art des Tages:** Hat der Tag eine Art (zum Beispiel Urlaub), steht in der Hauptkachel „Heute abwesend“. Die Art steht dann groß in der Kachel „Heute“. Ist diese Kachel ausgeblendet, steht die Art in der Hauptkachel.
 
 ![Titel „Live-Stand“ mit grünem Punkt „zählt live mit“](bilder/live-punkt-laeuft.jpg)
 
-![Karte „Heute“ bei laufender Uhr: Knopf „Gehen“ mit der Uhrzeit von jetzt](bilder/heute-gehen-uhrzeit.jpg)
+![Hauptkachel bei laufender Uhr: Knopf „Gehen“ mit der Uhrzeit von jetzt](bilder/heute-gehen-uhrzeit.jpg)
 
-Darunter stehen Kacheln:
+### Die weiteren Kacheln
 
-- **Heute:** was du heute gearbeitet hast, „von 08:00 Tagessoll“, der Saldo heute und ein Satz wie „Bis 16:12 für dein Tagessoll“ oder „Tagessoll erreicht (+00:20)“. Bei laufender Uhr steht auch die Tagesgrenze dabei, zum Beispiel „10-Stunden-Grenze um 16:30“ (das Band der Uhr auf den anderen Seiten nennt beides: „Soll erreicht um 14:30 · 10-Stunden-Grenze um 16:30“). Ihr Name folgt deiner Einstellung (ab Werk 10 Stunden), etwa „9-Stunden-Grenze“ oder „Tagesgrenze 9:15 h“; ist die Tagesgrenze abgeschaltet, steht keine Zeile. An freien Tagen (Wochenende, Feiertag, freier Teilzeit-Tag) steht groß „Frei“, darunter der Name des Feiertags und der „Nächster Arbeitstag“ mit seinem Tagessoll. Mit Arbeit oder laufender Uhr steht dort die gearbeitete Zeit mit „Kein Arbeitstag“, mit Freizeitkonto auch „zählt zum Freizeitkonto“. An einem Abwesenheitstag stehen die Art in großer Schrift, bis wann sie dauert („bis Fr 18.12.“) und der nächste Arbeitstag.
-- **Diese Woche:** Ist der Woche, „von 40:00 in KW 48“, und der „Saldo bis heute“ (die Karte auf der Seite Woche nennt den Saldo der ganzen Woche). Die Woche zählt Soll und Saldo wie das Gleitzeit-Konto erst ab seinem Beginn (Startwerte, sonst erster Eintrag, spätestens heute); Tage davor zählen nicht. Monat, Jahr und die Monatsdateien zählen das Soll genauso erst ab diesem Tag. Trägst du einen früheren Tag nach, beginnt das Konto ab diesem Tag.
-- **Gleitzeit:** dein Konto, „Stand heute“, die Kappung und darunter der Gleitzeit-Verlauf der letzten 3 Wochen mit den Stunden links (Nulllinie, oberste und unterste Stufe, wo Platz ist) und dem Zeitraum unten. Läuft die Uhr, zählt sie hier mit; die Karte auf der Seite Woche zählt sie nicht mit (siehe [Gleitzeit-Verlauf](Bedienung-Zeiten-und-Stempeluhr#gleitzeit-verlauf)).
-- **Quote Monat** und **Quote Jahr** (auf der Karte etwa „Quote November“ und „Quote 2026“): je eine Karte. Links steht der Ring mit deiner Homeoffice-Quote in der Farbe der Ampel, mit der Spitze für deine Grenze. Rechts stehen Ampel-Wort, Satz und Zahlen, beim Jahr mit der Prognose zum Jahresende. Die Ampel sagt, wie viel Büro-Zeit bis Monatsende bzw. bis 31.12. noch nötig ist. Am Computer stehen links Monat und rechts Jahr, am Handy untereinander. Ab 1600 Pixel Fensterbreite stehen Quote Monat, Quote Jahr und die Konten in einer Reihe, wenn die Konten direkt auf die Quote folgen. Die Karten gibt es nur mit Homeoffice und Büro, die Ampel darin nur mit Homeoffice-Grenze (siehe [Quote-Ampel](Bedienung-Homeoffice-Quote#quote-ampel)).
-- **Urlaub**, **Krank** und **Freizeitkonto** (Arbeit an Wochenende und Feiertag) stehen zusammen in einer Karte mit Spalten. Urlaub zeigt den Rest, „von 39 übrig“, die Gleittage und, wenn eingeschaltet, die Familientage.
+Ein Tipp auf eine Kachel öffnet ihre Seite.
 
-Saldo und Verlauf gibt es nur mit dem Modul Gleitzeit. Ein Tipp auf eine Kachel öffnet ihre Seite, bei **Freizeitkonto** die Seite **Abwesenheit → Sondertage** mit der Karte Freizeitkonto. Am Handy stehen ab Werk Heute und Diese Woche nebeneinander, Gleitzeit darunter. Die Folge der Kacheln änderst du mit **Kacheln anpassen**.
+- **Heute:** Sie zeigt, was du heute gearbeitet hast, „von 08:00 Tagessoll“, den Saldo heute und einen Satz wie „Bis 16:12 für dein Tagessoll“ oder „Tagessoll erreicht (+00:20)“.
+  - Bei laufender Uhr steht auch die Tagesgrenze dabei, zum Beispiel „10-Stunden-Grenze um 16:30“. Das Band der Uhr auf den anderen Seiten nennt beides: „Soll erreicht um 14:30 · 10-Stunden-Grenze um 16:30“.
+  - Der Name der Grenze folgt deiner Einstellung (ab Werk 10 Stunden), etwa „9-Stunden-Grenze“ oder „Tagesgrenze 9:15 h“. Ist die Tagesgrenze abgeschaltet, steht keine Zeile.
+  - An freien Tagen (Wochenende, Feiertag, freier Teilzeit-Tag) steht groß „Frei“. Darunter stehen der Name des Feiertags und der „Nächster Arbeitstag“ mit seinem Tagessoll.
+  - Mit Arbeit oder laufender Uhr an einem freien Tag steht dort die gearbeitete Zeit mit „Kein Arbeitstag“, mit Freizeitkonto auch „zählt zum Freizeitkonto“.
+  - An einem Abwesenheitstag stehen die Art in großer Schrift, bis wann sie dauert („bis Fr 18.12.“) und der nächste Arbeitstag.
+- **Diese Woche:** Sie zeigt die Ist-Zeit der Woche, „von 40:00 in KW 48“, und den „Saldo bis heute“. Die Kachel auf der Seite Woche nennt dagegen den Saldo der ganzen Woche.
+  - Soll und Saldo zählen wie beim Gleitzeit-Konto erst ab seinem Beginn: ab den Startwerten, sonst ab dem ersten Eintrag, spätestens ab heute. Tage davor zählen nicht.
+  - Monat, Jahr und die Monatsdateien zählen das Soll genauso erst ab diesem Tag. Trägst du einen früheren Tag nach, beginnt das Konto ab diesem Tag.
+- **Gleitzeit:** Sie zeigt dein Konto, „Stand heute“ und die Kappung. Darunter steht der Gleitzeit-Verlauf der letzten 3 Wochen, links mit den Stunden (Nulllinie, oberste und unterste Stufe, wo Platz ist), unten mit dem Zeitraum. Läuft die Uhr, zählt sie hier mit. Die Kachel auf der Seite Woche zählt sie nicht mit (siehe [Gleitzeit-Verlauf](Bedienung-Zeiten-und-Stempeluhr#gleitzeit-verlauf)).
+- **Quote Monat** und **Quote Jahr** (etwa „Quote November“ und „Quote 2026“): je eine eigene Kachel.
+  - Links steht der Ring mit deiner Homeoffice-Quote in der Farbe der Ampel, mit der Spitze für deine Grenze.
+  - Rechts stehen Ampel-Wort, Satz und Zahlen, beim Jahr mit der Prognose zum Jahresende.
+  - Die Ampel sagt, wie viel Büro-Zeit bis Monatsende oder bis 31.12. noch nötig ist.
+  - Am Rechner steht Monat links und Jahr rechts, am Handy untereinander. Ab 1600 Pixel Fensterbreite stehen Quote Monat, Quote Jahr und die Konten in einer Reihe, wenn die Konten direkt auf die Quote folgen.
+  - Diese Kacheln gibt es nur mit Homeoffice und Büro, die Ampel darin nur mit Homeoffice-Grenze (siehe [Quote-Ampel](Bedienung-Homeoffice-Quote#quote-ampel)).
+- **Urlaub**, **Krank** und **Freizeitkonto** (Arbeit an Wochenende und Feiertag) stehen zusammen in einer Kachel mit Spalten. Urlaub zeigt den Rest, „von 39 übrig“, die Gleittage und, wenn eingeschaltet, die Familientage.
 
-Ganz unten in der App steht die Fußzeile in zwei Zeilen: „Version …“ und „Über die App · Datenschutz“, am Rechner dahinter „Tastenkürzel“, in der Windows-App „App beenden“. „Über die App“ öffnet die Startseite der Hilfe, „Datenschutz“ den Eintrag zum Datenschutz. Der Urheberhinweis (©) steht nur dort, nicht in der Fußzeile und nicht in den Exporten.
+Saldo und Verlauf gibt es nur mit dem Modul Gleitzeit. Bei **Freizeitkonto** öffnet ein Tipp die Seite **Abwesenheit → Sondertage** mit der Kachel Freizeitkonto. Am Handy stehen ab Werk Heute und Diese Woche nebeneinander, Gleitzeit darunter. Am Rechner stehen ab Werk Heute, Diese Woche und Gleitzeit in einer Reihe. Die Folge der Kacheln änderst du mit **Kacheln anpassen**.
+
+## Fußzeile
+
+Ganz unten in der App steht die Fußzeile in zwei Zeilen: „Version …“ und „Über die App · Datenschutz“. Am Rechner steht dahinter „Tastenkürzel“, in der Windows-App „App beenden“. „Über die App“ öffnet die Startseite der Hilfe, „Datenschutz“ den Eintrag zum Datenschutz. Der Urheberhinweis (©) steht nur oben auf der Hilfe-Startseite und im Datenschutz, nicht in der Fußzeile und nicht in den Exporten.
 
 ## Kacheln anpassen
 
-Welche Kacheln der Live-Stand zeigt und in welcher Folge, legst du selbst fest:
+Du legst selbst fest, welche Kacheln der Live-Stand zeigt und in welcher Folge:
 
-**Einstellungen → Aussehen**, Karte **Kacheln anpassen**
+**Einstellungen → Aussehen**, Kachel **Kacheln anpassen**
 
-![Einstellungen, Aussehen: Karte „Kacheln anpassen“ mit Pfeilen und Schaltern](bilder/uebersicht-anordnen-karte.jpg)
+![Einstellungen, Aussehen: Kachel „Kacheln anpassen“ mit Pfeilen und Schaltern](bilder/uebersicht-anordnen-karte.jpg)
 
-1. Jede Karte steht dort als Zeile. Ab Werk stehen unter der Karte „Heute“ die Kacheln in dieser Folge: Heute, Diese Woche, Gleitzeit, Zu tun, Jahreswechsel (im Januar), Quote Monat, Quote Jahr, Urlaub, Krank und Freizeitkonto. Es stehen nur Karten da, deren Modul an ist. Die Quote-Karten gibt es nur mit Homeoffice und Büro.
-2. Mit den Pfeilen **nach oben** und **nach unten** schiebst du eine Karte an die gewünschte Stelle. Am Rechner ziehst du sie auch am Griff links (sechs Punkte); mit der Maus erscheinen die Pfeile erst, wenn du auf die Zeile zeigst.
-3. Mit dem Schalter am Ende der Zeile blendest du eine Karte aus oder wieder ein.
-4. **Standard** stellt die Reihenfolge und alle Karten wie ab Werk her. Deine gespeicherte Anordnung bleibt, bis du **Standard** wählst.
+1. Jede Kachel steht dort als Zeile. Ab Werk stehen unter der Hauptkachel diese Kacheln, in dieser Folge: Heute, Diese Woche, Gleitzeit, Zu tun, Jahreswechsel (im Januar), Quote Monat, Quote Jahr, Urlaub, Krank und Freizeitkonto. Es stehen nur Kacheln da, deren Modul an ist. Die Quote-Kacheln gibt es nur mit Homeoffice und Büro.
+2. Mit den Pfeilen **nach oben** und **nach unten** schiebst du eine Kachel an die gewünschte Stelle. Am Rechner ziehst du sie auch am Griff links (sechs Punkte). Mit der Maus erscheinen die Pfeile erst, wenn du auf die Zeile zeigst.
+3. Mit dem Schalter am Ende der Zeile blendest du eine Kachel aus oder wieder ein.
+4. **Standard** stellt die Reihenfolge und alle Kacheln wie ab Werk her. Deine gespeicherte Anordnung bleibt, bis du **Standard** wählst.
 
-Schneller kommst du mit dem Knopf **Kacheln anpassen** (ein unauffälliger Knopf mit Regler-Symbol, mittig unter den Kacheln) hin: Er führt direkt zu **Einstellungen → Aussehen → Kacheln anpassen**. Die Zahl am Symbol des Live-Stands erscheint nur, wenn die Karte „Zu tun“ eingeblendet ist. Rote und gelbe Einträge von „Zu tun“ stehen dabei immer direkt unter der Karte **Heute**; reine Hinweise stehen an der Stelle, die du für „Zu tun“ gewählt hast (als Karte **Hinweise**, wenn oben schon Einträge stehen). Die Anordnung gilt nur auf diesem Gerät. Die Karte **Heute** mit der Stempeluhr steht immer über den Karten, die du anordnest. Nur auf der leeren App beim ersten Start stehen die Karten „Erster Start“ und „Erst einmal ausprobieren?“ noch darüber. Blendest du „Zu tun“ aus, ist es ganz aus: keine Einträge auf dem Live-Stand, auch keine roten, und keine Zahl am Symbol. Ob Monat oder Jahr über der Grenze liegen, zeigen die [Quote-Ampeln](Bedienung-Homeoffice-Quote#quote-ampel) in den beiden Quote-Karten. Die frühere Warnkarte „Jahres-Prognose über … %“ gibt es nicht mehr (entfernt am 29.11.2026). Deine Wahl aus älteren Versionen bleibt gültig: Ampel und Ring eines Zeitraums sind jetzt eine Karte. Sie ist nur ausgeblendet, wenn du früher jeden ihrer Teile ausgeblendet hattest. Am Rechner stehen ab Werk die Kacheln Heute, Diese Woche und Gleitzeit in einer Reihe. Das Band der laufenden Stempeluhr fehlt auf dem Live-Stand, dort zeigt die Karte **Heute** die laufende Zeit.
+Schneller kommst du mit dem Knopf **Kacheln anpassen** hin. Er ist unauffällig, hat ein Regler-Symbol und steht mittig unter den Kacheln. Er führt direkt zu **Einstellungen → Aussehen → Kacheln anpassen**.
 
-![Live-Stand mit Krank direkt unter der Karte Heute, Gleitzeit und Zu tun ausgeblendet](bilder/uebersicht-angeordnet.jpg)
+Gut zu wissen:
+
+- Die Anordnung gilt nur auf diesem Gerät.
+- Die Hauptkachel steht immer über den Kacheln, die du anordnest. Nur auf der leeren App beim ersten Start stehen die Kacheln „Erster Start“ und „Erst einmal ausprobieren?“ noch darüber.
+- **Zu tun:** Rote und gelbe Einträge stehen immer direkt unter der Hauptkachel. Reine Hinweise stehen an der Stelle, die du für „Zu tun“ gewählt hast, als Kachel **Hinweise**, wenn oben schon Einträge stehen. Die Zahl am Symbol des Live-Stands erscheint nur, wenn die Kachel „Zu tun“ eingeblendet ist. Blendest du „Zu tun“ aus, ist es ganz aus: keine Einträge auf dem Live-Stand, auch keine roten, und keine Zahl am Symbol.
+- Ob Monat oder Jahr über der Grenze liegen, zeigen die [Quote-Ampeln](Bedienung-Homeoffice-Quote#quote-ampel) in den beiden Quote-Kacheln. Die frühere Warnkachel „Jahres-Prognose über … %“ gibt es nicht mehr (entfernt am 29.11.2026).
+- Deine Wahl aus älteren Versionen bleibt gültig: Ampel und Ring eines Zeitraums sind jetzt eine Kachel. Sie ist nur ausgeblendet, wenn du früher jeden ihrer Teile ausgeblendet hattest.
+- Das Band der laufenden Stempeluhr fehlt auf dem Live-Stand. Dort zeigt die Hauptkachel die laufende Zeit.
+
+![Live-Stand mit Krank direkt unter der Hauptkachel, Gleitzeit und Zu tun ausgeblendet](bilder/uebersicht-angeordnet.jpg)
 
 ## Mit Beispieldaten ausprobieren (Demo)
 
-Auf dem leeren Live-Stand steht die Karte „Erst einmal ausprobieren?“ mit **Mit Beispieldaten ausprobieren** und **Eigene Regeln einrichten**. Sie erscheint, sobald du die Einrichtung „Erster Start“ abgeschlossen, übersprungen oder eine Vorlage gewählt hast, und nur, solange die App leer ist und nicht synchronisiert. Dasselbe gilt für die Karte **Demo-Modus** unter **Einstellungen**.
+Auf dem leeren Live-Stand steht die Kachel „Erst einmal ausprobieren?“ mit **Mit Beispieldaten ausprobieren** und **Eigene Regeln einrichten**. Sie erscheint, sobald du die Einrichtung „Erster Start“ abgeschlossen, übersprungen oder eine Vorlage gewählt hast. Sie erscheint nur, solange die App leer ist, nicht synchronisiert und keine Uhr läuft. Dasselbe gilt für die Kachel **Demo-Modus** unter **Einstellungen**.
 
-![Live-Stand der leeren App mit der Karte „Erst einmal ausprobieren?“](bilder/demo-angebot.jpg)
+![Live-Stand der leeren App mit der Kachel „Erst einmal ausprobieren?“](bilder/demo-angebot.jpg)
 
 - Die Demo nutzt eine eigene, getrennte Datenbank. Deine echten Daten bleiben unberührt.
 - Ihre Beispieltage sind zufällig und passen zu deinen Regeln: kein Homeoffice, wenn dein Profil keins hat, nur deine Arbeitstage, nichts aus abgeschalteten Modulen.
-- **Beispieldaten neu laden** (unter **Einstellungen**, Karte **Demo-Modus**) erzeugt neue zufällige Tage. Das passiert auch, wenn du ein anderes Profil wählst.
-- Regeln lassen sich in der Demo nicht ändern.
+- **Beispieldaten neu laden** (unter **Einstellungen**, Kachel **Demo-Modus**) erzeugt neue zufällige Tage. Das passiert auch von selbst, wenn sich deine Regeln (Profil) seit dem Füllen der Demo geändert haben. Vor dem Start steht in der Kachel **Demo starten**.
+- Regeln und Profile lassen sich in der Demo nicht ändern.
 - Oben steht ein Band „Demo-Modus“. **Demo beenden** führt zurück zu deinen echten Daten. Das geht auch hier:
 
-**Einstellungen**, Karte **Demo-Modus** → **Demo beenden**
+**Einstellungen**, Kachel **Demo-Modus** → **Demo beenden**
 
-![Einstellungen im Demo-Modus: Karte „Demo-Modus“ mit „Demo beenden“ und „Beispieldaten neu laden“](bilder/demo-modus-beenden.jpg)
+![Einstellungen im Demo-Modus: Kachel „Demo-Modus“ mit „Demo beenden“ und „Beispieldaten neu laden“](bilder/demo-modus-beenden.jpg)
 
 ## Rückgängig
 
-Kurz nach dem Speichern erscheint unten eine Leiste, zum Beispiel „Gespeichert.“, mit dem Knopf **Rückgängig**. Sie bleibt 15 Sekunden. Solange die Maus oder die Tastatur auf der Leiste ist, wartet sie. Am Rechner geht es auch mit **Strg+Z** (Mac: **⌘+Z**), wenn du nicht gerade in einem Feld schreibst.
+Kurz nach dem Speichern erscheint unten eine Leiste, zum Beispiel „Gespeichert.“, mit dem Knopf **Rückgängig**. Sie bleibt 15 Sekunden. Solange die Maus oder die Tastatur auf der Leiste ist, wartet sie. Danach bleibt sie noch 5 Sekunden, nach 55 Sekunden schließt sie immer. Am Rechner geht es auch mit **Strg+Z** (Mac: **⌘+Z**), wenn du nicht gerade in einem Feld schreibst.
 
 ![Leiste „Rückgängig“ unten nach dem Speichern](bilder/rueckgaengig.jpg)
 
@@ -210,7 +259,7 @@ Rückgängig gibt es nach diesen Schritten:
 
 Wer einen Tag oder einen Eintrag löscht, holt ihn 30 Tage lang aus dem Papierkorb zurück (siehe [Papierkorb](Bedienung-Daten-und-Sync#papierkorb)). Nach dem Leeren eines Tages oder dem Löschen eines Eintrags steht in der Leiste dazu **Papierkorb öffnen**. Rückgängig geht nur für den letzten Schritt. Regeln, Urlaubskonten, Wiederherstellen und das Ansparen von Urlaub nimmt Rückgängig nicht zurück.
 
-Hat sich ein Tag inzwischen geändert, meldet die App: „Rückgängig geht nicht mehr: Ein Tag wurde inzwischen geändert (z. B. durch das Synchronisieren).“ Nach einem Neustart oder an einem anderen Gerät ist Rückgängig abgelaufen. Solange Rückgängig möglich ist, wartet die Synchronisierung. **Jetzt synchronisieren** beendet das Warten sofort.
+Hat sich ein Tag inzwischen geändert, meldet die App: „Rückgängig geht nicht mehr: Ein Tag wurde inzwischen geändert (zum Beispiel beim Synchronisieren).“ Nach einem Neustart oder an einem anderen Gerät ist Rückgängig abgelaufen. Solange Rückgängig möglich ist, wartet das Synchronisieren. **Jetzt synchronisieren** beendet das Warten sofort.
 
 ## Neu in dieser Version
 
@@ -218,12 +267,22 @@ Nach einem Update zeigt die App einmal ein kurzes Blatt „Neu in dieser Version
 
 ![Blatt „Neu in dieser Version“ mit „Neuigkeiten im Wiki“, „Nicht mehr zeigen“ und „Schließen“](bilder/neu-hinweis.jpg)
 
-- **Neuigkeiten im Wiki** öffnet die Neuigkeiten, **Nicht mehr zeigen** schaltet den Hinweis ab, **Schließen** (oder **Esc**) schließt ihn.
+- **Neuigkeiten im Wiki** öffnet die Neuigkeiten, **Nicht mehr zeigen** schaltet den Hinweis ab, **Schließen** (oder **Escape**) schließt ihn.
 - Er kommt einmal je Version und Gerät, nicht auf einem neuen Gerät und nicht in der Demo. Liegt beim ersten Start nach dem Update gerade ein Blatt offen oder läuft die Demo, entfällt er für dieses Update.
-- Ein- und ausschalten: **Einstellungen → Aussehen**, Karte **Neu in dieser Version**. Dort steht auch der Link **Neuigkeiten im Wiki** (siehe [Einstellungen](Bedienung-Einstellungen#aussehen)).
+- Ein- und ausschalten: **Einstellungen → Aussehen**, Kachel **Neu in dieser Version**. Dort steht auch der Link **Neuigkeiten im Wiki** (siehe [Einstellungen](Bedienung-Einstellungen#aussehen)).
 - Den früheren Rundgang durch das Neue (mit **Weiter**, **Ansehen** und **Jetzt ansehen**) gibt es nicht mehr (entfernt am 29.11.2026). Der Rundgang für den Anfang bleibt.
 
-Am Handy blätterst du in Tag, Woche und Monat auch durch **Wischen** nach links und rechts. Die App wischt nur mit einem Finger, nicht beim Zoomen, nicht über markiertem Text und nicht in Bereichen, die selbst seitlich rollen.
+Auf Touch-Geräten blätterst du in Tag, Woche und Monat auch durch **Wischen** nach links und rechts. Das gilt für Finger und Stift. Eine Wischgeste zählt, wenn sie
+- mindestens 60 Pixel weit geht,
+- mindestens doppelt so weit waagrecht wie senkrecht geht,
+- schneller als 600 Millisekunden ist.
+
+Die App wischt nicht:
+- mit mehr als einem Finger (Zoomen),
+- über markiertem Text,
+- am Bildschirmrand (die äußeren 24 Pixel gehören den Zurück-Gesten des Geräts),
+- in Feldern, Tabellen, Bereichen, die selbst seitlich rollen, in den Reitern und in der Spalte des Tages,
+- bei offenem Blatt.
 
 ## Bedienung mit der Tastatur
 
@@ -231,11 +290,11 @@ Am Handy blätterst du in Tag, Woche und Monat auch durch **Wischen** nach links
 
   ![Monat mit Tastatur-Fokus auf einem Tag](bilder/tastatur-monat-fokus.jpg)
 - **Enter** oder die **Leertaste** öffnet den gewählten Tag. **Enter** springt im Tag zum nächsten Feld, im letzten Feld speichert es. **Strg+Enter** (Mac: **⌘+Enter**) speichert aus jedem Feld.
-- Im Bereich Zeit blättern die **Pfeiltasten** links und rechts, **T** springt zu heute, **N** trägt heute ein (fragt vorher, wenn du in der Spalte etwas geändert hast).
-- **K**, **G** und **P** öffnen die Stempeluhr für Kommen, Gehen und Pause (nach einer Pause: Weiter). Gebucht wird erst mit **Enter** im Blatt. **?** zeigt alle Kürzel. K, G, P und ? schaltest du unter **Einstellungen → Aussehen**, Karte **Tastenkürzel**, ab. Das gilt nur für dieses Gerät.
+- Im Bereich Zeit blättern die **Pfeiltasten** links und rechts. **T** springt zu heute (auch auf der Seite Spielraum). **N** trägt von jeder Seite aus heute ein und fragt vorher, wenn du in der Spalte etwas geändert hast. N gilt nicht in der Einrichtung.
+- **K**, **G** und **P** öffnen die Stempeluhr für Kommen, Gehen und Pause (nach einer Pause: Weiter). Gebucht wird erst mit **Enter** im Blatt. **?** zeigt alle Kürzel. K, G, P und ? schaltest du unter **Einstellungen → Aussehen**, Kachel **Tastenkürzel**, ab. Das gilt nur für dieses Gerät.
 
-  ![Blatt „Tastenkürzel“ mit Kommen K, Gehen G, Pause oder Weiter P, Heute eintragen N, Zu heute springen T, Blatt schließen Esc, Rückgängig Strg+Z und Diese Liste ?](bilder/tastatur-kuerzel-liste.jpg)
-- **Esc** schließt ein geöffnetes Blatt. Danach steht der Fokus wieder auf dem Knopf, der es geöffnet hat. Solange ein Blatt offen ist, bleibt **Tab** im Blatt.
+  ![Blatt „Tastenkürzel“ mit Kommen K, Gehen G, Pause oder Weiter P, Heute eintragen N, Zu heute springen T, Blatt schließen Escape, Rückgängig Strg+Z und Diese Liste ?](bilder/tastatur-kuerzel-liste.jpg)
+- **Escape** schließt ein geöffnetes Blatt. Danach steht der Fokus wieder auf dem Knopf, der es geöffnet hat. Solange ein Blatt offen ist, bleibt **Tab** im Blatt.
 - Der erste Druck auf **Tab** zeigt oben links **Zum Inhalt springen**. Damit überspringst du das Menü.
 
   ![Knopf „Zum Inhalt springen“ oben links nach dem ersten Tab](bilder/tastatur-zum-inhalt.jpg)
@@ -249,6 +308,16 @@ Ein Fehler in einem Feld wird am Feld angesagt, damit ihn ein Screenreader vorli
 
 Nur auf deinem Gerät, außer du richtest das Synchronisieren ein ([über GitHub](GitHub-Synchronisieren) oder [mit dem eigenen Server](Server-Docker-Synchronisieren)). Wie du sicherst, steht bei deiner Fassung: [Windows](Windows#sichern), [Android](Android#sichern), [iPhone, iPad und Browser](iPhone-iPad-Browser#sichern), [Server (Docker)](Server-Docker#sichern).
 
-Die App sendet keine Daten an Dritte. Die Windows- und die Android-App fragen bei GitHub nach der Nummer der neuesten Version, ohne Anmeldung: alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut), mit „Updates automatisch installieren“ täglich, auf **Jetzt auf Update prüfen** sofort. Eine neuere Version laden sie im Hintergrund, prüfen die Signatur und installieren sie beim nächsten Start. Ab Werk ist beides an, änderbar unter **Einstellungen → Über die App**, Karte „Neue Version“ (siehe [Über die App](Bedienung-Einstellungen#über-die-app)). Der Server (Docker) fragt nur für Admins und lädt nichts. Mehr dazu: [Datenschutz](Datenschutz).
+Die App sendet keine Daten an Dritte. Eine Ausnahme ist die Abfrage nach neuen Versionen:
 
-![Einstellungen, Über die App: Karte „Neue Version“ mit Schalter](bilder/neue-version-abfrage.jpg)
+- Die Windows- und die Android-App fragen bei GitHub nach der Nummer der neuesten Version, ohne Anmeldung.
+  - Sie fragen alle 30 Tage, nach einer Fehlantwort am nächsten Tag erneut.
+  - Mit „Updates automatisch installieren“ fragen sie täglich.
+  - **Jetzt auf Update prüfen** fragt sofort.
+- Eine neuere Version laden sie im Hintergrund, prüfen die Signatur und installieren sie beim nächsten Start.
+- Ab Werk ist beides an. Du änderst es unter **Einstellungen → Über die App**, Kachel „Neue Version“ (siehe [Über die App](Bedienung-Einstellungen#über-die-app)).
+- Der Server (Docker) fragt nur für Admins und lädt nichts.
+
+Mehr dazu: [Datenschutz](Datenschutz).
+
+![Einstellungen, Über die App: Kachel „Neue Version“ mit Schalter](bilder/neue-version-abfrage.jpg)

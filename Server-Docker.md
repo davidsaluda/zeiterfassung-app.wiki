@@ -1,8 +1,10 @@
 # Server (Docker)
 
-Die Zeiterfassung für eine oder mehrere Personen auf deinem eigenen Server, zum Beispiel einer NAS oder einem kleinen Linux-Rechner. Sie läuft in **einem Docker-Container**. Vorne steht der **Anmeldedienst** mit Benutzername oder E-Mail und Passwort. Dahinter startet er für jede Person einen eigenen Dienst mit eigenen Daten. Niemand sieht die Daten der anderen. Höchstens 20 Personen. Alles nur mit Python, ohne Zusatzpakete und ohne Cloud.
+Hier läuft die Zeiterfassung auf deinem eigenen Server, zum Beispiel einer NAS oder einem kleinen Linux-Rechner. Eine oder mehrere Personen können sie nutzen, höchstens 20. Die App läuft dort in **einem Docker-Container**.
 
-Jede Person nutzt die App danach im Browser. Windows- und Android-App und die Web-App am iPhone synchronisieren mit dem Server ([Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren)).
+Vorne steht der **Anmeldedienst**. Dort meldest du dich mit Benutzername oder E-Mail und Passwort an. Dahinter startet er für jede Person einen eigenen Dienst mit eigenen Daten. Niemand sieht die Daten der anderen. Alles läuft nur mit Python, ohne Zusatzpakete und ohne Cloud.
+
+Jede Person nutzt die App danach im Browser. Die Windows-App, die Android-App und die Web-App am iPhone synchronisieren mit dem Server ([Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren)).
 
 ## Was du brauchst
 
@@ -47,8 +49,12 @@ Neben `compose.yaml` gehören zwei Ordner, die du vor dem ersten Start selbst an
 
 **Anderer Server:** den entpackten Ordner dorthin legen, wo der Server Daten halten soll, zum Beispiel `/srv/zeiterfassung`.
 
-**Rechte:** Der Container läuft nicht als root, sondern als dein Benutzer am Server (Zeile `user` in `compose.yaml`, Nummern `PUID` und `PGID` aus `.env`, siehe [Eigene ID ermitteln](#eigene-id-ermitteln)). Er muss in `data/` und `ablage/` schreiben dürfen, darum gehören beide Ordner diesem Benutzer (nächster Abschnitt). `app/` und `anmeldedienst/` bindet der Container nur lesend ein (`:ro`), er muss sie nur lesen können. Startet der Container nicht und meldet sein Protokoll `Permission denied` unter `/app` oder `/anmeldedienst`, darf dein Benutzer die per Netzlaufwerk kopierten Dateien nicht lesen; dann im Ordner mit `compose.yaml` `sudo chmod -R o+rX app anmeldedienst` und neu erstellen. Die Daten liegen nie in `app/` oder `anmeldedienst/`.
- Seit 14.12.2026 sind alle Daten nur für deinen Benutzer lesbar (beim ersten Start einmal umgestellt, vorher gesichert). Liest eine Sicherungsaufgabe am Server als anderer Benutzer, gib ihr eigene Rechte oder lass sie als dein Benutzer laufen.
+**Rechte:** Der Container läuft nicht als root, sondern als dein Benutzer am Server. Die Nummern `PUID` und `PGID` stehen in `.env` und werden in der Zeile `user` in `compose.yaml` benutzt (siehe [Eigene ID ermitteln](#eigene-id-ermitteln)).
+
+- In `data/` und `ablage/` muss der Container schreiben dürfen. Darum gehören beide Ordner diesem Benutzer (nächster Abschnitt).
+- `app/` und `anmeldedienst/` bindet der Container nur lesend ein (`:ro`). Er muss sie nur lesen können. Die Daten liegen nie dort.
+- Startet der Container nicht und das Protokoll meldet `Permission denied` unter `/app` oder `/anmeldedienst`, darf dein Benutzer die per Netzlaufwerk kopierten Dateien nicht lesen. Führe dann im Ordner mit `compose.yaml` `sudo chmod -R o+rX app anmeldedienst` aus und erstelle das Projekt neu.
+- Seit 14.12.2026 sind alle Daten nur für deinen Benutzer lesbar. Das stellt der erste Start einmal um, nachdem er gesichert hat. Liest eine Sicherungsaufgabe am Server als anderer Benutzer, gib ihr eigene Rechte oder lass sie als dein Benutzer laufen.
 
 ### Ordner dem Benutzer geben
 
@@ -85,7 +91,7 @@ Die Datei mit einem Texteditor öffnen. Auf einer Synology: in File Station Rech
 | `dns` | Auskommentiert. Nur für Verbindungen zu GitHub (Synchronisieren über GitHub, Hinweis auf neue Versionen): Kann der Container `api.github.com` nicht auflösen, die Zeilen `# dns:` und `#   - <dns-ip>` einkommentieren und den eigenen DNS-Server eintragen, zum Beispiel `192.0.2.1`. |
 | `ANMELDEDIENST_PROFILE` | Auskommentiert, freiwillig. Ordner mit Profilen (`*.json`), die jede neue Person zusätzlich bekommt. Dazu auch die auskommentierte Zeile `# - ./profile-vorlage:/profile-vorlage:ro` unter `volumes` einkommentieren und den Ordner `profile-vorlage` neben `compose.yaml` anlegen, sonst findet der Container keine Profile. |
 | `volumes` `./data`, `./ablage` | Hier liegen die Daten. Nicht ändern, solange die Ordner neben `compose.yaml` liegen sollen. |
-| `user` | Der Container läuft als dein Benutzer (`PUID:PGID` aus `.env`), nicht als root. Nicht ändern; die Nummern stehen in `.env`, siehe [Eigene ID ermitteln](#eigene-id-ermitteln). Die Ordner `data` und `ablage` gehören diesem Benutzer, siehe [Ordner dem Benutzer geben](#ordner-dem-benutzer-geben). |
+| `user` | Der Container läuft als dein Benutzer (`PUID:PGID` aus `.env`), nicht als root. Nicht ändern. Die Nummern stehen in `.env`, siehe [Eigene ID ermitteln](#eigene-id-ermitteln). Die Ordner `data` und `ablage` gehören diesem Benutzer, siehe [Ordner dem Benutzer geben](#ordner-dem-benutzer-geben). |
 | `mem_limit`, `pids_limit` | Grenzen gegen Überlast (2 GB, 512 Prozesse), ausgelegt für bis zu 20 Personen. |
 | `logging` | Begrenzt das Docker-Log auf drei Dateien zu je 10 MB, sonst wächst es ohne Grenze. Nicht ändern. Gilt erst nach „Erstellen“ des Containers (Projekt neu erstellen). |
 
@@ -173,7 +179,7 @@ Danach `https://zeit.example.org` im Browser öffnen: Die Anmeldeseite muss ersc
 
 ### Was `/health` zeigt
 
-Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die letzte Nachtsicherung ist und wie viel Platz frei ist, sehen nur angemeldete Admins und Abfragen aus dem Container selbst. Für Abfragen aus dem Container klappt das nur, wenn `ANMELDEDIENST_PROXY` eingetragen ist; ohne den Eintrag bekommen sie die kurze Antwort (angemeldete Admins sehen immer alles), und beim Start steht ein Hinweis im Protokoll. Der Healthcheck von Docker ruft seit 16.12.2026 den Befehl `gesund` auf, der `/health` von innen liest. Der Container gilt als nicht gesund („unhealthy“), wenn ein Dienst nicht antwortet, die letzte Nachtsicherung über 36 Stunden zurückliegt oder weniger als 10 % Platz frei ist. Bei einem schon laufenden Server gilt das erst, wenn du den Container nach dem Update neu erstellst (`docker compose up -d`).
+Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die letzte Nachtsicherung ist und wie viel Platz frei ist, sehen nur angemeldete Admins und Abfragen aus dem Container selbst. Für Abfragen aus dem Container klappt das nur, wenn `ANMELDEDIENST_PROXY` eingetragen ist. Ohne den Eintrag bekommen sie die kurze Antwort (angemeldete Admins sehen immer alles), und beim Start steht ein Hinweis im Protokoll. Der Healthcheck von Docker ruft seit 16.12.2026 den Befehl `gesund` auf, der `/health` von innen liest. Der Container gilt als nicht gesund („unhealthy“), wenn ein Dienst nicht antwortet, die letzte Nachtsicherung über 36 Stunden zurückliegt oder weniger als 10 % Platz frei ist. Bei einem schon laufenden Server gilt das erst, wenn du den Container nach dem Update neu erstellst (`docker compose up -d`).
 
 ## Einrichten
 
@@ -183,7 +189,7 @@ Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die le
 2. **Benutzername oder E-Mail** eintragen: 3 bis 80 Zeichen, nur a bis z, 0 bis 9, Punkt, Unterstrich, Bindestrich, oder eine E-Mail-Adresse. Ohne eingerichteten E-Mail-Versand verschickt der Server keine E-Mails.
 3. **Anzeigename (freiwillig)** eintragen. Er steht in der App bei „Abmelden“ und in der Verwaltung.
 4. **E-Mail-Adresse (freiwillig, zum Anmelden)** eintragen, wenn du dich auch mit ihr anmelden willst.
-5. **Passwort** und **Passwort wiederholen** eintragen. Unter dem Feld steht, was das Passwort braucht (ab Werk mindestens 12 Zeichen mit Groß- und Kleinbuchstaben, Zahl und Sonderzeichen; siehe [Passwort-Regeln](Server-Docker-Admin#passwort-regeln)).
+5. **Passwort** und **Passwort wiederholen** eintragen. Unter dem Feld steht, was das Passwort braucht (ab Werk mindestens 12 Zeichen mit Groß- und Kleinbuchstaben, Zahl und Sonderzeichen, siehe [Passwort-Regeln](Server-Docker-Admin#passwort-regeln)).
 
    ![Anmeldeseite: Person anlegen mit Benutzername, Anzeigename, E-Mail-Adresse und Passwort](bilder/nas-neu-anlegen.jpg)
 
@@ -207,7 +213,7 @@ Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die le
   ![Anmeldeseite mit „Benutzername oder E-Mail“ und Passwort](bilder/nas-anmelden.jpg)
 
 - Die Anmeldung im Browser bleibt 30 Tage. Wer die Seite benutzt, verlängert sie, höchstens bis 90 Tage nach der Anmeldung. Sie übersteht einen Neustart des Servers.
-- **Abmelden** steht im Menü, in der Seitenleiste oder am Handy als Symbol oben neben dem Menü. Vorher fragt die App „Wirklich abmelden?“. Mit „Nicht mehr fragen“ fragt sie auf diesem Gerät nicht mehr; ab Werk fragt sie, änderbar unter **Einstellungen → Aussehen**, Karte „Rückfrage“.
+- **Abmelden** steht im Menü, im breiten Fenster in der Seitenleiste und unter **Einstellungen → Geräte und Anmeldung**, Kachel „Person“. Ein Symbol im Kopf gibt es nicht. Vorher fragt die App „Wirklich abmelden?“. Mit „Nicht mehr fragen“ fragt sie auf diesem Gerät nicht mehr. Ab Werk fragt sie. Ändern kannst du das unter **Einstellungen → Aussehen**, Kachel „Rückfrage“.
 
   ![Rückfrage „Wirklich abmelden?“ mit „Nicht mehr fragen“](bilder/nas-abmelden-frage.jpg)
 
@@ -215,18 +221,18 @@ Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die le
 
   ![Abmelden-Seite mit gesetztem Häkchen „Gemeinsamer Rechner: diesen Browser vergessen“](bilder/nas-abmelden-seite.jpg)
 
-- **Name ändern:** unter **Einstellungen → Geräte und Anmeldung**, Karte „Person“: Felder „Angezeigter Name“ (Knopf **Namen speichern**), „Benutzername“ (**Benutzernamen speichern**; mit E-Mail-Versand ohne @) und „E-Mail-Adresse zum Anmelden (freiwillig)“ (**E-Mail speichern**; leer lassen und speichern nimmt die Adresse weg). Mit der E-Mail-Adresse kannst du dich zusätzlich zum Benutzernamen anmelden. Deine Daten hängen an einer festen Kennung, darum bleibst du angemeldet und nichts geht verloren.
-- **Meinen Zugang löschen:** auf derselben Karte, nur mit deinem Passwort. Deine Daten liegen danach auf dem Server unter „Gelöschte Personen“; ein Admin kann sie dort wiederherstellen oder endgültig löschen.
+- **Name ändern:** unter **Einstellungen → Geräte und Anmeldung**, Kachel „Person“: Felder „Angezeigter Name“ (Knopf **Namen speichern**), „Benutzername“ (**Benutzernamen speichern**; mit E-Mail-Versand ohne @) und „E-Mail-Adresse zum Anmelden (freiwillig)“ (**E-Mail speichern**; leer lassen und speichern nimmt die Adresse weg). Mit der E-Mail-Adresse kannst du dich zusätzlich zum Benutzernamen anmelden. Deine Daten hängen an einer festen Kennung, darum bleibst du angemeldet und nichts geht verloren.
+- **Meinen Zugang löschen:** auf derselben Kachel, nur mit deinem Passwort. Deine Daten liegen danach auf dem Server unter „Gelöschte Personen“. Ein Admin kann sie dort wiederherstellen oder endgültig löschen.
 
-  ![Einstellungen, „Geräte und Anmeldung“: Karte „Person“ mit Namen, Benutzername, E-Mail-Adresse und „Meinen Zugang löschen“](bilder/nas-person-karte.jpg)
+  ![Einstellungen, „Geräte und Anmeldung“: Kachel „Person“ mit Namen, Benutzername, E-Mail-Adresse und „Meinen Zugang löschen“](bilder/nas-person-karte.jpg)
 
 - Das Passwort änderst du hier nicht. Bei Verlust setzt ein Admin es zurück ([Personen verwalten](Server-Docker-Admin#passwort-zurücksetzen-mit-einmal-code)).
-- **Passwort vergessen:** Mit eingerichtetem E-Mail-Versand steht der Link auf der Anmeldeseite. Benutzername oder E-Mail eintragen, dann kommt eine Mail an deine bestätigte Adresse. Ihr Link gilt 60 Minuten; dort legst du ein neues Passwort fest. Danach bist du überall abgemeldet und meldest deine Geräte neu an.
+- **Passwort vergessen:** Mit eingerichtetem E-Mail-Versand steht der Link auf der Anmeldeseite. Benutzername oder E-Mail eintragen, dann kommt eine Mail an deine bestätigte Adresse. Ihr Link gilt 60 Minuten. Dort legst du ein neues Passwort fest. Danach bist du überall abgemeldet und meldest deine Geräte neu an.
 - Eine neue E-Mail-Adresse gilt mit E-Mail-Versand erst, wenn du den Link in der Mail an sie bestätigst. Bis dahin bleibt die alte.
 
 ### So ist die Anmeldung geschützt
 
-- Nach 5 Fehlversuchen je eingegebenem Namen und je Adresse gibt es eine Sperre, die sich verdoppelt (höchstens 1 Stunde). Benutzername und E-Mail-Adresse derselben Person zählen dabei getrennt.
+- Nach 5 Fehlversuchen für denselben eingegebenen Namen gibt es eine Sperre von 30 Sekunden. Jede weitere Sperre dauert doppelt so lang, höchstens 1 Stunde. Benutzername und E-Mail-Adresse derselben Person zählen getrennt. Auch jede Adresse wird gezählt, dort aber erst ab 30 Fehlversuchen.
 
   ![Anmeldeseite mit der Meldung „Benutzername/E-Mail oder Passwort falsch.“](bilder/nas-anmelden-fehler.jpg)
 
@@ -248,7 +254,14 @@ Eine neue Version des Servers meldet die App im Browser selbst mit dem Band **Ne
 
 ![Band „Neue Version bereit“](bilder/nas-neue-version-bereit.jpg)
 
-**Hinweis auf neue Versionen (nur Admins):** Der Server fragt alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut) bei GitHub nach der Nummer der neuesten Version, erst nachdem ein Admin die App geöffnet hat. Gibt es eine neuere, steht es für Admins unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Server-Docker.zip` im Browser; installieren wie unter [Neue Version installieren](#neue-version-installieren). Der Server lädt und installiert nichts selbst. GitHub sieht dabei die IP-Adresse des Servers, sonst nichts. Abschalten (nur Admins): **Einstellungen → Über die App**, Karte „Neue Version“, Schalter „Nach einer neuen Version fragen“. Mit **Jetzt auf Update prüfen** in derselben Karte fragt der Server sofort bei GitHub nach, auch wenn der Schalter aus ist (höchstens einmal je Minute). Gibt es eine neuere Version, steht darunter der Link **Jetzt aktualisieren**, sonst „Aktuell. Du hast die neueste Version.“ Personen ohne Admin-Recht fragen mit dem Knopf nur den eigenen Server.
+**Hinweis auf neue Versionen (nur Admins):**
+
+- Der Server fragt erst, nachdem ein Admin die App geöffnet hat, und dann alle 30 Tage bei GitHub nach der Nummer der neuesten Version. Kommt eine Fehlantwort, fragt er am nächsten Tag erneut.
+- Gibt es eine neuere Version, steht sie für Admins unter **Zu tun** mit dem Knopf **Jetzt aktualisieren**. Der Knopf öffnet die neue `Zeiterfassung-Server-Docker.zip` im Browser. Installieren musst du selbst, siehe [Neue Version installieren](#neue-version-installieren). Der Server lädt und installiert nichts.
+- GitHub sieht dabei nur die IP-Adresse des Servers.
+- Abschalten (nur Admins): **Einstellungen → Über die App**, Kachel „Neue Version“, Schalter „Nach einer neuen Version fragen“.
+- Mit dem Knopf **Jetzt auf Update prüfen** in derselben Kachel fragt der Server sofort bei GitHub nach, auch bei ausgeschaltetem Schalter. Das geht höchstens einmal je Minute. Gibt es eine neuere Version, erscheint darunter der Link **Jetzt aktualisieren**. Sonst steht dort „Aktuell. Du hast die neueste Version.“
+- Personen ohne Admin-Recht fragen mit diesem Knopf nur den eigenen Server.
 
 Am iPhone die Adresse mit `/mobil/` am Ende zum Home-Bildschirm hinzufügen ([Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren#iphone-ipad-und-browser-am-server)).
 
@@ -265,7 +278,7 @@ Am iPhone die Adresse mit `/mobil/` am Ende zum Home-Bildschirm hinzufügen ([Se
 
 **Was jede Person macht:** in der App unter **Daten → Sicherung** mit **Sicherung herunterladen** ihre Daten als Datei laden. Mit **Wiederherstellen …** spielt sie eine Sicherungsdatei wieder ein. Der Stand davor wird vorher automatisch gesichert.
 
-![Daten → Sicherung: Karten „Sichern“ und „Wiederherstellen“](bilder/sicherung.jpg)
+![Daten → Sicherung: Kacheln „Sichern“ und „Wiederherstellen“](bilder/sicherung.jpg)
 
 **Ganzen Server wiederherstellen:**
 
@@ -296,7 +309,7 @@ Die Sync-Dateien auf dem Server sind mit dem Sync-Passwort verschlüsselt. Ohne 
 
 Fassungen bis 20261129.0537 liefen als root, ihre Dateien in `data/` und `ablage/` gehören deshalb root. Die neue `compose.yaml` läuft als dein Benutzer (`PUID:PGID`). Einmal umstellen:
 
-1. Projekt stoppen (Synology: *Container Manager → Projekt → zeiterfassung → Aktion → Stoppen*; sonst `docker compose down`).
+1. Projekt stoppen (Synology: *Container Manager → Projekt → zeiterfassung → Aktion → Stoppen*, sonst `docker compose down`).
 2. **`data/`, `ablage/` und deine `compose.yaml` sichern** (zum Beispiel als Kopie mit Datum daneben).
 3. [Eigene ID ermitteln](#eigene-id-ermitteln) und `.env` mit `PUID` und `PGID` neben `compose.yaml` legen.
 4. Aus der neuen `compose.yaml` beim Dienst `zeiterfassung` die Zeile `user` in deine übernehmen.

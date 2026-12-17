@@ -17,11 +17,11 @@ Du brauchst Windows 10 oder 11 mit 64 Bit. Geprüft ist die App unter Windows 11
 
 ## Einrichten
 
-Beim ersten Start zeigt der Live-Stand die Karte „Erster Start“.
+Beim ersten Start zeigt der Live-Stand die Kachel „Erster Start“.
 
 1. „Nutzt du die App schon auf einem anderen Gerät?“: **Nein, neu beginnen**. Hast du die App schon woanders, wähle **Ja, Daten holen**. Dann holst du alles per Synchronisieren, Regeln inklusive (siehe [Synchronisieren](#synchronisieren)).
 
-   ![Karte „Erster Start“ mit der Frage „Nutzt du die App schon auf einem anderen Gerät?“ und den Knöpfen „Nein, neu beginnen“ und „Ja, Daten holen“](bilder/einrichtung-anderes-geraet.jpg)
+   ![Kachel „Erster Start“ mit der Frage „Nutzt du die App schon auf einem anderen Gerät?“ und den Knöpfen „Nein, neu beginnen“ und „Ja, Daten holen“](bilder/einrichtung-anderes-geraet.jpg)
 
 2. „Wie arbeitest du?“ (nur wenn mindestens zwei Vorlagen eingeschaltet sind): **Nur Zeiterfassung**, **Mit Homeoffice-Grenze** oder **Büro + Homeoffice** wählen. Danach geht es von selbst weiter.
 
@@ -41,9 +41,9 @@ Gleitzeit-Stand, Urlaub und Regeln genau einstellen: [Erste Schritte](Bedienung-
 
 ## Bedienen
 
-- Die App startet mit dem **Live-Stand**. Welche Karten sie zeigt, legst du unter **Einstellungen → Aussehen** fest ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
+- Die App startet mit dem **Live-Stand**. Welche Kacheln sie zeigt, legst du unter **Einstellungen → Aussehen** fest ([Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
 - **Stempeluhr** auf dem Live-Stand: Kommen und Gehen, die Pause im Blatt der Stempeluhr. Oder Tage im **Monat** von Hand eintragen.
-- **Hilfe:** **Hilfe** in der Seitenleiste öffnet die Hilfe zu dieser Seite beim passenden Abschnitt; oben in der Hilfe sucht ein Suchfeld über alles.
+- **Hilfe:** **Hilfe** in der Seitenleiste öffnet die Hilfe zu dieser Seite beim passenden Abschnitt. Oben in der Hilfe sucht ein Suchfeld über alles.
 
   ![Die Seitenleiste mit dem Eintrag Hilfe](bilder/symbolleiste-hilfe.jpg)
 
@@ -58,8 +58,8 @@ Mehr dazu, in der Reihenfolge der Hilfe: [Erste Schritte](Bedienung-Erste-Schrit
 - Die App legt beim **ersten Start eines Tages** eine Sicherung im Datenordner an. Die letzten sieben bleiben. Diese Kopie liegt auf demselben Rechner und hilft nicht, wenn der Rechner kaputtgeht.
 - Unter **Daten → Sicherung** lädt **Sicherung herunterladen** die komplette Datenbank als Datei. Lege sie außerhalb des Rechners ab, zum Beispiel auf einem USB-Stick oder in deinem Cloud-Speicher.
 
-  ![Daten → Sicherung: Karten „Sichern“ und „Wiederherstellen“](bilder/sicherung.jpg)
-- **Wiederherstellen**: Karte „Wiederherstellen“, **Datei auswählen** (`.db`), dann **Wiederherstellen …**. Den jetzigen Stand sichert die App vorher automatisch.
+  ![Daten → Sicherung: Kacheln „Sichern“ und „Wiederherstellen“](bilder/sicherung.jpg)
+- **Wiederherstellen**: Kachel „Wiederherstellen“, **Datei auswählen** (`.db`), dann **Wiederherstellen …**. Den jetzigen Stand sichert die App vorher automatisch.
 - Eine Sicherung mit unmöglichen Tagen (zum Beispiel mehr als 24 Stunden) nimmt die App nicht an. Deine Daten bleiben dann unverändert.
 - **Zu tun** erinnert ohne Synchronisieren: gelb ab Werk nach 60 Tagen ohne Sicherung, rot nach dreimal so vielen Tagen, frühestens nach 180. Die Gelb-Grenze ist unter **Einstellungen → Arbeitszeit und Regeln** änderbar.
 - **Daten prüfen** (gleiche Seite) sucht Fehler in deinen Einträgen und ändert nichts. Vor dem Sichern lohnt sich ein Blick.
@@ -80,7 +80,7 @@ Mehrere Geräte auf denselben Stand bringen: unter **Daten → Synchronisieren**
 |---|---|
 | GitHub (eigenes Repo, von überall) | [Synchronisieren über GitHub](GitHub-Synchronisieren) |
 | Eigener Server (Docker) | [Windows und Android mit dem Server verbinden](Server-Docker-Synchronisieren#windows-und-android-mit-dem-server-verbinden) |
-| Cloud-Ordner: in der Karte „Cloud-Ordner“ den ganzen Pfad eintragen | [Cloud-Ordner](Synchronisieren#cloud-ordner) |
+| Cloud-Ordner: in der Kachel „Cloud-Ordner“ den ganzen Pfad eintragen | [Cloud-Ordner](Synchronisieren#cloud-ordner) |
 | Per Code mit einem anderen Gerät (gleiches WLAN oder VPN) | [Koppeln per Code](Synchronisieren#koppeln-per-code) |
 | Dieses Gerät als Speicherort für die anderen im Netz | [Speicherort im eigenen Netz](Synchronisieren#speicherort-im-eigenen-netz) |
 | iPhone oder iPad bedient diesen Rechner, ohne Synchronisieren | [iPhone am Windows-Rechner bedienen](Synchronisieren#iphone-am-windows-rechner-bedienen) |
@@ -89,7 +89,15 @@ Welcher Weg passt, wann synchronisiert wird und was bei Konflikten passiert: [Sy
 
 ## Neue Version installieren
 
-Die App aktualisiert sich selbst: Sie lädt eine neuere Version still im Hintergrund, prüft sie und tauscht ihren Ordner beim nächsten Start aus (Einzelheiten unter [Neue Version installieren](Bedienung-Daten-und-Sync#neue-version-installieren-windows-und-android)). Startet die neue Version nicht, läuft wieder die alte. Von Hand installierst du nur das erste Update von 20261206.2055 oder älter, mit ausgeschaltetem „Updates automatisch installieren“ oder wenn der Ordner der App nicht beschreibbar ist:
+Die App aktualisiert sich selbst. Sie lädt eine neuere Version still im Hintergrund und prüft sie. Beim nächsten Start tauscht sie ihren Ordner aus. Startet die neue Version nicht, läuft wieder die alte. Einzelheiten: [Neue Version installieren](Bedienung-Daten-und-Sync#neue-version-installieren-windows-und-android).
+
+Von Hand installierst du nur in diesen Fällen:
+
+- das erste Update von 20261206.2055 oder älter,
+- wenn „Updates automatisch installieren“ aus ist,
+- wenn der Ordner der App nicht beschreibbar ist.
+
+Dann so:
 
 1. App beenden.
 2. Die neue `Zeiterfassung-Windows.zip` aus den [Releases](https://github.com/davidsaluda/zeiterfassung-app/releases/latest) in einen eigenen, **neuen** Ordner entpacken, nicht über die alte Fassung.
@@ -98,9 +106,15 @@ Die App aktualisiert sich selbst: Sie lädt eine neuere Version still im Hinterg
 
 Synchronisierst du, bring alle Geräte auf dieselbe Version.
 
-**Hinweis auf neue Versionen:** Die App fragt bei GitHub nach der Nummer der neuesten Version: täglich, solange „Updates automatisch installieren“ an ist, sonst alle 30 Tage (nach einer Fehlantwort am nächsten Tag erneut). Installiert sie nicht selbst, steht die neue Version unter **Zu tun**, mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Windows.zip` im Browser; installieren wie oben. GitHub sieht dabei die IP-Adresse deines Rechners, sonst nichts von dir. Abschalten: **Einstellungen → Über die App**, Karte „Neue Version“, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“. Dort fragt **Jetzt auf Update prüfen** sofort nach (höchstens einmal je Minute).
+**Hinweis auf neue Versionen:** Die App fragt bei GitHub nach der Nummer der neuesten Version.
 
-![Karte „Zu tun“ mit dem Hinweis auf eine neue Version und dem Knopf „Jetzt aktualisieren“](bilder/zutun-neue-version.jpg) ![Einstellungen → Über die App, Karte „Neue Version“ mit den Schaltern „Nach einer neuen Version fragen“ und „Updates automatisch installieren“](bilder/einstellungen-neue-version.jpg)
+- Sie fragt täglich, solange „Updates automatisch installieren“ an ist. Sonst fragt sie alle 30 Tage. Nach einer Fehlantwort fragt sie am nächsten Tag erneut.
+- Installiert sie nicht selbst, steht die neue Version unter **Zu tun** mit dem Knopf **Jetzt aktualisieren**. Er öffnet die neue `Zeiterfassung-Windows.zip` im Browser. Installiere sie wie oben.
+- GitHub sieht dabei die IP-Adresse deines Rechners, sonst nichts von dir.
+- Abschalten: **Einstellungen → Über die App**, Kachel „Neue Version“, Schalter „Nach einer neuen Version fragen“ und „Updates automatisch installieren“.
+- Dort fragt **Jetzt auf Update prüfen** sofort nach, höchstens einmal je Minute.
+
+![Kachel „Zu tun“ mit dem Hinweis auf eine neue Version und dem Knopf „Jetzt aktualisieren“](bilder/zutun-neue-version.jpg) ![Einstellungen → Über die App, Kachel „Neue Version“ mit den Schaltern „Nach einer neuen Version fragen“ und „Updates automatisch installieren“](bilder/einstellungen-neue-version.jpg)
 
 ## Wo die Daten liegen
 
@@ -120,9 +134,14 @@ Synchronisierst du, bring alle Geräte auf dieselbe Version.
 
 Deine Daten bleiben dabei erhalten.
 
-**Welcher Browser zeigt das Fenster?** Normalerweise keiner: Die App öffnet ihr eigenes Fenster und fragt nichts. Nur wenn das eigene Fenster nicht geht, zeigt sie sich in einem installierten Browser. Hast du dann noch keinen gewählt und gibt es mindestens zwei, fragt sie auf dem Live-Stand „Welchen Browser bevorzugst du?“ (Microsoft Edge, Google Chrome, Firefox oder Standardbrowser als Tab). Ändern kannst du das unter **Einstellungen → Aussehen**, Karte **Browser für das Fenster der App** (nur ohne eigenes Fenster). Die Wahl gilt ab dem nächsten Start.
+**Welcher Browser zeigt das Fenster?** Normalerweise keiner: Die App öffnet ihr eigenes Fenster und fragt nichts.
 
-![Karte „Welchen Browser bevorzugst du?“ in der Windows-App](bilder/browser-wahl.jpg)
+- Nur wenn das eigene Fenster nicht geht, zeigt sie sich in einem installierten Browser.
+- Hast du dann noch keinen gewählt und gibt es mindestens zwei, fragt sie auf dem Live-Stand „Welchen Browser bevorzugst du?“. Du wählst Microsoft Edge, Google Chrome, Firefox oder Standardbrowser als Tab.
+- Ändern kannst du das unter **Einstellungen → Aussehen**, Kachel **Browser für das Fenster der App** (nur ohne eigenes Fenster).
+- Die Wahl gilt ab dem nächsten Start.
+
+![Kachel „Welchen Browser bevorzugst du?“ in der Windows-App](bilder/browser-wahl.jpg)
 
 **Wo sind meine Daten?** In `%LOCALAPPDATA%\Zeiterfassung` (siehe oben). Ein neuer Programmordner findet sie von selbst.
 

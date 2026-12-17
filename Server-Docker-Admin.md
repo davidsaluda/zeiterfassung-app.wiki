@@ -1,6 +1,6 @@
 # Server (Docker): Personen verwalten (Admin)
 
-Für Admins eines Servers mit Anmeldedienst ([Server (Docker)](Server-Docker)). Alles steht in der App im Browser unter **Einstellungen → Geräte und Anmeldung**, Karte **Personen verwalten**. Die Karte sehen nur Admins.
+Für Admins eines Servers mit Anmeldedienst ([Server (Docker)](Server-Docker)). Alles steht in der App im Browser unter **Einstellungen → Geräte und Anmeldung**, Kachel **Personen verwalten**. Die Kachel sehen nur Admins.
 
 Die zuerst angelegte Person ist Admin. Es bleibt immer mindestens ein Admin: Den letzten kannst du nicht herabstufen, sperren oder löschen.
 
@@ -42,7 +42,7 @@ Ohne den Code geht es nicht. Der Code gilt 72 Stunden. Ein falscher Code meldet 
 
   ![„Personen verwalten“: „Neu anlegen“ auf der Anmeldeseite: gesperrt, mit „Nur mit Einladung“ und „Für alle freigeben“](bilder/nas-neu-anlegen-freigeben.jpg)
 
-- Solange es offen ist, legen sich Personen auf der Anmeldeseite selbst an. Die Karte zeigt dann: „Offen: Wer die Anmeldeseite erreicht, kann sich selbst anlegen. Sperre das, wenn alle Personen angelegt sind.“
+- Solange es offen ist, legen sich Personen auf der Anmeldeseite selbst an. Die Kachel zeigt dann: „Offen: Wer die Anmeldeseite erreicht, kann sich selbst anlegen. Sperre das, wenn alle Personen angelegt sind.“
 - Gibt es noch keine Person, ist es immer offen.
 - Ab Werk ist es nach dem ersten Admin gesperrt, änderbar mit **Für alle freigeben** oder **Nur mit Einladung**.
 - **Nur mit Einladung:** Die Anmeldeseite zeigt dann keinen Weg zum Neu anlegen. Mit **Einladungs-Code erzeugen** bekommst du einen Code, der **einmal** und **7 Tage** gilt. Das Blatt zeigt ihn nur einmal, zusammen mit der Adresse der Seite. Gib beides der Person weiter. Sie trägt den Code im Feld **Einladungs-Code** ein, bevor sie ihre Angaben macht. Ein falscher, abgelaufener oder schon benutzter Code bekommt dieselbe Meldung und zählt als Fehlversuch. Offen sind höchstens 50 Codes zugleich, dann fällt der älteste weg.
@@ -67,12 +67,12 @@ Mit E-Mail-Versand bestätigen neue Personen ihre Adresse per Link, und auf der 
 4. **Speichern** wählen. Das gilt sofort, ohne Neustart.
 5. **Test-Mail an mich** wählen. Die Mail geht an deine eigene bestätigte Adresse, höchstens eine je 30 Sekunden.
 
-- Das Passwort liegt nur verschlüsselt auf deinem Server und wird nie angezeigt. Die Karte sagt nur, ob eines gespeichert ist. Feld leer lassen behält es; ändern sich Server, Port, Verschlüsselung oder Benutzer, musst du es neu eintragen. **Passwort entfernen** löscht es.
+- Das Passwort liegt nur verschlüsselt auf deinem Server und wird nie angezeigt. Die Kachel sagt nur, ob eines gespeichert ist. Feld leer lassen behält es. Ändern sich Server, Port, Verschlüsselung oder Benutzer, musst du es neu eintragen. **Passwort entfernen** löscht es.
 - Sicherungen des Datenordners enthalten das Passwort, verschlüsselt, mit dem Schlüssel daneben. Bewahre sie sicher auf.
 - Erlaubt sind nur die Ports 25, 465, 587 und 2525, nur verschlüsselt (SSL/TLS oder STARTTLS). Der Mail-Server darf nicht auf den Server selbst (localhost), eine Link-Local- oder eine Multicast-Adresse zeigen. Ein Mail-Server im eigenen Netz geht.
 - Gmail, iCloud und Yahoo brauchen ein **App-Passwort**, das normale Passwort geht dort nicht. Outlook.com und Microsoft 365 sind nicht nutzbar: Sie verlangen eine andere Anmeldung (OAuth2) und stehen ausgegraut in der Liste.
 - **E-Mail-Versand ausschalten** löscht die Einrichtung samt Passwort. Danach geht alles wieder ohne Mails.
-- Ist der Versand gestört (zum Beispiel das Passwort nicht mehr lesbar), zeigt die Karte den Grund, und „Neu anlegen“ bleibt zu, bis du das Passwort neu einträgst.
+- Ist der Versand gestört (zum Beispiel das Passwort nicht mehr lesbar), zeigt die Kachel den Grund, und „Neu anlegen“ bleibt zu, bis du das Passwort neu einträgst.
 
 ## Gelöschte Personen
 
@@ -87,18 +87,20 @@ Unter der Liste der Personen, Überschrift „Gelöschte Personen“ (der Papier
 
 ## Geräte
 
-Jede Person sieht ihre Geräte selbst unter **Einstellungen → Geräte und Anmeldung**, Karte **Angemeldete Geräte**, und meldet dort ein verlorenes ab. Admins beenden unter **Personen verwalten** mit **Überall abmelden** alle Anmeldungen einer Person. Höchstens **10 Apps** je Person. Kommt eine elfte dazu, fällt die älteste weg. Browser zählen nicht mit. Mehr: [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren#geräte-verwalten).
+Jede Person sieht ihre Geräte selbst unter **Einstellungen → Geräte und Anmeldung**, Kachel **Angemeldete Geräte**, und meldet dort ein verlorenes ab. Admins beenden unter **Personen verwalten** mit **Überall abmelden** alle Anmeldungen einer Person. Höchstens **10 Apps** je Person. Kommt eine elfte dazu, fällt die älteste weg. Browser zählen nicht mit. Mehr: [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren#geräte-verwalten).
 
-![Karte „Angemeldete Geräte“: nur dieser Browser, noch keine App angemeldet](bilder/nas-meine-geraete-leer.jpg)
+![Kachel „Angemeldete Geräte“: nur dieser Browser, noch keine App angemeldet](bilder/nas-meine-geraete-leer.jpg)
 
 ## Sperre nach Fehlversuchen
 
-- Nach 5 Fehlversuchen je eingegebenem Namen und je Adresse gibt es eine Sperre; Benutzername und E-Mail-Adresse derselben Person zählen getrennt. Jede weitere Sperre dauert doppelt so lang, höchstens 1 Stunde.
-- Auch je Adresse wird gezählt. Steht ein Proxy davor, muss `ANMELDEDIENST_PROXY` gesetzt sein ([Server (Docker): compose.yaml anpassen](Server-Docker#composeyaml-anpassen)). Sonst zählen alle Anfragen über den Proxy als eine Adresse.
-- Nach sehr vielen Fehlversuchen für einen Namen (aus allen Adressen zusammen) kommt die Person nur noch aus Netzen hinein, über die sie sich in den letzten 30 Tagen angemeldet hat, oder mit einem Browser, mit dem sie schon angemeldet war. Aus anderen Netzen (etwa unterwegs im Mobilnetz) erst nach der Wartezeit.
-- Hat eine Person noch kein Passwort („Passwort offen“), zählt auch die Anmeldung eines Geräts als Fehlversuch, genau wie ein falsches Passwort. Das Konto verrät sich dabei nicht: Meldung, Sperre und Rechenzeit sind bei jedem Konto gleich. Auch die Anmeldeseite zeigt ein offenes Konto nicht an: „Passwort festlegen“ erscheint erst nach dem gültigen Einmal-Code. Den gültigen Code hält keine Sperre auf; ein falscher Code zählt als Fehlversuch.
+- Nach 5 Fehlversuchen für denselben eingegebenen Namen gibt es eine Sperre von 30 Sekunden. Benutzername und E-Mail-Adresse derselben Person zählen getrennt. Jede weitere Sperre dauert doppelt so lang, höchstens 1 Stunde.
+- Auch jede Adresse wird gezählt, dort ab 30 Fehlversuchen. Steht ein Proxy davor, muss `ANMELDEDIENST_PROXY` gesetzt sein ([Server (Docker): compose.yaml anpassen](Server-Docker#composeyaml-anpassen)). Sonst zählen alle Anfragen über den Proxy als eine Adresse.
+- Gibt es für einen Namen 50 Fehlversuche (aus allen Adressen zusammen), kommt die Person nur noch von bekannten Adressen hinein. Bekannt ist eine Adresse, von der sie sich in den letzten 30 Tagen angemeldet hat, oder ein Browser, mit dem sie schon angemeldet war. Aus anderen Netzen (etwa unterwegs im Mobilnetz) geht es erst nach der Wartezeit.
+- Hat eine Person noch kein Passwort („Passwort offen“), zählt auch die Anmeldung eines Geräts als Fehlversuch, genau wie ein falsches Passwort.
+- Das Konto verrät sich dabei nicht: Meldung, Sperre und Rechenzeit sind bei jedem Konto gleich. Auch die Anmeldeseite zeigt ein offenes Konto nicht an. „Passwort festlegen“ erscheint erst nach dem gültigen Einmal-Code.
+- Den gültigen Code hält keine Sperre auf. Ein falscher Code zählt als Fehlversuch.
 - Das Anlegen vieler Personen von einer Adresse aus wird gebremst.
-- **Anmeldesperren ansehen und aufheben:** Unter **Personen verwalten**, Abschnitt **Anmeldesperren**, steht jede gesperrte Person mit „gesperrt bis“ und der Art der Sperre. **Sperre aufheben** löst nach der Rückfrage die Sperren aller Namen der Person; sie kann sich sofort wieder anmelden. Gesperrte unbekannte Namen und Adressen zeigt die App nur als Anzahl. Sperren einzelner Adressen bleiben und enden von selbst.
+- **Anmeldesperren ansehen und aufheben:** Unter **Personen verwalten**, Abschnitt **Anmeldesperren**, steht jede gesperrte Person mit „gesperrt bis“ und der Art der Sperre. **Sperre aufheben** löst nach der Rückfrage die Sperren aller Namen der Person. Sie kann sich sofort wieder anmelden. Gesperrte unbekannte Namen und Adressen zeigt die App nur als Anzahl. Sperren einzelner Adressen bleiben und enden von selbst.
 
   ![Abschnitt „Anmeldesperren“: ben, gesperrt bis 28.11.2026, mit „Sperre aufheben“, darunter „Außerdem gesperrt: 2 unbekannte Namen, 1 Adresse.“](bilder/nas-anmeldesperren.jpg)
 

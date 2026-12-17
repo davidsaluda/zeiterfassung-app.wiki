@@ -6,7 +6,7 @@ Die App gibt es als Programm für Windows und Android, als Web-App für iPhone, 
 
 Alle Anleitungen stehen hier im Wiki. Was sich mit jeder Version ändert, steht unter [Neuigkeiten](Neuigkeiten).
 
-![Die oberen Karten des Live-Stands am Rechner](bilder/uebersicht.jpg) ![Die oberen Karten des Live-Stands am Handy](bilder/handy-uebersicht.jpg)
+![Die oberen Kacheln des Live-Stands am Rechner](bilder/uebersicht.jpg) ![Die oberen Kacheln des Live-Stands am Handy](bilder/handy-uebersicht.jpg)
 
 ## Welcher Weg passt zu mir?
 
@@ -39,7 +39,7 @@ Die Seiten folgen den Gruppen der Hilfe in der App:
 | Häufige Fragen | [Häufige Fragen](Häufige-Fragen) | kurze Antworten auf die Fragen, die am öftesten kommen |
 | Erste Schritte | [Erste Schritte](Bedienung-Erste-Schritte) | erster Start, mitten im Jahr anfangen, Aufbau der App, Live-Stand, Kacheln anpassen, Demo, Rückgängig, Tastatur |
 | Zeiten buchen | [Zeiten und Stempeluhr](Bedienung-Zeiten-und-Stempeluhr) | Stempeluhr, Beginn korrigieren, Stempel-Taste, Gehen vergessen, über Mitternacht, Tag eintragen, Wochenziel, Pause, Gleitzeit |
-| Zeiten buchen | [Zu tun](Bedienung-Zu-tun) | die Karte mit Hinweisen auf dem Live-Stand |
+| Zeiten buchen | [Zu tun](Bedienung-Zu-tun) | die Kachel mit Hinweisen auf dem Live-Stand |
 | Abwesenheit | [Urlaub](Bedienung-Urlaub) | Urlaub, Angesparter Urlaub, Gleittage, Sondertage, Urlaub planen, Brückentage, Feiertage, Jahreswechsel |
 | Abwesenheit | [Krank](Bedienung-Krank) | Kranktage, Attest, Krank im Dienst |
 | Auswertung | [Homeoffice-Quote](Bedienung-Homeoffice-Quote) | Quote, Grenze, HO-Spielraum, Homeoffice-Übersicht, Jahresrückblick |
@@ -52,16 +52,17 @@ Die Seiten folgen den Gruppen der Hilfe in der App:
 
 ## Was die App kann
 
-- Stempeluhr (Kommen, Gehen, Pause nach einstellbarer Pausenregel) mit „Beginn korrigieren“ und Rückfrage, wenn du Gehen vergessen hast, oder Zeiten von Hand eintragen; über Mitternacht nur, wenn du es einschaltest. Je Tag zeigt eine Leiste, woraus die Pause besteht
-- Live-Stand mit Karte Heute und Kacheln für Heute, Diese Woche und Gleitzeit mit Verläufen, dazu die Quote als Ring für Monat und Jahr
+- Stempeluhr (Kommen, Gehen, Pause nach einstellbarer Pausenregel) mit „Beginn korrigieren“ und einer Rückfrage, wenn du Gehen vergessen hast. Du trägst Zeiten auch von Hand ein. Über Mitternacht geht es nur, wenn du es einschaltest. Je Tag zeigt eine Leiste, woraus die Pause besteht
+- Live-Stand mit Hauptkachel zum Stempeln und den Kacheln Heute, Diese Woche und Gleitzeit mit Verläufen, dazu die Quote als Ring für Monat und Jahr
+- Notiz zu jedem Tag (freier Text, höchstens 300 Zeichen), auch in der Suche zu finden
 - Woche mit Wochenziel, Monat und Jahresrückblick mit Soll, Ist und Saldo
 
-  ![Karte „Diese Woche“ mit Balken, Ist, Soll und Saldo](bilder/home-wochenziel.jpg)
+  ![Kachel „Diese Woche“ mit Balken, Ist, Soll und Saldo](bilder/home-wochenziel.jpg)
 - Gleitzeit-Konto mit Verlauf und Freizeitkonto (Arbeit an Wochenenden und Feiertagen)
 - Urlaub mit Übertrag und Angespartem Urlaub, Gleittage, Familientage, Urlaubsplanung und Vorschläge für Brückentage (ab 1. November auch für das Folgejahr)
-- Krank und Attest, auch mehrere Tage am Stück (die App erinnert, wenn ein Attest fehlt), Sonderurlaub, Kind krank, Dienstbefreiung (ganzer Tag oder stundenweise, zum Beispiel ein Arzttermin)
+- Krank und Attest, auch mehrere Tage am Stück (die App erinnert, wenn ein Attest fehlt), Sonderurlaub, Kind krank, Dienstbefreiung (ganzer Tag oder stundenweise, zum Beispiel ein Feuerwehreinsatz)
 - Homeoffice-Quote mit einstellbarer Grenze, oder ohne Grenze, ohne Homeoffice oder nur Homeoffice
-- Monatsnachweis für den Arbeitgeber mit Unterschrift (Ort und Datum wählbar, auf Wunsch zweite Unterschrift; ab Werk nur im Profil „Nur Büro“ an)
+- Monatsnachweis für den Arbeitgeber mit Unterschrift (Ort und Datum wählbar, auf Wunsch zweite Unterschrift, ab Werk nur im Profil „Nur Büro“ an)
 - Homeoffice-Übersicht und Export als PDF, Excel und CSV, Monatsnachweis auch als Word, dazu Kalender (.ics)
 - Feiertage aller 16 Bundesländer, eigene freie Tage
 - Kacheln des Live-Stands nach eigenem Wunsch anpassen
@@ -84,5 +85,5 @@ Die Seiten folgen den Gruppen der Hilfe in der App:
 
 ## Lizenz
 
-Die Zeiterfassung steht unter der PolyForm Noncommercial License 1.0.0 ([LICENSE](https://github.com/davidsaluda/zeiterfassung/blob/main/LICENSE)). Den Quelltext findest du auf GitHub: [github.com/davidsaluda/zeiterfassung](https://github.com/davidsaluda/zeiterfassung). In der App steht der Link unter *Hilfe → Über diese App*. Das ist „Source Available“, nicht Open Source nach OSI: Lesen, Nutzen, Ändern und Weitergeben sind nur für nicht-gewerbliche Zwecke erlaubt (zum Beispiel privat, Forschung, Bildung, gemeinnützige Einrichtungen, Behörden); gewerbliche Nutzung ist nicht erlaubt. Die Zeile „Required Notice“ in `LICENSE` bleibt in jeder Kopie erhalten. Ohne Gewähr. Beiträge sind willkommen über Issues und Pull Requests.
+Die Zeiterfassung steht unter der PolyForm Noncommercial License 1.0.0 ([LICENSE](https://github.com/davidsaluda/zeiterfassung/blob/main/LICENSE)). Den Quelltext findest du auf GitHub: [github.com/davidsaluda/zeiterfassung](https://github.com/davidsaluda/zeiterfassung). In der App steht der Link unter *Hilfe → Über diese App*. Das ist „Source Available“, nicht Open Source nach OSI: Lesen, Nutzen, Ändern und Weitergeben sind nur für nicht-gewerbliche Zwecke erlaubt (zum Beispiel privat, Forschung, Bildung, gemeinnützige Einrichtungen, Behörden). Gewerbliche Nutzung ist nicht erlaubt. Die Zeile „Required Notice“ in `LICENSE` bleibt in jeder Kopie erhalten. Ohne Gewähr. Beiträge sind willkommen über Issues und Pull Requests.
 

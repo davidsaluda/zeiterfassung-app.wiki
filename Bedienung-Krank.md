@@ -6,21 +6,39 @@
 
 ![Abwesenheit → Krank mit Krankheitsphasen](bilder/krankmeldungen.jpg)
 
-Einen Kranktag trägst du im Tag mit dem Knopf **Krank** und **Speichern** ein. Mehrere Tage am Stück trägst du auf der Seite **Krank** mit **Krank eintragen** ein: im Kalender den ersten und den letzten Tag tippen, rückwirkend oder bis 7 Tage im Voraus; das Attest-Datum ist freiwillig. Wochenenden, Feiertage und freie Tage lässt die App aus, Tage mit Arbeitszeit, Urlaub, „Krank im Dienst“ und die Tage der laufenden Uhr bleiben, wie sie sind. Danach zeigt eine Vorschau „Im Zeitraum“ und „Neue Kranktage“ und nennt die übersprungenen Tage. **Eintragen** speichert ohne Rückfrage; in der Leiste danach macht **Rückgängig** es wieder rückgängig. Gibst du ein Attest-Datum an, trägt die App es auch an Kranktagen nach, die schon eingetragen sind.
+Einen einzelnen Kranktag trägst du im Tag-Blatt mit dem Knopf **Krank** und **Speichern** ein.
+
+Mehrere Tage am Stück trägst du auf der Seite **Krank** mit **Krank eintragen** ein:
+
+1. Tippe im Kalender den ersten und den letzten Tag. Du kannst rückwirkend eintragen oder bis 7 Tage im Voraus.
+2. Das Attest-Datum ist freiwillig. Gibst du eins an, trägt die App es auch an Kranktagen nach, die schon eingetragen sind.
+3. Eine Vorschau zeigt „Im Zeitraum“ und „Neue Kranktage“ und nennt die übersprungenen Tage.
+4. **Eintragen** speichert ohne Rückfrage. In der Leiste danach macht **Rückgängig** es wieder rückgängig.
+
+Diese Tage lässt die App aus oder ändert sie nicht:
+
+- Wochenenden, Feiertage und freie Tage lässt sie aus.
+- Tage mit Arbeitszeit, Urlaub und „Krank im Dienst“ bleiben, wie sie sind.
+- Die Tage der laufenden Uhr bleiben ebenfalls, wie sie sind.
 
 ![Tag-Blatt mit der Schnellwahl, darunter „Krank“](bilder/tag-schnellwahl-krank.jpg)
 
 ![Blatt „Krank eintragen“: erster und letzter Tag im Kalender gewählt](bilder/krank-eintragen.jpg)
 
-- Oben zeigt die Karte „Kranktage“ mit dem Jahr die Zahlen: Kranktage, mit und ohne Attest, Krank im Dienst (kein Kranktag) und bei Startwerten die Tage „aus Startwerten“. Darunter stehen die Krankheitsphasen des Jahres.
+- Oben zeigt die Kachel „Kranktage“ mit dem Jahr die Zahlen: Kranktage, mit und ohne Attest, Krank im Dienst (kein Kranktag) und bei Startwerten die Tage „aus Startwerten“. Darunter stehen die Krankheitsphasen des Jahres. Hat ein Tag der Phase eine Notiz, steht sie unter der Phase (siehe [Notiz zum Tag](Bedienung-Zeiten-und-Stempeluhr#notiz-zum-tag)).
 - Zusammenhängende Kranktage bilden eine **Phase**. Wochenenden und freie Tage unterbrechen sie nicht.
-- Bis 3 Tage geht es ohne Attest. Ab dem 4. Tag trägst du das **Attest-Datum** ein: auf der Seite **Krank** mit **Attest-Datum eintragen** an der Phase, oder im Tag: **Krank** tippen, dann das Feld **Attest abgegeben am** darunter. Es gilt für alle zusammenhängenden Kranktage; ein gelöschtes Datum entfernt es für die ganze Folge. Beim Eintragen mehrerer Tage kannst du das Attest-Datum gleich mitgeben. Ein Tag mit der Art **Krank mit Attest** zählt auch ohne Datum als Attest.
+- Bis 3 Tage geht es ohne Attest. Ab dem 4. Tag trägst du das **Attest-Datum** ein. Das geht an zwei Stellen:
+
+  - Auf der Seite **Krank** mit **Attest-Datum eintragen** an der Phase.
+  - Im Tag-Blatt: **Krank** tippen, dann das Feld **Attest abgegeben am** darunter.
+
+  Das Datum gilt für alle zusammenhängenden Kranktage. Ein gelöschtes Datum entfernt es für die ganze Folge. Beim Eintragen mehrerer Tage kannst du das Attest-Datum gleich mitgeben. Ein Tag mit der Art **Krank mit Attest** zählt auch ohne Datum als Attest.
 
 ![Tag-Blatt: „Art des Tages“ (①) und „Attest abgegeben am“ (②)](bilder/tag-krank-attest.jpg)
 
-- Fehlt das Attest, steht ein Hinweis in [Zu tun](Bedienung-Zu-tun) mit **Attest eintragen**. Er führt zur Seite **Krank**. Dort springt **Zur Phase …** zur ersten Phase ohne Attest. **Attest-Datum eintragen** öffnet ein Blatt mit dem Feld **Attest abgegeben am**; **Speichern** trägt es für alle Tage der Phase ein. Den Knopf gibt es an jeder Phase mit „Attest fehlt“ oder „ohne Attest“. Eine Phase, die im Vorjahr begann und noch läuft, zählt mit. Für abgeschlossene vergangene Phasen warnt die App nicht.
+- Fehlt das Attest, steht ein Hinweis in [Zu tun](Bedienung-Zu-tun) mit dem Knopf **Attest eintragen**. Er führt zur Seite **Krank**. Dort springt **Zur Phase …** zur ersten Phase ohne Attest. **Attest-Datum eintragen** öffnet ein Blatt mit dem Feld **Attest abgegeben am**. **Speichern** trägt das Datum für alle Tage der Phase ein. Den Knopf gibt es an jeder Phase mit „Attest fehlt“ oder „ohne Attest“. Eine Phase, die im Vorjahr begann und noch läuft, zählt mit. Für abgeschlossene vergangene Phasen warnt die App nicht.
 
-![Karte „Zu tun“: „4 Tage krank ohne Attest“ mit Knopf zur Seite Krank](bilder/zutun-attest-fehlt.jpg)
+![Kachel „Zu tun“: „4 Tage krank ohne Attest“ mit Knopf zur Seite Krank](bilder/zutun-attest-fehlt.jpg)
 
 - Kranktage zählen nur an deinen Arbeitstagen. Ein Eintrag an einem freien Tag steht mit „zählt nicht (kein Arbeitstag)“ in der Liste.
 
@@ -30,7 +48,7 @@ Einen Kranktag trägst du im Tag mit dem Knopf **Krank** und **Speichern** ein. 
 
 ![Seite „Krank“ mit grauen Einträgen „vor Beginn der Erfassung“](bilder/krank-vor-beginn.jpg)
 
-- In der [Homeoffice-Übersicht](Bedienung-Homeoffice-Quote#homeoffice-übersicht) stehen die Kranktage einzeln mit Attest-Datum. Im [Monatsnachweis](Bedienung-Exporte#monatsnachweis) stehen sie als „abwesend“ ohne Stunden und ohne Anmerkung.
+- In der [Homeoffice-Übersicht](Bedienung-Homeoffice-Quote#homeoffice-übersicht) stehen die Kranktage einzeln mit Attest-Datum. Im [Monatsnachweis](Bedienung-Exporte#monatsnachweis) stehen sie als „abwesend“, ohne Stunden. Eine Notiz zum Tag steht dort an diesen Tagen nie.
 
 Sonderurlaub und Kind krank sind eigene Arten, keine Kranktage (siehe [Sonderurlaub und Kind krank](Bedienung-Urlaub#sonderurlaub-und-kind-krank)).
 
