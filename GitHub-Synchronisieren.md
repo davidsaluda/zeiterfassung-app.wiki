@@ -70,7 +70,7 @@ Ist noch nichts eingerichtet:
 4. **Token:** das kopierte Token einsetzen, dann **Weiter**.
 
    ![Schritt 2 von 4: Repo und Token für GitHub](bilder/sync-einrichten-github.jpg)
-5. „Sync-Passwort festlegen“ (entfällt, wenn schon ein Passwort festgelegt ist, z. B. das Passwort der Sicherung): Passwort zweimal eingeben, **Weiter**.
+5. „Sync-Passwort festlegen“, bei schon vorhandenen Sync-Dateien im Repo „Sync-Passwort eingeben“ (entfällt, wenn schon ein Passwort festgelegt ist, z. B. das Passwort der Sicherung): Passwort zweimal eingeben, auf einem weiteren Gerät dasselbe wie auf den anderen, **Weiter**.
 
    ![Schritt 3 von 4: Sync-Passwort festlegen](bilder/sync-einrichten-passwort.jpg)
 6. „Zum ersten Mal synchronisieren“: **Jetzt synchronisieren**, danach **Fertig**.

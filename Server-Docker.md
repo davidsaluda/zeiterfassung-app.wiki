@@ -173,7 +173,7 @@ Danach `https://zeit.example.org` im Browser öffnen: Die Anmeldeseite muss ersc
 
 ### Was `/health` zeigt
 
-Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die letzte Nachtsicherung ist und wie viel Platz frei ist, sehen nur angemeldete Admins und Abfragen aus dem Container selbst. Für Abfragen aus dem Container klappt das nur, wenn `ANMELDEDIENST_PROXY` eingetragen ist; ohne den Eintrag bekommen sie die kurze Antwort (angemeldete Admins sehen immer alles), und beim Start steht ein Hinweis im Protokoll. Der Healthcheck von Docker braucht nur den Status, ihm reicht die kurze Antwort.
+Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die letzte Nachtsicherung ist und wie viel Platz frei ist, sehen nur angemeldete Admins und Abfragen aus dem Container selbst. Für Abfragen aus dem Container klappt das nur, wenn `ANMELDEDIENST_PROXY` eingetragen ist; ohne den Eintrag bekommen sie die kurze Antwort (angemeldete Admins sehen immer alles), und beim Start steht ein Hinweis im Protokoll. Der Healthcheck von Docker ruft seit 16.12.2026 den Befehl `gesund` auf, der `/health` von innen liest. Der Container gilt als nicht gesund („unhealthy“), wenn ein Dienst nicht antwortet, die letzte Nachtsicherung über 36 Stunden zurückliegt oder weniger als 10 % Platz frei ist. Bei einem schon laufenden Server gilt das erst, wenn du den Container nach dem Update neu erstellst (`docker compose up -d`).
 
 ## Einrichten
 
@@ -191,11 +191,11 @@ Von außen nennt `/health` nur, ob alles läuft, und die Version. Wie alt die le
 
 ### Weitere Personen
 
-- Auf einem neu eingerichteten Server ist „Neu anlegen“ nach der ersten Person **geschlossen**. Der Admin öffnet es unter **Einstellungen → Geräte und Anmeldung → Personen verwalten**, Zeile „„Neu anlegen“ auf der Anmeldeseite“, Knopf **Freigeben**.
+- Auf einem neu eingerichteten Server ist „Neu anlegen“ nach der ersten Person **geschlossen**. Der Admin öffnet es unter **Einstellungen → Geräte und Anmeldung → Personen verwalten**, Zeile „„Neu anlegen“ auf der Anmeldeseite“, mit **Für alle freigeben** oder mit **Nur mit Einladung** (siehe [„Neu anlegen“ freigeben, sperren oder nur mit Einladung](Server-Docker-Admin#neu-anlegen-freigeben-sperren-oder-nur-mit-einladung)).
 
   ![Anmeldeseite: „Neu anlegen ist gerade abgeschaltet.“](bilder/nas-neu-anlegen-gesperrt.jpg)
 
-- Dann legt sich jede Person auf der Anmeldeseite mit **Neu anlegen** selbst an.
+- Ist es für alle frei, legt sich jede Person auf der Anmeldeseite mit **Neu anlegen** selbst an. Mit „nur mit Einladung“ geht das nur mit einem Einladungs-Code des Admins.
 - Hat der Admin den [E-Mail-Versand](Server-Docker-Admin#e-mail-versand-einrichten) eingerichtet, ist die E-Mail-Adresse Pflicht und der Benutzername hat kein @. Die Person bekommt eine Mail mit einem Link, der 24 Stunden gilt. Erst wenn sie dort ihr Passwort eingibt und bestätigt, entsteht der Zugang. Die Antwort auf der Anmeldeseite ist für jede Adresse gleich.
 - Sind alle da: dort **Sperren** wählen. Sonst kann jeder, der die Seite erreicht, eine Person anlegen.
 - Jede Person hat eigene Daten, eigene Regeln und eigene Geräte. Mehr für Admins: [Server (Docker): Personen verwalten](Server-Docker-Admin).

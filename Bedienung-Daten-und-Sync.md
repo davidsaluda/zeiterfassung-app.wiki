@@ -49,7 +49,7 @@ Eine Kopie auf demselben Gerät hilft nicht, wenn das Gerät kaputtgeht. Lege di
 
 4. Die App prüft die Datei vorher. Ist sie beschädigt, abgeschnitten oder keine Sicherung dieser App, lehnt sie ab. Deine Daten bleiben dann, wie sie sind.
 5. Danach meldet die App, wie viele Tage sie eingespielt hat. Sieh dir einen bekannten Tag und die Seite **Jahr** an und starte [Daten prüfen](#daten-prüfen).
-6. Synchronisierst du, gilt der eingespielte Stand danach auf allen Geräten: Die anderen Geräte übernehmen ihn beim nächsten Synchronisieren, Tage, die es in der Sicherung nicht gibt, verschwinden auch dort. Hat ein anderes Gerät inzwischen etwas geändert, das dieses Gerät noch nicht kannte, erscheint das als Konflikt, und du entscheidest selbst. Eine laufende Stempeluhr endet beim Wiederherstellen, ohne die Zeit zu buchen.
+6. Synchronisierst du, gilt der eingespielte Stand danach auf allen Geräten: Die anderen Geräte übernehmen ihn beim nächsten Synchronisieren, Tage, die es in der Sicherung nicht gibt, verschwinden auch dort. Hat ein anderes Gerät inzwischen etwas geändert, das dieses Gerät noch nicht kannte, erscheint das als Konflikt, und du entscheidest selbst.
 7. Lief gerade eine Stempeluhr, beendet das Wiederherstellen sie. Die App meldet dann: „Die laufende Stempeluhr (seit hh:mm Uhr) ist beendet. Bitte die Zeit seit dem Kommen nachtragen.“
 8. Falsche Sicherung erwischt? Unter **Stand vor dem letzten Wiederherstellen** lädst du den Stand davor herunter und spielst ihn genauso wieder ein.
 
@@ -89,7 +89,7 @@ Die Android-App und die Web-App ohne Server legen eine **verschlüsselte** Kopie
 
 ![Android: Karte „Sichern“ mit „Verschlüsselte Sicherung“ und „Passwort der Sicherung“, automatisch sichern](bilder/sicherung-verschluesselt-android.jpg)
 
-1. **Cloud-Ordner wählen** antippen und in der Ordnerauswahl des Geräts einen Ordner wählen. Die App darf nur in diesen einen Ordner schreiben. Die Übertragung in die Cloud macht dein Gerät, nicht die App.
+1. **Cloud-Ordner wählen** antippen und in der Ordnerauswahl des Geräts einen Ordner wählen. Die App darf nur in diesen einen Ordner schreiben. Die Übertragung in die Cloud macht dein Gerät, nicht die App. Derselbe Ordner gilt fürs [Synchronisieren](Synchronisieren#cloud-ordner); die Wahl schaltet dort **Automatisch synchronisieren** ein, außer du hast den Schalter schon selbst ausgeschaltet.
 2. Unter „Passwort der Sicherung“ ein Passwort eintragen (mindestens 12 Zeichen), wiederholen, **Passwort festlegen**. Ein älteres, kürzeres Passwort (ab 8 Zeichen) gilt weiter, wenn es zu deinen vorhandenen Sync-Dateien passt. Notiere es an einem sicheren Ort. Synchronisierst du, ist es zugleich das Sync-Passwort.
 3. **Automatisch sichern** einschalten (geht erst mit Passwort) und unter **Wie oft** wählen: täglich, wöchentlich oder bei jeder Änderung. Hat sich nichts geändert, entsteht keine neue Datei.
 4. Unter **Aufbewahren** wählen, wie viele Sicherungen bleiben: 3, 7, 14 oder 30. Ältere löscht die App selbst, aber nur die dieses Geräts.
@@ -112,6 +112,7 @@ Der Knopf prüft alle deine Einträge. Er ändert nichts. Er sucht:
 - Urlaub, Gleittag oder Familientag in einer Zeit ohne Stunden, etwa in der Elternzeit
 - Dienstbefreiung an einem freien Tag, stundenweise Dienstbefreiung an einem Tag mit ganztägiger Art, oder mehr stundenweise Dienstbefreiung als Tagessoll minus gearbeitete Zeit
 - Einträge, die sich mit der laufenden Stempeluhr überschneiden (kommen per Synchronisieren von einem anderen Gerät); ändere den Tag, sonst lehnt **Gehen** die doppelte Zeit ab
+- eine Stempeluhr, die beim Synchronisieren weichen musste, weil auf einem anderen Gerät schon eine Uhr lief (es gilt das frühere Kommen); der Fund bleibt, bis du die Zeit nachgetragen oder ihn ignoriert hast
 - mehr Urlaub als Anspruch und Übertrag, oder mehr Angesparter Urlaub als auf dem Konto
 
 Jeder Fund ist ein Link zum Tag oder zur Seite. Arbeit am Wochenende ist kein Fund, sie gehört aufs Freizeitkonto. Die App zeigt höchstens 500 Funde.
@@ -157,7 +158,7 @@ Die Windows- und die Android-App aktualisieren sich selbst. Sie fragen bei GitHu
 ![Einstellungen → Über die App, Karte „Neue Version“ mit den Schaltern „Nach einer neuen Version fragen“ und „Updates automatisch installieren“](bilder/neue-version-schalter.jpg)
 
 1. Gibt es eine neuere Version, lädt die App sie still im Hintergrund, nur von GitHub und höchstens 64 MB.
-2. Vor dem Installieren prüft sie Größe, Prüfsumme und die Signatur des Entwicklers. Sie nimmt nur eine neuere Version, nie eine ältere.
+2. Vor dem Installieren prüft sie Größe, Prüfsumme und die Signatur des Entwicklers. Die Signatur gilt, wenn sie mit dem Schlüssel des Entwicklers oder mit dessen Ersatzschlüssel für den Notfall gemacht ist (ab der Version nach 20261216.0028). Vor jeder Prüfung macht die App einen Selbsttest der Prüfung mit einem guten und einem falschen Fall und lädt die Prüfbibliothek nur von festen Orten der App. Sie nimmt nur eine neuere Version, nie eine ältere.
 3. Beim nächsten Start installiert sie die neue Version. Danach steht einmal „Neue Version installiert“. Deine Daten bleiben.
 4. Nicht warten? In der Karte **Neue Version** steht „Version … ist geladen und geprüft.“ mit dem Knopf **Jetzt installieren**.
 
@@ -205,7 +206,7 @@ Synchronisieren heißt: Alle deine Geräte haben denselben Stand. Unter Windows 
 
 Die Seite hat oben die Karte „Mit anderen Geräten synchronisieren“ (Wege, Passwort, „Jetzt synchronisieren“) und darunter je Thema eine eigene Karte: Konflikte, Cloud-Ordner, Eigener Server als Speicherort, Im selben Netz, GitHub als Speicherort und Geräte koppeln. Ist noch kein Speicherort eingerichtet, stehen die Karten der Speicherorte über der Hauptkarte, und unter **Jetzt synchronisieren** steht der Grund, warum der Knopf noch gesperrt ist. Ein Fehler beim Speichern einer Angabe steht am Feld. Ist ein Speicherort eingerichtet, steht oben die Statuszeile mit **Jetzt synchronisieren**, darunter die eingerichteten Speicherorte. Die Liste der Wege und die übrigen Speicherorte findest du dann unter **Anderen Speicherort einrichten**.
 
-Danach läuft es von selbst: nach Änderungen, beim Öffnen, beim Zurückkehren in die App und sonst alle 15 Minuten. Die Web-App synchronisiert nur, solange sie offen ist. Eilt es, tippe auf das Sync-Symbol oben oder auf **Jetzt synchronisieren**.
+Danach läuft es von selbst: nach Änderungen (die Web-App auch sofort beim Sperren des Handys), beim Öffnen, beim Zurückkehren in die App und sonst alle 15 Minuten (Windows und Android prüfen den eigenen Server jede Minute). Neben dem Sync-Symbol steht die Uhrzeit des letzten Synchronisierens. Die Web-App synchronisiert nur, solange sie offen ist. Eilt es, tippe auf das Sync-Symbol oben oder auf **Jetzt synchronisieren**.
 
 Alles Schritt für Schritt:
 

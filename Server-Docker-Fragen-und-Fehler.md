@@ -11,7 +11,7 @@ Alle Meldungen des Servers mit Anmeldedienst ([Server (Docker)](Server-Docker)) 
 | „Für \<Name\> ist noch kein Passwort festgelegt. Bitte jetzt eines festlegen.“ | Kommt nach einem gültigen Einmal-Code. Das neue Passwort zweimal eintragen und **Passwort festlegen und anmelden** wählen. |
 | Eine gesperrte Person kann sich nicht anmelden (Meldung wie bei falschem Passwort). | Ein Admin wählt bei dir **Entsperren**. Ein Gerät, das sich bei gesperrtem Konto anmelden will, bekommt die Meldung unter [Synchronisieren mit dem Server](#synchronisieren-mit-dem-server). |
 | „Gerade kann sich hier niemand anmelden.“ | Alle Personen sind gesperrt. Ist „Neu anlegen“ offen, steht darunter der Knopf **Neu anlegen**. Sonst den Zugang wiederherstellen wie unter [Alle Admins ausgesperrt](Server-Docker-Admin#alle-admins-ausgesperrt). |
-| „Neu anlegen ist gerade abgeschaltet. Bitte bei einer Person melden, die hier verwaltet.“ | Ein Admin wählt **Freigeben** bei „Neu anlegen“ (auf neuen Servern ist es nach dem ersten Admin gesperrt). |
+| „Neu anlegen ist gerade abgeschaltet. Bitte bei einer Person melden, die hier verwaltet.“ | Ein Admin wählt bei „Neu anlegen“ **Für alle freigeben** oder **Nur mit Einladung** (auf neuen Servern ist es nach dem ersten Admin gesperrt). Bei „nur mit Einladung“ gibt er der Person die Adresse und einen Einladungs-Code. |
 | „Von hier wurden gerade zu viele Personen angelegt. Bitte später noch einmal versuchen.“ | Später noch einmal. |
 | „Es sind schon 20 Personen angelegt, mehr geht nicht.“ | Grenze erreicht. Eine nicht mehr gebrauchte Person löschen. |
 | „Diesen Benutzernamen kann man nicht nehmen. Bitte einen anderen wählen.“ | Einen anderen Benutzernamen wählen. Dieselbe Meldung kommt beim Ändern in der Karte „Person“. |
@@ -59,7 +59,7 @@ Alle Meldungen des Servers mit Anmeldedienst ([Server (Docker)](Server-Docker)) 
 
 Diese Meldungen zeigen Windows- und Android-App nach **Adresse speichern** (am Feld „Adresse des Servers“ in der Karte „Eigener Server als Speicherort“) oder in der Statuszeile unter **Daten → Synchronisieren**. Einrichten: [Server (Docker): Geräte synchronisieren](Server-Docker-Synchronisieren).
 
-![Android: Hinweis „Dieses Gerät ist beim Server abgemeldet … Bitte mit Benutzername oder E-Mail und Passwort neu anmelden.“](bilder/sync-server-abgemeldet.jpg)
+![Android: Hinweis „Dieses Gerät ist beim Server abgemeldet …“](bilder/sync-server-abgemeldet.jpg)
 
 | Meldung | Abhilfe |
 |---|---|
@@ -77,7 +77,7 @@ Unter dem Feld für die Adresse steht der Stand dauerhaft, bis er behoben ist:
 | Hinweis | Abhilfe |
 |---|---|
 | „Der Server verlangt eine Anmeldung: Benutzername oder E-Mail und Passwort eintragen und „Adresse speichern“ wählen.“ | Wie oben. |
-| „Dieses Gerät ist beim Server abgemeldet (Passwort geändert oder Gerät entfernt). Bitte mit Benutzername oder E-Mail und Passwort neu anmelden.“ | Benutzername oder E-Mail und Passwort eintragen, **Adresse speichern**. |
+| „Dieses Gerät ist beim Server abgemeldet (Passwort geändert oder unter „Angemeldete Geräte“ abgemeldet). Bitte mit Benutzername oder E-Mail und Passwort neu anmelden.“ | Benutzername oder E-Mail und Passwort eintragen, **Adresse speichern**. |
 | „Zu viele Anmeldeversuche. Bitte später noch einmal versuchen.“ | Warten. |
 | „Dem Zertifikat des Servers vertraut dieses Gerät nicht. Adresse prüfen oder das Zertifikat auf diesem Gerät einrichten.“ | Wie oben beim Zertifikat. |
 

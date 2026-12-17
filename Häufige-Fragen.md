@@ -16,7 +16,7 @@ Es lässt sich nicht zurückholen, von niemandem. Setze auf einem Gerät ein neu
 
 ## Wird mein Resturlaub ins neue Jahr übertragen?
 
-Ja, der Resturlaub geht von selbst ins nächste Jahr, den Übertrag kannst du unter **Abwesenheit → Urlaub → Erweitert** von Hand korrigieren. Er gilt nur bis zu einer Frist, die vom Dienstverhältnis abhängt, und „Zu tun“ erinnert sechs Wochen vorher. Bei Beamten in Bayern spart die App den Rest nach dem 30.06. selbst an (Modul „Angesparter Urlaub“). Mehr: [Urlaub](Bedienung-Urlaub).
+Ja, der Resturlaub geht von selbst ins nächste Jahr, den Übertrag kannst du unter **Abwesenheit → Urlaub → Erweitert** von Hand korrigieren. Er gilt nur bis zu einer Frist, die vom Dienstverhältnis abhängt, und „Zu tun“ erinnert sechs Wochen vorher. Bei Beamten in Bayern spart die App selbst an, was am 30.06. übrig ist, höchstens 15 Tage; der Rest verfällt (Modul „Angesparter Urlaub“). Mehr: [Urlaub](Bedienung-Urlaub).
 
 ## Was heißt Krank im Dienst?
 

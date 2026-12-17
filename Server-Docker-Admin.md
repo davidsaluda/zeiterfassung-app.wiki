@@ -36,15 +36,16 @@ Jede Person hat ein Aufklappfeld **E-Mail-Adresse zum Anmelden** (leer: keine) m
 
 Ohne den Code geht es nicht. Der Code gilt 72 Stunden. Ein falscher Code meldet „Benutzername/E-Mail oder Passwort falsch.“ und zählt als Fehlversuch. Ist der Code verloren oder abgelaufen, setzt du noch einmal zurück: Der neue Code macht den alten ungültig.
 
-### „Neu anlegen“ freigeben oder sperren
+### „Neu anlegen“ freigeben, sperren oder nur mit Einladung
 
-- Zeile „„Neu anlegen“ auf der Anmeldeseite“, Knopf **Freigeben** oder **Sperren**.
+- Zeile „„Neu anlegen“ auf der Anmeldeseite“: Sie nennt den Zustand (gesperrt, nur mit Einladung, für alle frei) und hat die Knöpfe für die beiden anderen: **Sperren**, **Nur mit Einladung**, **Für alle freigeben**.
 
-  ![„Personen verwalten“: „Neu anlegen“ gesperrt mit Knopf „Freigeben“](bilder/nas-neu-anlegen-freigeben.jpg)
+  ![„Personen verwalten“: „Neu anlegen“ auf der Anmeldeseite: gesperrt, mit „Nur mit Einladung“ und „Für alle freigeben“](bilder/nas-neu-anlegen-freigeben.jpg)
 
 - Solange es offen ist, legen sich Personen auf der Anmeldeseite selbst an. Die Karte zeigt dann: „Offen: Wer die Anmeldeseite erreicht, kann sich selbst anlegen. Sperre das, wenn alle Personen angelegt sind.“
 - Gibt es noch keine Person, ist es immer offen.
-- Ab Werk ist es nach dem ersten Admin gesperrt, änderbar mit **Freigeben**.
+- Ab Werk ist es nach dem ersten Admin gesperrt, änderbar mit **Für alle freigeben** oder **Nur mit Einladung**.
+- **Nur mit Einladung:** Die Anmeldeseite zeigt dann keinen Weg zum Neu anlegen. Mit **Einladungs-Code erzeugen** bekommst du einen Code, der **einmal** und **7 Tage** gilt. Das Blatt zeigt ihn nur einmal, zusammen mit der Adresse der Seite. Gib beides der Person weiter. Sie trägt den Code im Feld **Einladungs-Code** ein, bevor sie ihre Angaben macht. Ein falscher, abgelaufener oder schon benutzter Code bekommt dieselbe Meldung und zählt als Fehlversuch. Offen sind höchstens 50 Codes zugleich, dann fällt der älteste weg.
 
 ## Passwort-Regeln
 

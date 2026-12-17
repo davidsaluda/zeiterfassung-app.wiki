@@ -45,8 +45,10 @@ Gleitzeit-Stand, Urlaub und Regeln genau einstellen: [Erste Schritte](Bedienung-
 
   ![Handy: Hilfe, über das Menü von der Seite Woche geöffnet, beim passenden Abschnitt aufgeklappt](bilder/handy-hilfe-zur-seite.jpg)
 
-- **Kurzbefehle:** Halte das App-Symbol gedrückt. Dort stehen **Kommen Homeoffice**, **Kommen Büro** und **Gehen**. Du kannst sie auch als eigenes Symbol auf den Startbildschirm ziehen.
-- **Widget:** Auf dem Startbildschirm zeigt das Widget **Stempeluhr**, seit wann die Uhr läuft, mit Knöpfen für Kommen und Gehen ([mehr](Bedienung-Zeiten-und-Stempeluhr#widget-android)). Es bucht nie selbst.
+- **Kurzbefehle:** Halte das App-Symbol gedrückt. Dort stehen **Kommen Homeoffice**, **Kommen Büro**, **Gehen**, **Pause** und **Weiter** (manche Startbildschirme zeigen nur die ersten vier). Du kannst sie auch als eigenes Symbol auf den Startbildschirm ziehen.
+- **Widget:** Auf dem Startbildschirm zeigt das Widget **Stempeluhr**, seit wann die Uhr läuft und ab wann dein Tagessoll erreicht ist („Soll um 16:30“), mit Knöpfen für Kommen, Pause, Weiter und Gehen ([mehr](Bedienung-Zeiten-und-Stempeluhr#widget-android)). Es bucht nie selbst.
+- **Benachrichtigung bei laufender Uhr:** Eine leise Meldung mit Gehen und Pause, solange die Uhr läuft; startet ein anderes Gerät die Uhr und der Sync übernimmt sie, kommt einmal „Kommen um 07:45 auf Laptop – die Uhr läuft auch hier“. Du schaltest sie unter **Einstellungen → Aussehen** ab ([mehr](Bedienung-Zeiten-und-Stempeluhr#benachrichtigung-solange-die-uhr-läuft-android)).
+- **PDF und Dateien speichern:** Exporte (auch das PDF) und die Sicherungsdatei speichert die App über den Speichern-Dialog von Android. Dort wählst du Ort und Namen; vorgeschlagen wird ein Name mit **Zeiterfassung-** vorn.
 - **Gehen vergessen?** Läuft die Stempeluhr nach dem Ende der Regelarbeitszeit und hat sie vor diesem Ende begonnen, kommt eine Benachrichtigung, auch bei geschlossener App ([mehr](Bedienung-Zeiten-und-Stempeluhr#benachrichtigung-gehen-vergessen-android)).
 - **Oben im Kopf:** Am Handy stehen oben rechts **Suche**, **Synchronisieren** (Wolke: grün = alles synchron, rot = etwas zu tun) und das **Menü**; darin stehen **Hell/Dunkel**, **Zum heutigen Tag** und **Hilfe zu …**.
 - **Zu tun** auf dem Live-Stand sagt, was fehlt: Sicherung, Attest, neue Version.
@@ -60,7 +62,7 @@ Die App legt eine **verschlüsselte** Kopie aller Daten (AES-256) in einen Ordne
 
 ![Android: Abschnitt „Verschlüsselte Sicherung“ der Karte „Sichern“](bilder/handy-sicherung-android.jpg)
 
-1. **Cloud-Ordner wählen** antippen. Es öffnet sich die Ordnerauswahl des Geräts. Wähle einen Ordner in deinem Cloud-Speicher oder einen Ordner auf dem Gerät. Die App darf nur in diesen einen Ordner schreiben. Die Übertragung in die Cloud macht dein Gerät, nicht die App.
+1. **Cloud-Ordner wählen** antippen. Es öffnet sich die Ordnerauswahl des Geräts. Wähle einen Ordner in deinem Cloud-Speicher oder einen Ordner auf dem Gerät. Die App darf nur in diesen einen Ordner schreiben. Die Übertragung in die Cloud macht dein Gerät, nicht die App. Derselbe Ordner gilt fürs [Synchronisieren](Synchronisieren#cloud-ordner); die Wahl schaltet dort **Automatisch synchronisieren** ein, außer du hast den Schalter schon selbst ausgeschaltet.
 2. Unter „Passwort der Sicherung“ ein Passwort eintragen (mindestens 12 Zeichen), wiederholen, **Passwort festlegen**. Notiere es sicher, getrennt vom Handy, zum Beispiel im Passwort-Manager. Synchronisierst du, ist es zugleich das Sync-Passwort.
 3. **Automatisch sichern** einschalten (geht erst mit Passwort) und unter **Wie oft** wählen: täglich, wöchentlich oder bei jeder Änderung. Hat sich nichts geändert, entsteht keine neue Datei.
 4. Unter **Aufbewahren** wählen, wie viele Sicherungen bleiben: 3, 7, 14 oder 30.
@@ -75,7 +77,7 @@ Die App legt eine **verschlüsselte** Kopie aller Daten (AES-256) in einen Ordne
 
 Weitere Wege:
 
-- **Sicherung herunterladen** (Karte „Sichern“, Abschnitt „Datenbank als Datei“) speichert die Datenbank unverschlüsselt als Datei.
+- **Sicherung herunterladen** (Karte „Sichern“, Abschnitt „Datenbank als Datei“) speichert die Datenbank unverschlüsselt als Datei, über den Speichern-Dialog von Android.
 - Ist die Android-Sicherung im Google-Konto eingeschaltet, nimmt sie die Datenbank zusätzlich mit. Ab Android 9 geht das nur mit Bildschirmsperre, die Kopie ist dann verschlüsselt. Ohne Sperre gibt es keine Kopie, dann zählt die Sicherung im Ordner. Unter Android 7 und 8 sichert Google die App gar nicht, auch nicht beim Umzug per Kabel; dort zählt nur die Sicherung im Ordner.
 - **Zu tun** erinnert ohne Synchronisieren: gelb ab Werk nach 60 Tagen ohne Sicherung, rot nach dreimal so vielen Tagen, frühestens nach 180. Die Gelb-Grenze ist unter **Einstellungen → Arbeitszeit und Regeln** änderbar.
 - **Daten prüfen** sucht Fehler in deinen Einträgen und ändert nichts.

@@ -26,7 +26,7 @@ Einen Kranktag trägst du im Tag mit dem Knopf **Krank** und **Speichern** ein. 
 
 ![Seite „Krank“ mit einer Phase am Wochenende: „zählt nicht (kein Arbeitstag)“](bilder/krank-phase-frei.jpg)
 
-- Einträge vor „Erfassung gültig ab“ bleiben grau sichtbar mit „vor Beginn der Erfassung“ und zählen nicht.
+- Einträge vor „Erfassung gültig ab“ bleiben grau sichtbar mit „vor Beginn der Erfassung“ und zählen nicht. Liegt das ganze Jahr vor dem Erfassungsbeginn (Erfassung gültig ab, sonst dein erster Eintrag), zeigt die Seite nur „Vor dem Erfassungsbeginn (TT.MM.JJJJ) – hier gibt es noch nichts zu zählen.“
 
 ![Seite „Krank“ mit grauen Einträgen „vor Beginn der Erfassung“](bilder/krank-vor-beginn.jpg)
 

@@ -39,10 +39,10 @@ Ist noch nichts eingerichtet, führt dich die App in vier Schritten:
 3. Schritt 2: die Angaben des Wegs eintragen, dann **Weiter** (beim Koppeln: **Koppeln**).
 
    ![Schritt 2 von 4 am Beispiel „Eigener Server“](bilder/sync-einrichten-server.jpg)
-4. Schritt 3 „Sync-Passwort festlegen“: Passwort zweimal eingeben, **Weiter**. Ist schon ein Passwort da (zum Beispiel vom Koppeln), fällt der Schritt weg.
+4. Schritt 3 „Sync-Passwort festlegen“: Passwort zweimal eingeben, **Weiter**. Liegen am Speicherort schon Sync-Dateien deiner anderen Geräte, heißt der Schritt „Sync-Passwort eingeben“: Gib dann dasselbe Passwort ein wie dort. Ist auf diesem Gerät schon ein Passwort festgelegt (zum Beispiel vom Koppeln), fällt der Schritt weg.
 
    ![Schritt 3 von 4: Sync-Passwort festlegen](bilder/sync-einrichten-passwort.jpg)
-5. Schritt 4 „Zum ersten Mal synchronisieren“: **Jetzt synchronisieren**, danach **Fertig**.
+5. Schritt 4 „Zum ersten Mal synchronisieren“: **Jetzt synchronisieren**, danach **Fertig**. Kann die App dabei die Datei eines anderen Geräts nicht lesen, zeigt sie ein Feld für das Sync-Passwort. Dort das Passwort deiner anderen Geräte eingeben und noch einmal **Jetzt synchronisieren**.
 
    ![Schritt 4 von 4: Zum ersten Mal synchronisieren](bilder/sync-einrichten-erste.jpg)
 
@@ -152,7 +152,7 @@ Ohne Server, ohne GitHub und ohne Synchronisieren: Das iPhone oder iPad öffnet 
 
 - Das Handy zeigt und ändert direkt die Daten des Rechners. Es gibt nichts zu synchronisieren.
 - Es geht nur, solange die App am Rechner läuft.
-- Der Zugang gilt am Handy 7 Tage nach der letzten Nutzung. Danach den Code noch einmal scannen.
+- Der Zugang gilt am Handy 7 Tage nach der letzten Nutzung, spätestens aber 30 Tage nach dem Scannen. Danach den Code noch einmal scannen.
 - **Die Verbindung ist nicht verschlüsselt.** Nur im eigenen WLAN oder VPN nutzen. **Den Code niemandem zeigen:** Wer ihn hat, kann im selben Netz deine Zeiten lesen und ändern.
 - Der Code gilt 10 Minuten und nur für ein Handy. Danach zeigt die Karte von selbst einen neuen.
 - Unter **Verbundene Handys** stehen alle Handys mit „verbunden seit“ und „zuletzt benutzt“. **Handy abmelden** sperrt ein Handy sofort; es kommt erst mit einem neuen QR-Code wieder herein.
@@ -174,13 +174,13 @@ Ist der Schalter **Automatisch synchronisieren** an, synchronisiert die App von 
 
 | Fassung | Beim Öffnen | Nach einer Änderung | Beim Zurückkehren in die App | Sonst |
 |---|---|---|---|---|
-| Windows | sofort | nach 1 bis 2 Minuten | sofort, höchstens einmal je Minute | alle 15 Minuten, solange die App läuft |
-| Android | sofort | nach 1 bis 2 Minuten | sofort, höchstens einmal je Minute | alle 15 Minuten, solange die App offen ist |
-| Web-App von GitHub Pages (iPhone, iPad, Browser) | sofort | 5 Sekunden nach der letzten Änderung, sobald Rückgängig weg ist | sofort | alle 15 Minuten, nur solange sie offen ist |
-| Web-App vom eigenen Server (`/mobil/`) | sofort | 5 Sekunden nach der letzten Änderung, sobald Rückgängig weg ist | sofort | alle 15 Minuten, nur solange sie offen ist |
-| Eigener Server | 1 Minute nach dem Start, beim Öffnen der Seite sofort | nach 1 bis 2 Minuten | sofort, höchstens einmal je Minute | alle 15 Minuten, rund um die Uhr |
+| Windows | sofort | sobald Rückgängig weg ist, spätestens nach 1 Minute | sofort, höchstens einmal je Minute | alle 15 Minuten, solange die App läuft; mit eigenem Server prüft sie jede Minute die Liste der Ablage und gleicht ab, sobald ein anderes Gerät etwas abgelegt hat (GitHub: alle 15 Minuten) |
+| Android | sofort | sobald Rückgängig weg ist, spätestens nach 1 Minute | sofort, höchstens einmal je Minute | alle 15 Minuten, solange die App offen ist; mit eigenem Server prüft sie jede Minute die Liste der Ablage und gleicht ab, sobald ein anderes Gerät etwas abgelegt hat (GitHub: alle 15 Minuten) |
+| Web-App von GitHub Pages (iPhone, iPad, Browser) | sofort | 5 Sekunden nach der letzten Änderung, sobald Rückgängig weg ist; sofort, wenn du das Handy sperrst oder die App wechselst | sofort, höchstens einmal je Minute | alle 15 Minuten, nur solange sie offen ist |
+| Web-App vom eigenen Server (`/mobil/`) | sofort | 5 Sekunden nach der letzten Änderung, sobald Rückgängig weg ist; sofort, wenn du das Handy sperrst oder die App wechselst | sofort, höchstens einmal je Minute | alle 15 Minuten, nur solange sie offen ist; dazu hält sie bei sichtbarer Seite eine Anfrage beim Server offen und sieht so sofort, wenn ein anderes Gerät etwas abgelegt hat (ohne Verbindung dazu alle 90 Sekunden ein Blick auf die Liste der Ablage); synchronisiert wird nur, wenn ein anderes Gerät etwas abgelegt hat |
+| Eigener Server | 1 Minute nach dem Start, beim Öffnen der Seite sofort | sobald Rückgängig weg ist, wenige Sekunden danach | sofort, höchstens einmal je Minute | alle 15 Minuten, rund um die Uhr; legt ein anderes Gerät eine neue Datei ab, liest der Server sie nach wenigen Sekunden |
 
-- **Warum 1 bis 2 Minuten:** Nach dem Speichern steht bis zu einer Minute **Rückgängig** bereit. So lange wartet das Synchronisieren, damit nichts hinausgeht, was du gleich zurücknimmst. Danach schaut die App jede Minute nach.
+- **Warum erst nach Rückgängig:** Nach dem Speichern steht bis zu einer Minute **Rückgängig** bereit. So lange wartet das Synchronisieren, damit nichts hinausgeht, was du gleich zurücknimmst. Ist es vorbei, geht die Änderung nach wenigen Sekunden hinaus; spätestens schaut die App nach einer Minute nach.
 - In der Web-App startet jede weitere Änderung die 5 Sekunden neu. Mehrere Änderungen hintereinander ergeben so einen Lauf. Steht noch **Rückgängig** bereit, wartet auch die Web-App, bis es weg ist.
 - Die Web-App vom eigenen Server synchronisiert nur mit diesem Server, nicht über GitHub. Ist dort noch GitHub verbunden, **Verbindung trennen**.
 - iPhone und iPad lassen Web-Apps nicht im Hintergrund laufen. Auch Android kann eine App im Hintergrund anhalten.
@@ -207,17 +207,19 @@ Ist der Schalter **Automatisch synchronisieren** an, synchronisiert die App von 
 - Es nimmt das Passwort aus dem Feld „Passwort (nur nötig, wenn ein neues Gerät dazukommt)“ mit.
 - Es meldet auch, wenn GitHub nicht erreichbar ist.
 
-**Wie lange es dauert:** Eine Änderung geht unter Windows, Android und am Server nach 1 bis 2 Minuten hinaus, in der Web-App nach 5 Sekunden. Das andere Gerät holt sie beim Öffnen oder Zurückkehren in die App sofort, sonst spätestens nach 15 Minuten, aber nur, solange die App dort läuft. Beim Cloud-Ordner kommt die Zeit dazu, die das Programm des Cloud-Speichers zum Übertragen braucht.
+**Wie lange es dauert:** Eine Änderung geht unter Windows, Android und am Server hinaus, sobald Rückgängig weg ist (spätestens nach 1 Minute), in der Web-App nach 5 Sekunden. Das andere Gerät holt sie beim Öffnen oder Zurückkehren in die App sofort, sonst spätestens nach 15 Minuten, aber nur, solange die App dort läuft. Windows und Android holen Änderungen vom eigenen Server binnen etwa einer Minute. Beim Cloud-Ordner kommt die Zeit dazu, die das Programm des Cloud-Speichers zum Übertragen braucht.
+
+**Laufende Stempeluhr (seit 16.12.2026, Sync-Format 13):** Die laufende Stempeluhr wandert mit. Kommen, Pause, Weiter, Gehen, Verwerfen und „Beginn korrigieren“ erscheinen auf den anderen Geräten wie geänderte Tage. Liefen vor dem Synchronisieren auf zwei Geräten Uhren, gilt das frühere Kommen. Die andere Uhr nennen „Daten prüfen“ und „Zu tun“ mit Uhrzeit, bis du ihre Zeit nachgetragen hast. Der eigene Server liest die Datei eines Geräts nach wenigen Sekunden, wenn dort **Automatisch synchronisieren** an ist (am Server (Docker) ist der Schalter ab Werk an, sobald das Synchronisieren eingerichtet ist); seine offene Seite zeigt die Uhr gleich danach, ohne Verbindung spätestens nach 90 Sekunden. Die Web-App vom eigenen Server sieht Änderungen am Server ebenso nach wenigen Sekunden. Übernimmt die App eine Uhr, die ein anderes Gerät gestartet oder zuletzt geändert hat, sagt sie das einmal je Uhr, zum Beispiel „Uhr läuft seit 07:45 (von Laptop)“ (der Name ist der des Geräts, das die Uhr zuletzt geschrieben hat); auf dem Handy kommt dazu eine leise Benachrichtigung („Kommen um 07:45 auf Laptop – die Uhr läuft auch hier“), wenn die Benachrichtigung zur laufenden Uhr an ist. Ein Stopp (Gehen oder Verwerfen) beendet nur die Uhr, die du dort beendest, nie eine andere, die inzwischen auf einem anderen Gerät läuft. Ein Gerät mit älterer Version meldet „bitte aktualisieren“.
 
 Weitere Hinweise:
 
-- Das Sync-Symbol ist grün, wenn alles synchronisiert ist. Rot heißt: Fehler, Konflikt, Anmeldung oder Passwort nötig. Antippen führt dann zur Seite **Synchronisieren**.
-- Der Schalter **Automatisch synchronisieren** ist nach dem Einrichten an. Aus: nur noch von Hand mit **Jetzt synchronisieren** oder der Wolke.
+- Das Sync-Symbol ist grün, wenn alles synchronisiert ist. Rot heißt: Fehler, Konflikt, Anmeldung oder Passwort nötig. Antippen führt dann zur Seite **Synchronisieren**. Neben der Wolke steht die Uhrzeit des letzten Synchronisierens, ab einem Tag gelb und mit Datum (bei sehr großer Schrift fällt sie weg). Ist deine Anmeldung beim Server abgelaufen, wird die Wolke rot, und die Seite bietet **Anmelden**.
+- Der Schalter **Automatisch synchronisieren** geht beim Einrichten eines Speicherorts (Cloud-Ordner, eigener Server, GitHub) von selbst an, außer du hast ihn vorher selbst ausgeschaltet. Aus: nur noch von Hand mit **Jetzt synchronisieren** oder der Wolke.
 - Die Statuszeile oben in der Karte zeigt, wann zuletzt synchronisiert wurde („zuletzt vor 5 Min.“, ab einem Tag mit Datum und Uhrzeit, zum Beispiel am 22.11.2026, 14:05), wie viele Geräte dabei sind (dieses mitgezählt) und wie viele Geräte gelesen und Änderungen übernommen wurden.
 
   ![Schalter „Automatisch synchronisieren“ an](bilder/sync-automatisch.jpg)
 
-- Unter Windows, Android und am eigenen Server schaut eine offene Seite alle 2 Minuten bei der eigenen App nach, ob das Synchronisieren im Hintergrund etwas übernommen hat, und zeigt es dann an. Das ist kein Synchronisieren: Dabei geht nichts zu anderen Geräten.
+- Unter Windows, Android und am eigenen Server hält eine offene Seite eine Anfrage bei der eigenen App offen und zeigt sofort an, wenn das Synchronisieren im Hintergrund etwas übernommen hat. Fällt das aus (kein Netz, Server oder App gerade nicht erreichbar), schaut die Seite alle 90 Sekunden nach. Das ist kein Synchronisieren: Dabei geht nichts zu anderen Geräten.
 
 ## Erstes Synchronisieren und Konflikte
 
@@ -232,9 +234,19 @@ Weitere Hinweise:
   ![Karte „Konflikte“ mit „Dieses Gerät“ und „Anderes Gerät“](bilder/sync-konflikte.jpg)
 
 - Gelöschte Tage bleiben gelöscht.
-- **Alle Geräte brauchen dieselbe Version der App.** Schreibt ein Gerät ein neueres Sync-Format, meldet ein Gerät mit älterer Version „bitte aktualisieren“. Das jetzige Format 12 kam mit der Dienstbefreiung. Meldet die App „Ein anderes Gerät benutzt eine neuere Version der App“, dieses Gerät aktualisieren.
+- **Alle Geräte brauchen dieselbe Version der App.** Schreibt ein Gerät ein neueres Sync-Format, meldet ein Gerät mit älterer Version „bitte aktualisieren“. Das jetzige Format 13 kam mit der laufenden Stempeluhr im Sync (16.12.2026). Meldet die App „Ein anderes Gerät benutzt eine neuere Version der App“, dieses Gerät aktualisieren.
 
   ![Statuszeile mit dem Hinweis „2 Änderungen eines anderen Geräts nicht übernommen“](bilder/sync-uebersprungen.jpg)
+
+## Stand der Geräte
+
+Über der Liste der Geräte zeigt eine Ampel, ob alle Geräte denselben Stand haben:
+
+- **Grün:** „Alle Geräte auf demselben Stand“.
+- **Gelb:** „<Gerät> hinkt seit <Datum> hinterher“ oder „<Gerät> benutzt eine ältere App-Version“. Ein Gerät hinkt hinterher, wenn eine Änderung von diesem Gerät seit mindestens einem Tag noch nicht bei ihm angekommen ist; das Datum ist der Tag dieser Änderung. Ein Gerät, das nichts Neues ablegt, hinkt deshalb nicht. Ist die Ampel gelb, steht das auch oben in der Karte als „Synchronisiert, aber nicht alle Geräte auf dem Stand“, statt „Alles auf dem Stand“.
+- Weicht der Stand ab, ohne dass ein Gerät hinkt, steht „Noch nicht alle Geräte auf demselben Stand. Das gleicht sich beim nächsten Synchronisieren an.“ Ist der Stand eines Geräts noch unbekannt, steht „Der Stand eines Geräts ist unbekannt: Seine Sync-Datei ist hier noch nicht gelesen.“ Beides ist nicht grün. Nach dem nächsten Synchronisieren gleicht sich das meist an.
+
+In der Liste steht je Gerät „gleicher Stand wie dieses Gerät“, „hinkt seit …“ oder „Stand weicht noch ab“. Hinkt ein Gerät seit mehr als 7 Tagen hinterher, meldet auch [Zu tun](Bedienung-Zu-tun) das (gelb, ohne Namen, ausblendbar mit „Nicht mehr zeigen“); welches, zeigt diese Liste. Grundlage sind nur Zeiten, Versionen und Namen aus den Sync-Dateien, keine Inhalte und keine zusätzliche Verbindung. Gehen die Uhren der Geräte verschieden, kann die Grenze um die Differenz abweichen.
 
 ## Liste der Geräte
 

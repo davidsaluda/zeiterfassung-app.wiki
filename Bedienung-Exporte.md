@@ -14,7 +14,7 @@
 
 Ohne Einträge zeigt die Seite „Noch keine Einträge“. Die ganze Datenbank gibt es nicht hier, sondern unter **Daten → Sicherung** mit **Sicherung herunterladen** (siehe [Sicherung](Bedienung-Daten-und-Sync#sicherung)). Den Nachweis für deinen Arbeitgeber erstellst du im Reiter **Monatsnachweis** (siehe [Monatsnachweis](#monatsnachweis)).
 
-Schneller geht es auf der Seite **Monat**, Karte **Im Monat**: **Monats-PDF** im Kopf der Karte lädt das PDF des Monats, **Monatsnachweis** öffnet den Nachweis desselben Monats.
+Schneller geht es auf der Seite **Monat**, Karte **Im Monat**: **Monatsübersicht als PDF** im Kopf der Karte lädt das PDF des Monats, **Monatsnachweis** öffnet den Nachweis desselben Monats.
 
 Einzelne Formate lassen sich abschalten: **Einstellungen → Module und Profile** (PDF, Excel und Word, CSV, Kalender). Abgeschaltete Formate fehlen dann überall.
 
@@ -31,10 +31,12 @@ Welches Format wofür:
 | **Monatsnachweis** | PDF, Word | der Nachweis für deinen Arbeitgeber (eigene Seite, siehe [Monatsnachweis](#monatsnachweis)). Word gibt es nur hier. |
 | **Jahresrückblick** | PDF | Knopf **Jahres-PDF** auf **Homeoffice → Jahr** (ohne Homeoffice: **Jahr**), nur mit dem Modul „Export: PDF“; nicht auf der Export-Seite (siehe [Jahresrückblick](Bedienung-Homeoffice-Quote#jahresrückblick)). |
 
+**Dateinamen:** Alle Dateien heißen mit **Zeiterfassung-** vorn, zum Beispiel `Zeiterfassung-Monatsnachweis-2026-11.pdf` (mit Beginn und Ende: `Zeiterfassung-Monatsnachweis-2026-11-mit-Zeiten.pdf`, damit sie die Datei ohne Zeiten nicht überschreibt), `Zeiterfassung-Jahresrueckblick-2026.pdf`, `Zeiterfassung-Homeoffice-Uebersicht-2026.pdf`, `Zeiterfassung-Kalender-2026.ics` und `Zeiterfassung-alle-Tage-2026-12-16.csv`. Am Android-Handy öffnet sich zum Speichern der Dialog des Geräts (siehe [Android](Android#bedienen)).
+
 Andere Formate (Word außer beim Monatsnachweis, ODT, ODS, Markdown, Text, JSON, XML) gibt es als Export nicht mehr. Deine ganze Datenbank sicherst du unter **Daten → Sicherung**.
 
-- **Kappzeit:** Hat ein Tag Kappzeit, haben die Monatsdatei (PDF, Excel, CSV), der Monatsnachweis mit Zeiten und die CSV „Alle Tage“ eine Spalte Kappzeit (siehe [Kappzeit](Bedienung-Zeiten-und-Stempeluhr#kappzeit)).
-- **Zählt nicht:** Ein älterer Eintrag, der nicht zählt (kein Werktag oder ein Abschnitt mit 0 Std.), steht in PDF, Excel, Word und im Monatsnachweis mit „Zählt nicht: kein Werktag.“ bzw. „Zählt nicht: Elternzeit (0 Std.).“ in der Anmerkung, in der CSV in der letzten Spalte **hinweis**, im Kalender gar nicht. Die Aufforderung „Bitte ändern oder leeren.“ zeigt nur die App.
+- **Kappzeit:** Hat ein Tag Kappzeit, haben die Monatsdatei (PDF, Excel), der Monatsnachweis mit Zeiten und die CSV „Alle Tage“ eine Spalte Kappzeit. Die CSV des Monats hat sie immer (leer an Tagen ohne; siehe [Kappzeit](Bedienung-Zeiten-und-Stempeluhr#kappzeit)).
+- **Zählt nicht:** Ein älterer Eintrag, der nicht zählt (kein Werktag oder ein Abschnitt mit 0 Std.), steht in PDF, Excel, Word und im Monatsnachweis mit „Zählt nicht: kein Werktag.“ bzw. „Zählt nicht: Elternzeit (0 Std.).“ in der Anmerkung, in der CSV in der Spalte **hinweis**, im Kalender gar nicht. Die Aufforderung „Bitte ändern oder leeren.“ zeigt nur die App.
 - **Zeitumstellung:** Reicht die Zeit eines Tages über die Zeitumstellung, steht in der Monatsdatei (PDF, Excel), im Monatsnachweis und in der CSV des Monats (Spalte **hinweis**) der Hinweis „Zeitumstellung“. Dann ergibt Kommen bis Gehen minus Pause eine Stunde mehr oder weniger als die Stunden.
 - **Sicher:** CSV- und Excel-Dateien sind gegen Formeln und Steuerzeichen geschützt. Eine Tabellenkalkulation führt darin nichts aus.
 - **Zeitformat:** Stunden stehen im Zeitformat deiner Einstellung, „7:30“ oder „7,50“ (siehe [Zeitformat](Bedienung-Einstellungen#zeitformat)).
@@ -44,7 +46,7 @@ So sehen die Dateien aus (Beispiel mit Demo-Daten der erfundenen Person Max Must
 
 ### Monat
 
-**PDF:** oben die Kennzahlen des Monats (HO-, Büro- und Ist-Stunden, HO-Quote, Tage im Homeoffice und im Büro; Erholungsurlaub, Gleittage und Krank nur, wenn es sie im Monat gibt und ihr Modul an ist), darunter jeder Tag mit HO, Büro, Ist, Soll und Hinweis. Freie Tage sind grau.
+**PDF:** oben die Kennzahlen des Monats (HO-, Büro- und Ist-Stunden, HO-Quote, Tage im Homeoffice und im Büro; Erholungsurlaub, Angesparter Urlaub (eigene Zahl), Gleittage und Krank nur, wenn es sie im Monat gibt und ihr Modul an ist), darunter jeder Tag mit HO, Büro, Ist, Soll und Hinweis. Freie Tage sind grau.
 
 ![Monat als PDF](bilder/export-monatsbericht-pdf.png)
 
@@ -52,13 +54,13 @@ So sehen die Dateien aus (Beispiel mit Demo-Daten der erfundenen Person Max Must
 
 ![Monat als Excel](bilder/export-monatsbericht-excel.png)
 
-**CSV:** eine Zeile je Tag mit Datum, Wochentag, Feiertag, Arbeitstag, Soll, HO, Büro, Kommen, Gehen, Pause, Art, Notiz, Attest und aufgefüllter Zeit. Hat ein Tag im Monat Kappzeit, kommt nach Pause die Spalte **kappzeit** dazu, mit stundenweiser Dienstbefreiung am Ende die Spalte **dienstbefreiung**. Hat ein Tag im Monat einen alten Eintrag, der nicht zählt, oder Zeit über die Zeitumstellung, kommt als letzte die Spalte **hinweis** dazu. Trennzeichen ist das Semikolon.
+**CSV:** eine Zeile je Tag mit Datum, Wochentag, Feiertag, Arbeitstag, Soll, HO, Büro, Kommen, Gehen, Pause, Art, Notiz, Attest und aufgefüllter Zeit. Die Spalten sind in jedem Monat dieselben, damit sich mehrere Monate untereinander einfügen lassen: **kappzeit** und **hinweis** stehen immer hinter den übrigen Spalten und sind leer, wenn nichts zu sagen ist (Kappzeit, ein alter Eintrag, der nicht zählt, oder Zeit über die Zeitumstellung). Nur mit stundenweiser Dienstbefreiung kommt danach ganz am Ende die Spalte **dienstbefreiung** dazu. Trennzeichen ist das Semikolon.
 
 ![Monat als CSV](bilder/export-monat-csv.png)
 
 ### Kalender (Abwesenheiten)
 
-**Ein Jahr (.ics):** je Abwesenheit ein ganztägiger Termin mit Art und Datum. Alte Einträge, die nicht zählen, stehen nicht darin. **Alle Jahre** hat denselben Aufbau, nur mit den Abwesenheiten aller Jahre. In den Demo-Daten liegt alles in einem Jahr, darum zeigt das Bild beide.
+**Ein Jahr (.ics):** je Abwesenheit ein ganztägiger Termin mit Art und Datum. Alte Einträge, die nicht zählen, stehen nicht darin. **Alle Jahre** hat denselben Aufbau, nur mit den Abwesenheiten aller Jahre. In den Demo-Daten liegt alles in einem Jahr, darum zeigt das Bild beide. Gibt es im Jahr keine Abwesenheit, steht in der Karte „Keine Abwesenheiten in 2026.“, und nur **ICS alle Jahre** bleibt (wenn ein anderes Jahr Abwesenheiten hat).
 
 ![Kalender eines Jahres als .ics](bilder/export-kalender-ics.png)
 
@@ -84,9 +86,9 @@ So sehen die Dateien aus (Beispiel mit Demo-Daten der erfundenen Person Max Must
 
 ![Karte „Monatsnachweis“](bilder/monatsnachweis.jpg)
 
-Hier erstellst du einen Nachweis deiner Stunden für deinen Arbeitgeber, als PDF oder Word (Word gibt es nur hier):
+Hier erstellst du einen Nachweis deiner Stunden für deinen Arbeitgeber, als PDF oder Word (Word gibt es nur hier). Der Nachweis ist ab Werk nur im Profil **Nur Büro** an; in allen anderen Profilen schaltest du das Modul **Monatsnachweis** unter **Einstellungen → Module und Profile** selbst ein. Hast du ihn vor dem 16.12.2026 genutzt und nutzt nicht „Nur Büro“, ist er nach dem Update einmal aus; schalte ihn dann dort wieder ein:
 
-1. Oben den **Monat** wählen: mit ‹ und › blätterst du, das Kalender-Symbol wählt ein Datum, **Heute** springt zum aktuellen Monat.
+1. Oben den **Monat** wählen: mit ‹ und › blätterst du, das Kalender-Symbol wählt ein Datum, **Heute** springt zum aktuellen Monat. Öffnest du die Seite in den ersten Tagen eines Monats (bis zum 10.), zeigt sie den Vormonat, solange [Zu tun](Bedienung-Zu-tun) an seinen Nachweis erinnert.
 2. Auf Wunsch den Schalter **mit Beginn und Ende** einschalten. Dann stehen auch Kommen, Gehen und Pause darin. Ab Werk ist er aus. Die Wahl gilt für dieses Gerät.
 3. Die Karte **Unterschrift** ausfüllen (siehe [Unterschrift im Monatsnachweis](#unterschrift-im-monatsnachweis)).
 4. Die **Vorschau** darunter zeigt das Blatt so, wie es gedruckt wird. Druckst du die Seite im Browser, kommt nur die Vorschau aufs Papier.
@@ -165,7 +167,7 @@ Die Jahreswerte (Quote, Stunden, Tage) siehst du unter **Auswertung → Steuer**
 **Auswertung → Export**, Karte **Homeoffice-Übersicht**
 
 1. In der Karte **Zeitraum** das Jahr wählen.
-2. In der Vorschau die ersten Werte prüfen: Quote, Tage im Homeoffice (nur HO), Tage im Büro (auch mit HO am selben Tag), Stunden.
+2. In der Vorschau die Werte prüfen: Tage im Homeoffice (nur HO, ohne Büro), Tage im Büro (auch mit HO am selben Tag), HO-Stunden, Büro-Stunden und zuletzt die HO-Quote, in derselben Reihenfolge wie im PDF.
 3. Format tippen: PDF oder Excel.
 
 **PDF:** die Jahreswerte (Tage im Homeoffice und im Büro, Stunden, HO-Quote; Erholungsurlaub, Angesparter Urlaub, Gleittage, Kranktage, Krank im Dienst, Elternzeit, Sonderurlaub, Kind krank und Dienstbefreiung nur, wenn es sie im Jahr gibt und ihr Modul an ist), darunter Elternzeit (Von, Bis, Tage, Hinweis) und die Kranktage (Von, Bis, Attest), jeweils nur, wenn es sie im Jahr gibt.

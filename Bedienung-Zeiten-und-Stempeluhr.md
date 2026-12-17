@@ -9,12 +9,13 @@ Mit der Stempeluhr buchst du deine Zeit, während du arbeitest: **Kommen** beim 
 ![Blatt „Stempeluhr“ vor dem Kommen mit Ort und Beginn](bilder/stempeluhr-kommen.jpg)
 
 1. **Kommen** öffnet das Blatt **Stempeluhr**.
-2. Dort wählst du den Ort (nur, wenn es bei dir Homeoffice und Büro gibt). Der Beginn ist mit „jetzt“ vorbelegt, du kannst ihn ändern.
+2. Dort wählst du den Ort (nur, wenn es bei dir Homeoffice und Büro gibt). Vorbelegt ist der Ort, an dem du zuletzt gebucht hast, sonst Homeoffice. Der Beginn ist mit „jetzt“ vorbelegt, du kannst ihn ändern. Lässt du die vorbelegte Zeit stehen, gilt die Minute, in der du **Kommen** tippst, auch wenn das Blatt schon länger offen war.
+   Gibt es bei dir nur einen Ort (Profil nur Büro oder nur Homeoffice), bucht **Kommen** in der Karte **Heute** sofort mit Beginn jetzt, ohne Blatt, und **Gehen** bucht sofort aus, jeweils mit **Rückgängig** (wie die Stempel-Taste). Das Blatt der Stempeluhr, etwa für eine eigene Zeit oder zum Verwerfen, öffnet dann der Textknopf **Stempeluhr** in der Karte.
 3. **Kommen** im Blatt startet die Uhr. Mit **Heute von Hand eintragen** daneben trägst du den Tag stattdessen von Hand ein. Solange sie läuft, steht oben ein Band mit Ort und Zeit, zum Beispiel „HO seit 07:30“ oder „Büro seit 07:30“ (nicht auf dem Live-Stand, dort zeigt die Karte **Heute** „Homeoffice seit 07:30 Uhr“ und „Läuft seit 05:12 Std.“, die Zeit zählt mit). Ein Tipp auf Ort oder Zeit im Band öffnet die [Korrektur des Beginns](#beginn-korrigieren), „Gehen ›“ im Band öffnet das Blatt der Stempeluhr. Darunter steht, wann du fertig bist: „Soll erreicht um 14:30 · 10-Stunden-Grenze um 16:30“ (die Karte **Heute** des Live-Stands nennt „Bis 16:12 für dein Tagessoll“ und darunter die „10-Stunden-Grenze um 16:30“). Der Name der Grenze folgt deiner Tagesgrenze, etwa „9-Stunden-Grenze“ oder „Tagesgrenze 9:15 h“; ist die Tagesgrenze abgeschaltet, steht keine Zeile. Die App rechnet dafür die Pause, deine Teilzeit und schon gebuchte Einträge ein. Die laufende Uhr zählt nicht in den [Gleitzeit-Verlauf](#gleitzeit-verlauf).
 
 ![Band oben bei laufender Stempeluhr](bilder/stempeluhr.jpg)
 
-4. Am Ende **Gehen (16:05)**, der Knopf nennt die Uhrzeit von jetzt und geht im Minutentakt mit. Das Blatt zeigt die Kommen-Zeit, Ende und Pause. Das Ende ist mit „jetzt“ vorbelegt, die Pause kommt aus deiner Pausenregel (siehe [Pause](#pause)). Beides kannst du ändern.
+4. Am Ende **Gehen (16:05)**, der Knopf nennt die Uhrzeit von jetzt und geht im Minutentakt mit. Das Blatt zeigt die Kommen-Zeit, Ende und Pause. Das Ende ist mit „jetzt“ vorbelegt (lässt du es stehen, gilt die Minute, in der du **Gehen** tippst), die Pause kommt aus deiner Pausenregel (siehe [Pause](#pause)). Beides kannst du ändern.
 
 Die App rechnet **minutengenau und rundet nie**: Sekunden fallen bei Beginn und Ende weg. 08:00:50 bis 12:00:10 sind genau 4:00 Std. Das gilt für Tage ab 26.11.2026; ältere Tage rechnet die App nicht um.
 
@@ -29,20 +30,32 @@ Die App rechnet **minutengenau und rundet nie**: Sekunden fallen bei Beginn und 
 - Beginn, Ende und Pause lassen sich im Blatt ändern.
 - Für eine Pause zwischendurch gibt es **Pause** und **Weiter** (siehe [Pause machen](#pause-machen)).
 - Gebucht wird immer auf den Tag des Beginns. Ab Werk geht Gehen bis 23:59 an diesem Tag. Wer über Mitternacht stempelt, schaltet unter **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Pause und Kappzeit**, „Stempeluhr über Mitternacht erlauben“ ein (siehe [Über Mitternacht](#über-mitternacht)).
-- Ein Eintrag darf nicht in der Zeit liegen, in der die Uhr schon läuft, sonst zählte die Zeit doppelt. Speichern, Import, Wiederherstellen aus dem Papierkorb und **Rückgängig** lehnen ihn ab („… überschneidet sich mit der laufenden Stempeluhr …“), deine Eingabe bleibt. Bringt das Synchronisieren so einen Tag von einem anderen Gerät, übernimmt die App ihn und meldet ihn unter **Zu tun** und in [Daten prüfen](Bedienung-Daten-und-Sync#daten-prüfen). Ändere dann den Tag, sonst lehnt **Gehen** die doppelte Zeit ab.
+- Ein Eintrag darf nicht in der Zeit liegen, in der die Uhr schon läuft, sonst zählte die Zeit doppelt. Speichern, Import, Wiederherstellen aus dem Papierkorb und **Rückgängig** lehnen ihn ab („… überschneidet sich mit der laufenden Stempeluhr …“), deine Eingabe bleibt. Bringt das Synchronisieren so einen Tag oder eine dort gestartete Uhr von einem anderen Gerät, übernimmt die App ihn und meldet ihn unter **Zu tun** und in [Daten prüfen](Bedienung-Daten-und-Sync#daten-prüfen). Ändere dann den Tag, sonst lehnt **Gehen** die doppelte Zeit ab.
 - Ist die Stempeluhr abgeschaltet (Modul „Stempeluhr“), trägst du die Zeit im Tag ein (siehe [Tag schnell eintragen](#tag-schnell-eintragen)). **Heute eintragen** auf dem Live-Stand öffnet den heutigen Tag.
 
 ![Karte „Heute“ ohne Stempeluhr mit dem Knopf „Heute eintragen“](bilder/stempeluhr-heute-eintragen.jpg)
 
+### Notiz zum Tag
+
+**Live-Stand**, Karte **Heute** → **Notiz**
+
+Unter den Knöpfen der Karte **Heute** steht der Textknopf **Notiz**, oder die erste Zeile deiner Anmerkung von heute (zu lang: mit „…“ gekürzt). Ein Tipp öffnet ein Feld in der Karte.
+
+- **Speichern** oder Enter schreibt die Anmerkung wie im Tag-Blatt, mit denselben Prüfungen, mit **Rückgängig** und über das Synchronisieren auf deine anderen Geräte. Kommen, Gehen und Zeiten des Tages bleiben unverändert. Das Feld nimmt höchstens 300 Zeichen an.
+- **Abbrechen** oder Escape verwirft die Eingabe. Fehler stehen am Feld, deine Eingabe bleibt.
+- Eine geleerte Anmerkung leert den Tag, wenn nichts anderes darin steht (er wandert wie sonst in den Papierkorb).
+- Hat der Tag Homeoffice und Büro in einem Kommen–Gehen, öffnet der Knopf stattdessen das Tag-Blatt.
+- Neben der Karte „Erster Start“ fehlt der Knopf.
+
 ## Pause machen
 
-Willst du zwischendurch pausieren und danach weitermachen, nimm **Pause** und danach **Weiter**. Bei laufender Uhr hat die Karte **Heute** auf dem Live-Stand einen Knopf **Pause**, der sofort bucht. **Pause** steht auch im Blatt der laufenden Stempeluhr. Du öffnest es mit **Gehen** in der Karte **Heute**, mit „Gehen ›“ im Band oben oder mit der Taste **P**.
+Willst du zwischendurch pausieren und danach weitermachen, nimm **Pause** und danach **Weiter**. Bei laufender Uhr hat die Karte **Heute** auf dem Live-Stand einen Knopf **Pause**, der sofort bucht. **Pause** steht auch im Blatt der laufenden Stempeluhr. Du öffnest es mit **Gehen** in der Karte **Heute** (gibt es bei dir nur einen Ort, mit **Stempeluhr** daneben, denn **Gehen** bucht dann sofort), mit „Gehen ›“ im Band oben oder mit der Taste **P**.
 
 - **Pause** bucht **Gehen**: Der Eintrag endet mit seinem Ort. Die Leiste meldet „Pause um 10:00 Uhr gebucht · 02:00 Std.“, das Band zeigt „Pause seit 10:00“.
 - **Weiter** bucht **Kommen**: Ein neuer Eintrag beginnt. Der Ort ist mit dem davor vorbelegt, bei Homeoffice und Büro kannst du ihn wählen.
 - Die Lücke dazwischen ist deine Pause. Sie zählt auf die Mindestpause an (siehe [Pause](#pause)).
 - Hast du „Pause“ gedrückt und nie „Weiter“, bleibt das Gehen gebucht. Beim Start der App an einem späteren Tag fragt ein Blatt, zum Beispiel „Pause seit 10:00 Uhr am 27.11.2026 nicht beendet. Nachtragen?“. **Nachtragen** öffnet den Tag, **Nicht mehr zeigen** blendet den Hinweis aus. In der Demo kommt er nicht.
-- „Weiter“ siehst du in jeder Oberfläche, die mit denselben Daten arbeitet, etwa auf der Seite des Servers in einem anderen Browser. Über Synchronisieren kommt eine Pause nicht mit.
+- „Weiter“ siehst du in jeder Oberfläche, die mit denselben Daten arbeitet (etwa auf der Seite des Servers in einem anderen Browser), und auf jedem Gerät, das mit dir synchronisiert.
 
 ## Beginn korrigieren
 
@@ -60,7 +73,7 @@ Am Handy steht die **Stempel-Taste** in der Mitte der unteren Leiste. Ihr Symbol
 
 ![Handy: laufende Stempeluhr, die Stempel-Taste zeigt das Symbol für Gehen](bilder/stempel-taste-gehen.jpg)
 
-- **Kommen:** Gibt es bei dir Homeoffice und Büro, öffnet der erste Tipp das Blatt **Kommen** mit **Homeoffice** und **Büro**, der zweite Tipp stempelt mit Beginn jetzt. **Beginn ändern oder nachtragen** öffnet das ausführliche Blatt der Stempeluhr. Mit nur einem Ort stempelt schon der erste Tipp.
+- **Kommen:** Gibt es bei dir Homeoffice und Büro, öffnet der erste Tipp das Blatt **Kommen** mit **Homeoffice** und **Büro**, der zweite Tipp stempelt mit Beginn jetzt. **Beginn ändern oder nachtragen** öffnet das ausführliche Blatt der Stempeluhr. Mit nur einem Ort stempelt schon der erste Tipp. Hast du keine Verbindung, bietet die App danach „Mit 07:30 erneut versuchen“ an, mit der Uhrzeit deines ersten Tipps (nur am selben Tag).
 
 ![Handy: Wahl Homeoffice oder Büro nach dem ersten Tipp auf die Stempel-Taste](bilder/stempel-taste-kommen.jpg)
 
@@ -105,23 +118,34 @@ Die Einstellung **Stempeluhr über Mitternacht erlauben** steht unter **Einstell
 
 ## Kurzbefehle (Android)
 
-Drück lange auf das Symbol der App. Es erscheinen drei Kurzbefehle: **Kommen Homeoffice**, **Kommen Büro** und **Gehen**. Das geht ab Android 7.1. Du kannst sie auch als eigenes Symbol auf den Startbildschirm ziehen.
+Drück lange auf das Symbol der App. Es erscheinen fünf Kurzbefehle: **Kommen Homeoffice**, **Kommen Büro**, **Gehen**, **Pause** und **Weiter**. Das geht ab Android 7.1. Manche Startbildschirme zeigen nur die ersten vier. Du kannst sie auch als eigenes Symbol auf den Startbildschirm ziehen.
 
 - Ein Tipp öffnet die App und stempelt wie die Stempel-Taste. Oben steht immer, was passiert ist.
 - Nach Kommen und Gehen geht **Rückgängig**.
-- Passt der Kurzbefehl gerade nicht, zum Beispiel Gehen ohne laufende Stempeluhr, bucht die App nichts und öffnet das Blatt der Stempeluhr.
+- Passt der Kurzbefehl gerade nicht, zum Beispiel Gehen oder Pause ohne laufende Stempeluhr oder Weiter ohne Pause von heute, bucht die App nichts und öffnet das Blatt der Stempeluhr.
 - Ist die Stempeluhr abgeschaltet, sagt die App das. Einschalten: **Einstellungen → Module und Profile**, Modul „Stempeluhr“.
 
-Die drei Kurzbefehle sind fest. Sie ändern sich nicht mit deinen Modulen.
+Die fünf Kurzbefehle sind fest. Sie ändern sich nicht mit deinen Modulen.
 
 ## Widget (Android)
 
-Das Widget **Stempeluhr** zeigt auf dem Startbildschirm, seit wann die Uhr läuft, zum Beispiel „HO seit 07:30“, dazu die Dauer. Sonst steht dort „Keine Zeit läuft“.
+Das Widget **Stempeluhr** zeigt auf dem Startbildschirm, seit wann die Uhr läuft, zum Beispiel „HO seit 07:30“, dazu die Dauer und ab wann dein Tagessoll erreicht ist, zum Beispiel „Soll um 16:30“. In einer Pause von heute steht dort „Pause seit 12:00“. Sonst steht dort „Keine Zeit läuft“.
 
 - **Hinzufügen:** Drück lange auf eine freie Stelle des Startbildschirms, tipp auf **Widgets** und zieh **Stempeluhr** auf den Bildschirm.
-- **Knöpfe:** **Homeoffice** und **Büro** zum Kommen, bei laufender Uhr **Gehen**. Ein Tipp öffnet die App und bucht wie ein [Kurzbefehl](#kurzbefehle-android). Das Widget bucht nie selbst.
+- **Knöpfe:** **Homeoffice** und **Büro** zum Kommen, bei laufender Uhr **Pause** und **Gehen**, in einer Pause **Weiter**. Ein Tipp öffnet die App und bucht wie ein [Kurzbefehl](#kurzbefehle-android). Das Widget bucht nie selbst.
 - **Stand:** Das Widget zeigt, was die App zuletzt gesehen hat. Hast du auf einem anderen Gerät gebucht, stimmt es erst wieder, wenn du die App öffnest. Die Dauer rückt im Minutentakt vor, etwas ungenau.
 - Es braucht kein Netz und weckt das Handy nicht.
+
+## Benachrichtigung, solange die Uhr läuft (Android)
+
+Solange die Stempeluhr läuft, zeigt die Android-App eine leise Benachrichtigung mit Ort, laufender Zeit und „Soll um“. Sie hat die Knöpfe **Gehen** und **Pause**.
+
+- Ein Tipp auf einen Knopf öffnet die App und bucht wie ein [Kurzbefehl](#kurzbefehle-android).
+- Sie kommt nur, wenn die App Benachrichtigungen zeigen darf. Android fragt beim ersten Kommen (siehe [Gehen vergessen?](#benachrichtigung-gehen-vergessen-android)).
+- Mit Gehen oder Pause verschwindet sie. Bis Android 13 lässt sie sich nicht wegwischen, solange die Uhr läuft; ab Android 14 geht das.
+- **Abschalten:** **Einstellungen → Aussehen**, Karte **Benachrichtigung**, Schalter **Benachrichtigung, solange die Uhr läuft**. Das gilt nur auf diesem Gerät.
+- Übernimmt der Sync eine Uhr, die auf einem anderen Gerät gestartet wurde, kommt dazu einmal „Kommen um 07:45 auf Laptop – die Uhr läuft auch hier“ (ohne Namen: „einem anderen Gerät“). Auch sie hängt am Schalter und an der Erlaubnis für Benachrichtigungen.
+- Sie entsteht nur im Gerät, ohne Verbindung.
 
 ## Benachrichtigung „Gehen vergessen?“ (Android)
 
@@ -166,7 +190,7 @@ Das Blatt hat zwei Karten:
 
 ![Karte „Zeiten“: Tageserfassung, Einzelerfassung, Dienstbefreiung und Anmerkung](bilder/tag-zeiten.jpg)
 
-Am Rechner steht der Tag auf der Seite Tag rechts daneben. Hast du etwas geändert und wählst einen anderen Tag, fragt die App zum Beispiel: „Änderungen am 18.11. verwerfen?“ **Änderungen verwerfen** wechselt den Tag, **Weiter bearbeiten** lässt deine Eingaben stehen. Der Knopf **Änderungen verwerfen** unter dem Tag setzt ihn nach derselben Rückfrage auf den gespeicherten Stand zurück. **Tag leeren** steht abgesetzt darunter, danach geht **Rückgängig**. Im Blatt eines Tages springt **Enter** zum nächsten Feld und speichert im letzten, **Strg+Enter** speichert immer. Die Taste **N** trägt heute ein.
+Am Rechner steht der Tag auf der Seite Tag rechts daneben. Hast du etwas geändert und wählst einen anderen Tag, fragt die App zum Beispiel: „Änderungen am 18.11. verwerfen?“ **Änderungen verwerfen** wechselt den Tag, **Weiter bearbeiten** lässt deine Eingaben stehen. Der Knopf **Änderungen verwerfen** unter dem Tag setzt ihn nach derselben Rückfrage auf den gespeicherten Stand zurück. **Tag leeren** steht abgesetzt darunter, danach geht **Rückgängig**. Im Blatt eines Tages blätterst du mit **‹** und **›** neben dem Datum zum Vortag und zum Folgetag; hast du etwas geändert, fragt die App vorher nach. Fehlen noch weitere Arbeitstage ohne Eintrag, steht neben **Speichern** der Knopf **Speichern und weiter** mit ihrer Zahl, zum Beispiel „(noch 3)“: Er speichert und öffnet gleich den nächsten fehlenden Tag. Im Blatt eines Tages springt **Enter** zum nächsten Feld und speichert im letzten, **Strg+Enter** speichert immer. Die Taste **N** trägt heute ein.
 
 ## Woche und Monat
 
@@ -188,7 +212,8 @@ Am Rechner steht der Tag auf der Seite Tag rechts daneben. Hast du etwas geände
 ![Anfang der Liste nach dem Schalter Raster | Liste](bilder/monat-liste.jpg)
 
 - Der Monat öffnet immer oben, auch beim Blättern. Nur **Heute** springt zum heutigen Tag.
-- Neben dem Kalender stehen die Karten **Monatsübersicht** (Quote mit Ring), **Prognose** (nur mit HO-Grenze) und **Im Monat** mit den Zahlen des Monats. Im Kopf von **Im Monat** lädt **Monats-PDF** den Monat als PDF. Darunter öffnen **Monatsnachweis** den Nachweis dieses Monats und **Stempeluhr** das Blatt der Stempeluhr (jeweils nur, wenn das Modul an ist).
+- Neben dem Kalender stehen die Karten **Monatsübersicht** (Quote mit Ring), **Prognose** (nur mit HO-Grenze) und **Im Monat** mit den Zahlen des Monats. Im Kopf von **Im Monat** lädt **Monatsübersicht als PDF** den Monat als PDF. Darunter öffnen **Monatsnachweis** den Nachweis dieses Monats und **Stempeluhr** das Blatt der Stempeluhr (jeweils nur, wenn das Modul an ist).
+- Liegt der ganze Monat vor dem Erfassungsbeginn (Erfassung gültig ab, sonst dein erster Eintrag), steht oben nur „Vor dem Erfassungsbeginn (TT.MM.JJJJ) – hier gibt es noch nichts zu zählen.“, darunter Kalender oder Liste zum Nachtragen; die Karten daneben fehlen. Die Woche zeigt dann statt der Karte **Diese Woche** denselben Satz, darunter die Tage.
 - Ein Tipp auf einen Tag öffnet die Seite Tag (siehe [Tag schnell eintragen](#tag-schnell-eintragen)). Eine eigene Spalte daneben gibt es in Woche und Monat nicht mehr.
 
 - **Alte Einträge ohne Werktag:** Erholungsurlaub, Angesparter Urlaub, Gleittage und Familientage zählen nur an Werktagen. Ein älterer Eintrag an einem Wochenende, Feiertag, freien Tag oder in einem Abschnitt mit 0 Std. (z. B. Elternzeit) bleibt stehen, zählt aber nirgends. Die Seite Tag, die Liste und das Formular zeigen **Zählt nicht: kein Werktag. Bitte ändern oder leeren.** (in der Elternzeit: **Zählt nicht: Elternzeit (0 Std.). …**, in den anderen Abschnitten mit 0 Std. mit ihrer Art wie in der Auswahl, bei Teilzeit **Teilzeit (0 Std.)**). Im Raster ist der Tag rot umrandet, hinter dem Buchstaben steht ein **!**, die Legende nennt den Grund; das Blatt **Urlaub planen** markiert ihn genauso. **Ändern oder leeren** öffnet den Tag: Wähle eine andere Art, zum Beispiel Krank, oder **Tag leeren**.
@@ -224,7 +249,7 @@ Das Wochenziel zeigt, wie weit du mit dem Soll der Woche bist:
 - In der laufenden Woche zeigt ein **Strich** auf dem Balken das Soll bis heute: das Soll von Montag bis einschließlich heute. Als Text steht der Wert nur für Screenreader an der Marke.
 - Darunter stehen Ist, Soll und der Saldo der Woche, jeweils für die ganze Woche.
 
-Die Woche zählt Soll und Saldo wie das Gleitzeit-Konto erst ab seinem Beginn (Startwerte, sonst erster Eintrag, spätestens heute); Tage davor zählen nicht.
+Die Woche zählt Soll und Saldo wie das Gleitzeit-Konto erst ab seinem Beginn (Startwerte, sonst erster Eintrag, spätestens heute); Tage davor zählen nicht. Monat, Jahr und die Monatsdateien zählen das Soll genauso erst ab diesem Tag. Trägst du einen früheren Tag nach, beginnt das Konto ab diesem Tag.
 
 Was heute noch fehlt, zeigt die Kachel **Heute** auf dem Live-Stand:
 
@@ -250,7 +275,7 @@ Vergessene Tage trägst du im Monat oder in der Woche nach:
 
 4. Speichern.
 
-**Heute eintragen** auf dem Live-Stand öffnet gleich den heutigen Tag. Arbeitstage ohne Eintrag der letzten 31 Tage meldet [Zu tun](Bedienung-Zu-tun) mit **Nachtragen**. Öffnest du einen fehlenden Tag aus Zu tun, steht neben **Speichern** der Knopf **Speichern und nächster fehlender Tag** mit der Zahl der übrigen Tage, zum Beispiel „(noch 3)“. Er speichert und öffnet gleich den nächsten Tag ohne Eintrag. Beim letzten Tag fehlt er.
+**Heute eintragen** auf dem Live-Stand öffnet gleich den heutigen Tag. Arbeitstage ohne Eintrag der letzten 31 Tage meldet [Zu tun](Bedienung-Zu-tun) mit **Nachtragen**. Öffnest du einen Tag im Blatt (auch ohne den Weg über Zu tun) und fehlen noch weitere Arbeitstage, steht neben **Speichern** der Knopf **Speichern und weiter** mit der Zahl der übrigen Tage, zum Beispiel „(noch 3)“. Er speichert und öffnet gleich den nächsten Tag ohne Eintrag. Beim letzten Tag fehlt er.
 
 ## Pause
 

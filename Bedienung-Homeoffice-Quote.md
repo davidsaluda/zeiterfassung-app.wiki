@@ -48,7 +48,7 @@ Jede Ampel steht neben ihrem Ring, unter dem Titel der Karte: auf dem Live-Stand
 - **Gelb, „Büro-Zeit nötig“:** Es ist noch Büro-Zeit nötig, damit die Quote am Ende des Zeitraums nicht über der Grenze liegt. Die App nennt die Stunden, die bis dahin noch im Büro nötig sind („Bis Monatsende noch 6:00 Std. im Büro nötig“). Mit dieser Büro-Zeit ist die Grenze noch zu halten.
 - **Rot, „Nicht zu halten“:** Auch mit Büro an allen restlichen Arbeitstagen ist die Grenze nicht mehr zu halten.
 
-Unter dem Satz stehen Zahlenzeilen. Die Karte **Quote Monat** zeigt Zeit im Homeoffice und im Büro, mit Grenze auch „noch … HO möglich“ (in Klammern Tage und Stunden). Die Karte **Quote Jahr** zeigt mit Prognose und Grenze „Prognose Jahresende“ mit der Quote, darunter die Reserve (in Klammern Tage) und „Luft bis … %“; liegt die Prognose über der Grenze, steht dort „zu viel HO“. Ohne Prognose zeigt sie Homeoffice und Büro.
+Unter dem Satz stehen Zahlenzeilen. Die Karte **Quote Monat** zeigt Zeit im Homeoffice und im Büro, mit Grenze auch „noch … HO möglich“ (in Klammern Tage und Stunden). Die Karte **Quote Jahr** zeigt mit Prognose und Grenze „Prognose Jahresende“ mit der Quote, darunter die Reserve (in Klammern Tage) und „Luft bis … %“; liegt die Prognose über der Grenze, steht dort „zu viel HO“. Ohne Prognose oder ohne gearbeiteten Tag im Jahr zeigt sie Homeoffice und Büro.
 
 Gerechnet wird mit dem Soll der restlichen Arbeitstage. Urlaub und Feiertage zählen nicht als Arbeitstage. Eine laufende Stempeluhr zählt mit, so wie „Gehen“ sie jetzt buchen würde. Läuft die Uhr seit einem früheren Tag, zählt sie nicht.
 
@@ -69,7 +69,7 @@ Oben in der Karte für den Monat und in der Karte für das Jahr (Titel zum Beisp
 Beide Karten nennen darunter, was du wissen willst (ein „?“ erklärt die Zeile):
 
 - **Noch möglich im Homeoffice** (über der Grenze: **Über der Grenze um**): wie viel HO-Zeit noch geht, auch in Tagen.
-- **Bei diesem Tempo:** die Quote am Ende, wenn du so oft im Büro bist wie bisher im Schnitt.
+- **Bei diesem Tempo:** die Quote am Ende, wenn du so oft im Büro bist wie bisher im Schnitt. Hast du im Monat noch keinen Tag gearbeitet, zählt der Schnitt des Jahres; ohne gearbeiteten Tag im Jahr steht dort „–“.
 - **Büro noch nötig:** so viel Büro-Zeit braucht es mindestens noch, damit die Quote unter der Grenze bleibt (oder „nicht mehr möglich“).
 - **Wenn alles Restliche HO wäre:** die Quote am Ende, wenn du an allen restlichen Soll-Tagen im Homeoffice arbeitest.
 - **So wird gerechnet** (aufklappbar): der Rechenweg mit Zahlen.
@@ -77,7 +77,7 @@ Beide Karten nennen darunter, was du wissen willst (ein „?“ erklärt die Zei
 Die Karte für das Jahr hat dazu den Abschnitt **Büro pro Woche** mit der **Jahres-Prognose**:
 
 1. Sie nimmt an, dass du an einer festen Zahl von Tagen pro Woche im Büro bist. Wähle 0 bis 5 zum Antippen oder **Automatisch**.
-2. **Automatisch** nimmt so viele Büro-Tage pro Woche wie bis heute im Schnitt (bei Teilzeit bezogen auf deine Arbeitstage). Wochen mit Feiertag oder Urlaub zählen anteilig. „Bei diesem Tempo“ ist das Ergebnis von Automatisch.
+2. **Automatisch** nimmt so viele Büro-Tage pro Woche wie bis heute im Schnitt (bei Teilzeit bezogen auf deine Arbeitstage). Wochen mit Feiertag oder Urlaub zählen anteilig. „Bei diesem Tempo“ ist das Ergebnis von Automatisch. Ohne gearbeiteten Tag im Jahr heißt der Knopf **Automatisch (noch kein Tempo)**. Solange du keine Zahl gewählt hast, steht statt der Quote „Noch kein gearbeiteter Tag, darum noch keine Prognose nach deinem Tempo.“ (eingeklappt im Monat „–“). Wählst du eine Zahl von 0 bis 5, rechnet die Prognose damit.
 
 ![Jahres-Prognose mit „2 Tage“ Büro pro Woche gewählt](bilder/ho-spielraum-prognose.jpg)
 
@@ -85,7 +85,7 @@ Die Karte für das Jahr hat dazu den Abschnitt **Büro pro Woche** mit der **Jah
 
 Auf der Seite **Monat** zeigt ein Kasten **Prognose** oben das Etikett, darunter je Zeile eine Aussage, zum Beispiel „Bei diesem Tempo“. Die Jahres-Prognose steht dort eingeklappt, ein Tipp auf **Jahres-Prognose** klappt sie auf (ohne weiteres Etikett „Jahr“).
 
-Droht die Quote im Monat über die Grenze und ist auch das Jahr nicht sicher, sagt dir das auch [Zu tun](Bedienung-Zu-tun) und nennt die nötigen Büro-Tage. Ist das Jahr nicht zu halten (rot) oder liegt die Prognose fürs Jahr über der Grenze (gelb), steht dort ein Eintrag zum Jahr. Beides entfällt, wenn die Karte **Quote Monat** bzw. **Quote Jahr** des Live-Stands schon gelb oder rot warnt.
+Droht die Quote im Monat über die Grenze und ist auch das Jahr nicht sicher, sagt dir das auch [Zu tun](Bedienung-Zu-tun) und nennt die nötigen Büro-Tage. Ist das Jahr nicht zu halten (rot) oder liegt die Prognose fürs Jahr über der Grenze (gelb), steht dort ein Eintrag zum Jahr. Beides entfällt, wenn die Karte **Quote Monat** bzw. **Quote Jahr** des Live-Stands schon gelb oder rot warnt. Ohne gearbeiteten Tag im Jahr gibt es den Monats-Hinweis und den gelben Eintrag zur Prognose noch nicht.
 
 ## Homeoffice-Übersicht
 
@@ -95,13 +95,13 @@ Droht die Quote im Monat über die Grenze und ist auch das Jahr nicht sicher, sa
 
 Pro Jahr stehen dort:
 
-- immer die Quote, die Stunden im Homeoffice und im Büro, die reinen Homeoffice-Tage und die Büro-Tage
+- immer die reinen Homeoffice-Tage, die Büro-Tage (auch mit Homeoffice am selben Tag), die Stunden im Homeoffice und im Büro und zuletzt die Quote (hervorgehoben), in derselben Reihenfolge wie im PDF
 - die Abwesenheiten (Erholungsurlaub, Angesparter Urlaub, Gleittage, Sonderurlaub, Kranktage, Kind krank, Dienstbefreiung ganztags und stundenweise, Krank im Dienst, Tage in Elternzeit) nur, wenn es sie im Jahr gibt und ihr Modul an ist. Trifft keine zu, fehlt die Karte „Abwesenheit“ ganz.
 - die Kranktage zusätzlich einzeln mit Attest-Datum, die Elternzeit als Zeitraum. Ohne Zeitraum fehlt die Karte.
 - darunter „davon vor Beginn der Erfassung“, nur wenn es solche Kranktage (Startwert) gibt
 - bei den Startwerten die Stunden immer, die Tage nur, wenn sie über 0 liegen
 
-Dieselbe Regel gilt in den Dateien (PDF, Excel): Zeilen mit 0 fallen weg, leere Blätter auch.
+Dieselbe Regel gilt in den Dateien (PDF, Excel): Zeilen mit 0 fallen weg, leere Blätter auch. Liegt das ganze Jahr vor dem Erfassungsbeginn (Erfassung gültig ab, sonst dein erster Eintrag), zeigt die Seite nur „Vor dem Erfassungsbeginn (TT.MM.JJJJ) – hier gibt es noch nichts zu zählen.“
 
 ![Homeoffice-Übersicht: Kranktage und Elternzeit als Zeiträume mit Attest-Datum und Hinweis „geht 2027 weiter“](bilder/homeoffice-uebersicht-zeitraeume.jpg)
 
@@ -121,7 +121,7 @@ Die Seite zeigt dein ganzes Jahr auf einen Blick:
 
 ![Jahreskarte am Handy: Ring, Summen und schmale Säulen](bilder/handy-jahr.jpg)
 
-2. **Säulen je Monat:** die Quote jedes Monats, mit einer Linie an deiner Grenze. Rot ist ein Monat über der Grenze, grau ein Monat ohne Quote. Monate vor Beginn der Erfassung fehlen, die übrigen Säulen werden dafür breiter; liegt das ganze Jahr davor, bleiben alle zwölf grau. Ein Tipp auf eine Säule öffnet den Monat.
+2. **Säulen je Monat:** die Quote jedes Monats, mit einer Linie an deiner Grenze. Rot ist ein Monat über der Grenze, grau ein Monat ohne Quote. Monate vor Beginn der Erfassung fehlen, die übrigen Säulen werden dafür breiter; liegt das ganze Jahr davor, zeigt die Seite nur „Vor dem Erfassungsbeginn (TT.MM.JJJJ) – hier gibt es noch nichts zu zählen.“ Ein Tipp auf eine Säule öffnet den Monat.
 
 ![Seite „Jahr“ mit roter Säule für einen Monat über der Grenze](bilder/jahr-ueber-grenze.jpg)
 

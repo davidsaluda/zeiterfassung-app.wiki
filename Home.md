@@ -61,7 +61,7 @@ Die Seiten folgen den Gruppen der Hilfe in der App:
 - Urlaub mit Übertrag und Angespartem Urlaub, Gleittage, Familientage, Urlaubsplanung und Vorschläge für Brückentage (ab 1. November auch für das Folgejahr)
 - Krank und Attest, auch mehrere Tage am Stück (die App erinnert, wenn ein Attest fehlt), Sonderurlaub, Kind krank, Dienstbefreiung (ganzer Tag oder stundenweise, zum Beispiel ein Arzttermin)
 - Homeoffice-Quote mit einstellbarer Grenze, oder ohne Grenze, ohne Homeoffice oder nur Homeoffice
-- Monatsnachweis für den Arbeitgeber mit Unterschrift (Ort und Datum wählbar, auf Wunsch zweite Unterschrift)
+- Monatsnachweis für den Arbeitgeber mit Unterschrift (Ort und Datum wählbar, auf Wunsch zweite Unterschrift; ab Werk nur im Profil „Nur Büro“ an)
 - Homeoffice-Übersicht und Export als PDF, Excel und CSV, Monatsnachweis auch als Word, dazu Kalender (.ics)
 - Feiertage aller 16 Bundesländer, eigene freie Tage
 - Kacheln des Live-Stands nach eigenem Wunsch anpassen

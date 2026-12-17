@@ -23,7 +23,7 @@ Du hast einen eigenen Server mit der Zeiterfassung ([Server (Docker)](Server-Doc
 
    ![Karte „Eigener Server als Speicherort“: Der Server verlangt eine Anmeldung](bilder/sync-server-anmeldung.jpg)
 
-7. Schritt „Sync-Passwort festlegen“ (entfällt, wenn schon ein Passwort festgelegt ist, z. B. das Passwort der Sicherung): das Sync-Passwort (mindestens 12 Zeichen) zweimal eintragen, dann **Weiter**. Ein älteres, kürzeres Passwort gilt weiter, wenn es zu vorhandenen Sync-Dateien passt. Auf allen Geräten und am Server dasselbe ([Sync-Passwort](Synchronisieren#sync-passwort)). Am Desktop und am Server geht das auch in der vollen Karte mit **Passwort festlegen**. Unter Android legst du es dort nicht fest, sondern unter **Daten → Sicherung**, Karte „Sichern“, Abschnitt „Passwort der Sicherung“, mit **Passwort festlegen**.
+7. Schritt „Sync-Passwort eingeben“ (heißt „Sync-Passwort festlegen“, solange am Server noch keine Sync-Datei liegt; entfällt, wenn schon ein Passwort festgelegt ist, z. B. das Passwort der Sicherung): dasselbe Sync-Passwort wie am Server zweimal eintragen (mindestens 12 Zeichen), dann **Weiter**. Ein älteres, kürzeres Passwort gilt weiter, wenn es zu vorhandenen Sync-Dateien passt. Auf allen Geräten und am Server dasselbe ([Sync-Passwort](Synchronisieren#sync-passwort)). Am Desktop und am Server geht das auch in der vollen Karte mit **Passwort festlegen**. Unter Android legst du es dort nicht fest, sondern unter **Daten → Sicherung**, Karte „Sichern“, Abschnitt „Passwort der Sicherung“, mit **Passwort festlegen**.
 8. Schritt „Zum ersten Mal synchronisieren“: **Jetzt synchronisieren**, dann **Fertig**. **Automatisch synchronisieren** eingeschaltet lassen.
 
 Gut zu wissen:
@@ -47,7 +47,7 @@ Sie brauchen keine eigene App.
 
 3. In Safari über *Teilen* **Zum Home-Bildschirm** wählen und die App immer von dort starten.
 4. In der Web-App unter **Daten → Sicherung**, Karte „Sichern“, Abschnitt „Passwort der Sicherung“, dasselbe Passwort wie auf den anderen Geräten festlegen (**Passwort festlegen**). Unter **Daten → Synchronisieren** gibt es dafür kein eigenes Feld.
-5. Fertig. Die Web-App synchronisiert von selbst mit dem Server: beim Öffnen (erst wenn der Live-Stand steht, ohne Netz gar nicht), beim Zurückkehren in die App (höchstens einmal je Minute), alle 15 Minuten und mit **Jetzt synchronisieren**. Antwortet der Server nicht, bricht die App nach 15 Sekunden ab. Ohne Verbindung arbeitest du weiter, das Synchronisieren holt es später nach. Wie lange eine Änderung bis zum anderen Gerät braucht: [Wann synchronisiert wird](Synchronisieren#wann-synchronisiert-wird).
+5. Fertig. Die Web-App synchronisiert von selbst mit dem Server: beim Öffnen (erst wenn der Live-Stand steht, ohne Netz gar nicht), beim Zurückkehren in die App (höchstens einmal je Minute), alle 15 Minuten und mit **Jetzt synchronisieren**. Solange sie sichtbar ist, sieht sie Änderungen anderer Geräte am Server nach wenigen Sekunden (ohne Verbindung dazu alle 90 Sekunden). Antwortet der Server nicht, bricht die App nach 15 Sekunden ab. Ohne Verbindung arbeitest du weiter, das Synchronisieren holt es später nach. Wie lange eine Änderung bis zum anderen Gerät braucht: [Wann synchronisiert wird](Synchronisieren#wann-synchronisiert-wird).
 
 Die Web-App fürs Handy braucht eine https-Adresse, der das Handy vertraut. Ist die Seite nur über http mit IP und Port erreichbar, am iPhone die normale Seite benutzen (mit Verbindung, auch über VPN) und zum Home-Bildschirm hinzufügen.
 

@@ -30,6 +30,7 @@ Der **Hintergrund** hinter den Karten ist ab Werk **Aurora** mit drei großen Fa
 Auf derselben Seite stehen auch:
 
 - **Kacheln anpassen:** welche Karten der Live-Stand zeigt und in welcher Folge (siehe [Kacheln anpassen](Bedienung-Erste-Schritte#kacheln-anpassen)).
+- **Benachrichtigung** (nur Android, nur mit Stempeluhr): Schalter **Benachrichtigung, solange die Uhr läuft**. Gilt nur auf diesem Gerät (siehe [Benachrichtigung, solange die Uhr läuft](Bedienung-Zeiten-und-Stempeluhr#benachrichtigung-solange-die-uhr-läuft-android)).
 
 ![Karte „Kacheln anpassen“ am Rechner: Griff zum Ziehen und Schalter je Karte, Knopf „Standard“](bilder/einstellungen-uebersicht-anordnen.jpg)
 
@@ -167,8 +168,8 @@ Bei Weg 3 brauchen alle gewählten Tage Stunden, höchstens 10 je Tag und 60 je 
 |---|---|---|
 | **Nur Zeiterfassung** | ohne Homeoffice-Grenze, ohne Spielraum, Familientage und Angesparten Urlaub | zur Wahl |
 | **Mit Homeoffice-Grenze** | mit Quote und Spielraum, ohne Familientage und Angesparten Urlaub | zur Wahl |
-| **Büro + Homeoffice** | Blau, Hell oder Dunkel wie das Gerät; Bayern mit Faschingsdienstag, Heiligabend und Silvester, alle Module an | zur Wahl |
-| **Nur Büro** | Blau, Hell oder Dunkel wie das Gerät; 40,5 Stunden, 28 Urlaubstage, kein Homeoffice, weniger Seiten | ausgeblendet |
+| **Büro + Homeoffice** | Blau, Hell oder Dunkel wie das Gerät; Bayern mit Faschingsdienstag, Heiligabend und Silvester, alle Module an außer dem Monatsnachweis | zur Wahl |
+| **Nur Büro** | Blau, Hell oder Dunkel wie das Gerät; 40,5 Stunden, 28 Urlaubstage, kein Homeoffice, weniger Seiten; Monatsnachweis an (in den anderen Profilen aus) | ausgeblendet |
 | **Nur Homeoffice** | Blau, Hell oder Dunkel wie das Gerät; ohne Büro-Tage, ohne HO-Spielraum, Gleittage, Familientage und Freizeitkonto | ausgeblendet |
 
 - Mit dem Schalter in jeder Zeile blendest du ein Profil aus der Auswahl aus oder ein. Das gilt für dieses Gerät, schon angewendete Regeln bleiben.
@@ -184,9 +185,9 @@ Bei Weg 3 brauchen alle gewählten Tage Stunden, höchstens 10 je Tag und 60 je 
 
 - Jeder Reiter ist ein Modul. Die Schalter heißen: Zu tun; Woche, Monat, Stempeluhr, Gleitzeit-Konto, Freizeitkonto und Freizeitausgleich; Spielraum (nur mit HO-Grenze), Jahr; Urlaub, Gleittage, Familientage, Angesparter Urlaub, Urlaubsplanung, Krankmeldungen, Sonderurlaub, Kind krank, Dienstbefreiung; Monatsnachweis, Export, die Export-Formate (PDF; Excel und Word beim Monatsnachweis; CSV; Kalender), Homeoffice-Übersicht; Sicherung, Synchronisieren, Synchronisieren über GitHub, Geräte koppeln; Hilfe.
 - Die Schalter stehen in eingeklappten Gruppen mit Zähler (etwa „6 von 9 an“): Live-Stand, Zeit, Homeoffice, Abwesenheit, Auswertung, Dateiformate, Daten und Hilfe.
-- Oben stehen die Voreinstellungen **Einfach**, **Üblich** und **Alles**. Sie schalten nur, was die App zeigt, Einträge zählen weiter. **Einfach** schaltet Spielraum, Homeoffice-Übersicht und die Formate Excel und Word, CSV und Kalender ab, **Üblich** nur das Format Kalender, **Alles** schaltet alles ein. Synchronisieren, Synchronisieren über GitHub und Geräte koppeln behalten ihren Stand.
+- Oben stehen die Voreinstellungen **Einfach**, **Üblich** und **Alles**. Sie schalten nur, was die App zeigt, Einträge zählen weiter. **Einfach** schaltet Spielraum, Homeoffice-Übersicht, Monatsnachweis und die Formate Excel und Word, CSV und Kalender ab, **Üblich** den Monatsnachweis und das Format Kalender, **Alles** schaltet alles ein. Synchronisieren, Synchronisieren über GitHub und Geräte koppeln behalten ihren Stand.
 - Nur **Live-Stand**, **Tag** und **Einstellungen** bleiben immer.
-- Ab Werk sind alle Module an, außer deine Vorlage schaltet einzelne ab. Das Profil „Büro + Homeoffice“ schaltet wieder alles ein.
+- Ab Werk sind alle Module an außer dem Monatsnachweis (der nur im Profil „Nur Büro“ an ist), außer deine Vorlage schaltet weitere ab. Das Profil „Büro + Homeoffice“ schaltet wieder alles ein, außer dem Monatsnachweis (den schaltest du selbst ein).
 - Die App rechnet unverändert weiter. Vorhandene Einträge bleiben erhalten und sind nach dem Einschalten wieder da. Ein Tag, der schon eine abgeschaltete Art hat (zum Beispiel Gleittag), behält sie.
 - Die Auswahl kommt beim Synchronisieren mit und wird in Profilen gespeichert.
 - **Synchronisieren** ist das einzige Modul, das nur für dieses Gerät gilt. Mehr dazu: [Synchronisieren: Abschalten](Synchronisieren#abschalten).
@@ -206,6 +207,8 @@ So bringst du das Konto wieder in Ordnung:
 1. In der Karte **Gleitzeit-Konto** (nur mit dem Modul Gleitzeit-Konto) unter **Stand (hh:mm)** den richtigen Stand eintragen, zum Beispiel aus deiner Abrechnung.
 2. Unter **am Ende von** das Datum eintragen, für das dieser Stand gilt.
 3. **Stand festlegen**. Die App rechnet ab dort weiter.
+
+Ohne Startwerte beginnt das Gleitzeit-Konto am Tag deines ersten Eintrags, Tage davor haben dort kein Soll. Trägst du einen früheren Tag nach, beginnt das Konto ab diesem Tag.
 
 ## Dieses Gerät
 
@@ -230,7 +233,7 @@ Darunter steht das [Fehlerprotokoll](Bedienung-Daten-und-Sync#fehlerprotokoll).
 ## Neu (Dezember 2026)
 
 - **Jetzt auf Update prüfen:** **Einstellungen → Über die App** fragt sofort bei GitHub nach der neuesten Version (Windows, Android, Server-Admins).
-- **Monatsnachweis:** Knopf zum Öffnen des Nachweises für den Monat.
+- **Monatsnachweis:** Knopf zum Öffnen des Nachweises für den Monat. Ab Werk nur im Profil „Nur Büro“ an, sonst unter **Module und Profile** einschalten.
 - **Einrichtung:** Zuletzt fragt sie „Seit wann erfasst du hier?“. „Ab heute“ ab Werk ändert nichts an früheren Daten.
 - **Suche:** Schnellwahl für den Zeitraum („Dieses Jahr“, „Letzte 12 Monate“, „Alle Jahre“).
 - **Menü:** Die Punkte stehen in den Gruppen **Oft** und **Mehr**.

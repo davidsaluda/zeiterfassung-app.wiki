@@ -4,6 +4,9 @@ Hier stehen Fragen, die für alle Fassungen gelten. Fragen zu einer Fassung, zum
 
 ## Allgemein
 
+**Eine Seite zeigt „Die Seite ließ sich gerade nicht anzeigen. Bitte „Neu versuchen“ tippen.“**
+Tippe **Neu versuchen** oder **Zum Live-Stand**. Hilft das nicht, lade die App neu (manchmal steht dort gleich **Neu laden**). Deine Daten sind davon nicht betroffen.
+
 **Mein Gleitzeit-Stand oder die Soll-Zeiten sind plötzlich anders.**
 Das passiert, wenn sich Regeln, Feiertage, freie Tage oder Abschnitte auch für vergangene Tage ändern (rückwirkend oder mit einem Datum in der Vergangenheit). Trage danach unter **Einstellungen → Person und Startwerte** den Gleitzeit-Stand mit Datum neu ein. Siehe [Gleitzeit-Stand plötzlich anders](Bedienung-Einstellungen#gleitzeit-stand-plötzlich-anders).
 
@@ -43,6 +46,9 @@ Als eigenes Programm gibt es sie nur für Windows und Android. Auf allen anderen
 Alle Geräte, die zusammen synchronisieren, brauchen dieselbe Version. Nutzt ein anderes Gerät schon eine neuere, sagt das die Karte [Zu tun](Bedienung-Zu-tun). Bring dann alle Geräte auf denselben Stand.
 
 ![Karte „Zu tun“: Ein anderes Gerät nutzt schon eine neuere Version](bilder/fragen-andere-version.jpg)
+
+**Ein Gerät „hinkt hinterher“.**
+Auf der Seite „Synchronisieren“ zeigt **Stand der Geräte**, ob alle Geräte denselben Stand haben. Hinkt eines, öffne die App dort und wähle **Jetzt synchronisieren**. Hinkt es seit mehr als 7 Tagen hinterher, meldet es auch [Zu tun](Bedienung-Zu-tun), ohne Namen; welches Gerät, zeigt Stand der Geräte. Siehe [Stand der Geräte](Synchronisieren#stand-der-geräte).
 
 **Der Knopf „Rückgängig“ ist verschwunden.**
 Die Leiste **Rückgängig** bleibt 15 Sekunden. Rückgängig geht nur für den letzten Schritt, auch nach **Laufende Zeit verwerfen**. Danach änderst du den Tag von Hand. Siehe [Rückgängig](Bedienung-Erste-Schritte#rückgängig).

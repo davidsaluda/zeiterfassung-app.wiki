@@ -6,7 +6,7 @@ Auf dem **Live-Stand** steht die Karte **Zu tun**. Sie zeigt, was du erledigen s
 
 ![Karte „Heute“ ohne Karte „Zu tun“, weil nichts offen ist](bilder/zutun-leer.jpg) ![Handy: Zahl der offenen Einträge am Symbol des Live-Stands in der unteren Leiste](bilder/zutun-zahl-am-symbol.jpg)
 
-Jeder Eintrag hat eine Stufe (rot = dringend, gelb = bald, Info = Hinweis), einen kurzen Text und einen Knopf, der zur passenden Stelle führt. Rote Einträge stehen oben.
+Jeder Eintrag hat eine Stufe (rot = dringend, gelb = bald, Info = Hinweis), einen kurzen Text und einen Knopf, der zur passenden Stelle führt. Rote Einträge stehen oben. Rote und gelbe Einträge stehen auf dem Live-Stand direkt unter der Karte **Heute**; reine Hinweise (Info) stehen an ihrem Platz in der Folge der Kacheln: als Karte **Hinweise**, wenn oben schon rote oder gelbe Einträge stehen, sonst als Karte **Zu tun**.
 
 ## Die Einträge
 
@@ -21,10 +21,12 @@ Jeder Eintrag hat eine Stufe (rot = dringend, gelb = bald, Info = Hinweis), eine
 | rot | Das letzte Synchronisieren ist fehlgeschlagen | **Ansehen**: Der Grund steht auf der Seite Synchronisieren. |
 | rot | Konflikt nach dem Synchronisieren | **Entscheiden** |
 | gelb | Seit 7 Tagen nicht synchronisiert | **Synchronisieren** |
+| gelb | Ein anderes Gerät hinkt seit mehr als 7 Tagen hinterher (eine Änderung dieses Geräts fehlt dort noch; der Eintrag nennt kein Gerät) | **Ansehen** führt zu **Stand der Geräte** auf der Seite [Synchronisieren](Synchronisieren#stand-der-geräte) |
 | gelb | Die Freigabe für andere Geräte ist zu, bis du das Netz mit „Ist das dein Heimnetz?“ bestätigst | **Bestätigen** |
-| gelb | Arbeitstage ohne Eintrag (bis 31 Tage zurück) | **Nachtragen** öffnet den ältesten Tag. Bei mehreren Tagen steht dazu je Tag ein Knopf („Mo 09.06.“). Sind es mehr als 8, stehen erst die letzten 8 da, **Alle Tage (N)** zeigt alle. Im Tag führt **Speichern und nächster fehlender Tag** weiter (siehe [Von Hand nachtragen](Bedienung-Zeiten-und-Stempeluhr#von-hand-nachtragen)). |
+| gelb | Arbeitstage ohne Eintrag (bis 31 Tage zurück) | **Nachtragen** öffnet den ältesten Tag. Bei mehreren Tagen steht dazu je Tag ein Knopf („Mo 09.06.“). Sind es mehr als 8, stehen erst die letzten 8 da, **Alle Tage (N)** zeigt alle. Im Tag führt **Speichern und weiter** weiter (siehe [Von Hand nachtragen](Bedienung-Zeiten-und-Stempeluhr#von-hand-nachtragen)). |
 | gelb | „Stempeluhr vergessen?“: Am letzten Arbeitstag ist nichts eingetragen | **Nachtragen** |
 | rot | Ein Eintrag überschneidet sich mit der laufenden Stempeluhr (kommt per Synchronisieren von einem anderen Gerät) | **Tag ändern**, sonst lehnt **Gehen** die doppelte Zeit ab |
+| rot | Auf zwei Geräten lief eine Stempeluhr, eine musste beim Synchronisieren weichen: „Stempeluhr ab 08:00 Uhr (Homeoffice) beim Synchronisieren beendet, nicht gebucht …“ Es gilt das frühere Kommen. Der Eintrag bleibt, bis du die Zeit nachgetragen hast oder ihn unter [Daten prüfen](Bedienung-Daten-und-Sync#daten-prüfen) ignorierst | **Tag ändern** |
 | rot | Die Stempeluhr läuft seit gestern oder über 10 Stunden | **Gehen nachtragen** (siehe [Gehen vergessen](Bedienung-Zeiten-und-Stempeluhr#gehen-vergessen)) |
 | rot | Krank länger als 3 Tage, Attest fehlt (auch für eine Phase aus dem Vorjahr) | **Attest eintragen** |
 | gelb, ab 14 Tagen rot | Angesparter Urlaub verfällt: Der Hinweis kommt 90 Tage vorher, nennt das Datum und die Resttage und gilt je Herkunftsjahr | **Urlaub planen** |
@@ -33,10 +35,10 @@ Jeder Eintrag hat eine Stufe (rot = dringend, gelb = bald, Info = Hinweis), eine
 | Info | Nach der Frist des Resturlaubs: wie viel angespart wurde und wie viel verfallen ist (mindestens 6 Wochen lang) | **Ansehen** |
 | gelb | Mehr als 24 Stunden je Arbeitstag: Wochenstunden passen nicht zu den Arbeitstagen, in den Regeln oder in einem Abschnitt | **Ändern** führt zu **Einstellungen → Arbeitszeit und Regeln** |
 | rot | Homeoffice des Jahres ist nicht mehr zu halten: auch mit Büro an allen restlichen Arbeitstagen über der Grenze | **Ansehen** |
-| gelb oder rot | Quote droht: Homeoffice im Monat kommt über die Grenze (rot, wenn es auch mit nur noch Büro-Tagen nicht reicht) | **Ansehen**: nennt die nötigen Büro-Tage |
-| gelb | Die Prognose für das Jahr liegt über der Grenze | **Ansehen** |
+| gelb oder rot | Quote droht: Homeoffice im Monat kommt über die Grenze (rot, wenn es auch mit nur noch Büro-Tagen nicht reicht; erst ab dem ersten gearbeiteten Tag im Jahr) | **Ansehen**: nennt die nötigen Büro-Tage |
+| gelb | Die Prognose für das Jahr liegt über der Grenze (erst ab dem ersten gearbeiteten Tag oder mit einer Zahl von Hand) | **Ansehen** |
 | gelb | Gleitzeit-Konto weit im Plus oder Minus (ab Werk 40 Stunden, änderbar unter Einstellungen → Arbeitszeit und Regeln, Gruppe Hinweise) | **Woche ansehen** |
-| Info | Monatsnachweis für den Vormonat erstellen (ab dem ersten Arbeitstag des Monats, nur wenn im Nachweis Name oder Arbeitgeber steht und der Vormonat Einträge hat) | **Zum Nachweis** |
+| Info | Monatsnachweis für den Vormonat erstellen (ab dem ersten Arbeitstag des Monats, nur wenn das Modul Monatsnachweis an ist, im Nachweis Name oder Arbeitgeber steht und der Vormonat Einträge hat) | **Zum Nachweis** öffnet gleich den Vormonat |
 | Info | Startwerte fehlen: Du hast mitten im Jahr „ab heute“ angefangen und noch keine Startwerte eingetragen | **Startwerte eintragen** führt zu **Einstellungen → Person und Startwerte** |
 | Info | „Urlaub 2027 planen“ (nur im Dezember, mit dem Folgejahr) | **Zur Planung** (siehe [Folgejahr ab 1. November](Bedienung-Urlaub#folgejahr-ab-1-november)). **Nicht mehr zeigen** blendet es aus. |
 | Info | Die Stempeluhr endet jetzt spätestens um 23:59 (einmal nach dem Update, nur wenn du schon über Mitternacht gestempelt hast) | **Einstellen** (siehe [Über Mitternacht](Bedienung-Zeiten-und-Stempeluhr#über-mitternacht)) |
@@ -57,12 +59,12 @@ Im Januar steht darunter die Karte **Jahreswechsel** (siehe [Urlaub](Bedienung-U
 
 Je Eintrag führt ein Knopf zum Ziel. Später und Nicht mehr zeigen findest du je Eintrag unter **Ausblenden**.
 
-- **Später** blendet den Eintrag auf diesem Gerät 7 Tage aus.
-- **Nicht mehr zeigen** blendet ihn auf diesem Gerät dauerhaft aus. Das gibt es **nicht für rote Einträge**.
+- **Später** blendet den Eintrag 7 Tage aus.
+- **Nicht mehr zeigen** blendet ihn dauerhaft aus. Das gibt es **nicht für rote Einträge**.
 
 ![Karte „Zu tun“ mit den Knöpfen „Später“ und „Nicht mehr zeigen“ an einem gelben Eintrag](bilder/zutun-spaeter.jpg)
 
-Beides gilt nur für das Gerät, auf dem du klickst.
+Beides gilt auch auf deinen anderen Geräten, sobald sie synchronisieren (seit 16.12.2026, Sync-Format 13) und stehen auch in deiner Sicherung. In der Demo lässt sich nichts ausblenden. Beim Monatsnachweis hakt es nur den einen Monat ab. Ganz aus ist diese Erinnerung, wenn im Nachweis weder Name noch Arbeitgeber stehen oder das Modul Monatsnachweis aus ist.
 
 ## Modul und Regeln
 

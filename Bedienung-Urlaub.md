@@ -6,6 +6,8 @@
 
 ![Abwesenheit → Urlaub mit Urlaubsplanung](bilder/urlaub.jpg)
 
+Liegt das ganze Jahr vor dem Erfassungsbeginn, zeigt die Seite nur „Vor dem Erfassungsbeginn (TT.MM.JJJJ) – hier gibt es noch nichts zu zählen.“ Das gilt auch für die Zähler unter Sondertage; das Freizeitkonto dort bleibt.
+
 Im Menü und im Reiter heißt die Seite immer „Urlaub“, die Überschrift zeigt den Bereich „Abwesenheit“. Das Modul dazu heißt „Urlaub“ (**Einstellungen → Module und Profile**, Gruppe **Abwesenheit**). Oben wählst du die Ansicht **Einfach** oder **Erweitert**.
 
 - **Anspruch:** ab Werk 30 Urlaubstage im Jahr, änderbar unter **Einstellungen → Arbeitszeit und Regeln** („Urlaubstage pro Jahr“). Für ein einzelnes Jahr mit eigenem Wert trägst du ihn unter **Erweitert** ein. Dann gilt die Regel für dieses Jahr nicht.
@@ -137,7 +139,7 @@ Tage, die noch kommen, trägst du in einem Zug ein: Erholungsurlaub, Gleittage, 
 **Abwesenheit → Urlaub**, Karte **Erholungsurlaub** → **Urlaub planen**
 
 1. Es öffnet sich das Blatt **Urlaub planen**. Oben die **Art** wählen.
-2. Im Monats-Raster den ersten Tag antippen, dann den letzten. Tippst du zuerst den späteren Tag, tauscht die App die beiden. Mit den Pfeilen blätterst du die Monate, am Rechner gehen auch die Pfeiltasten im Raster.
+2. Im Monats-Raster den ersten Tag antippen, dann den letzten. Tippst du zuerst den späteren Tag, tauscht die App die beiden. Mit den Pfeilen blätterst du die Monate; ein Tipp auf den Titel („Dezember 2026“) öffnet die Monatswahl: oben das Jahr mit ‹ und ›, darunter die zwölf Monate. Ein Tipp auf einen Monat wählt ihn, **Escape** schließt die Wahl, deine Auswahl bleibt. Am Rechner gehen auch die Pfeiltasten im Raster.
    Feiertage und eigene freie Tage haben im Raster einen roten, gestrichelten Rand und eine rote Zahl, wie im Monat. Ihr Name steht im Tooltip, die Legende heißt „Feiertag oder freier Tag“. Ein älterer Eintrag, der nicht zählt, hat einen roten Rand und ein **!**; die Legende nennt den Grund, zum Beispiel „zählt nicht: kein Werktag“.
 
    ![Raster im Blatt „Urlaub planen“: Feiertage gestrichelt, darunter die Legende](bilder/urlaub-planen-feiertag.jpg)
@@ -172,7 +174,7 @@ Die App schlägt dir Brückentage vor: Urlaubstage rund um einen Feiertag, die v
 1. Oben stehen die bis zu 3 besten Vorschläge, je Feiertag nur einer. Darunter stehen eingeklappt unter **Alle N Vorschläge** (N ist ihre Zahl, etwa „Alle 12 Vorschläge“) alle, auch weitere für denselben Feiertag, nach Monat gruppiert (etwa „Dezember 2026“) und nach Datum. Jede Zeile nennt Name, Sterne, Zeitraum, „3 Urlaubstage · 10 Tage am Stück“, die geschenkten Tage und den Status.
    - **Geschenkt** sind Feiertage an Tagen, an denen du sonst arbeitest, etwa „+1 Tag geschenkt durch Mo 01.11. (Allerheiligen)“ oder „+2 Tage geschenkt (Karfreitag, Ostermontag)“. Das ist, was der Feiertag gegenüber denselben Urlaubstagen in einer normalen Woche dazugibt. Ein Feiertag am Wochenende oder an deinem freien Teilzeit-Tag schenkt nichts.
    - 3 Sterne gibt es bei mindestens einem geschenkten Tag je Urlaubstag, 2 bei einem je zwei Urlaubstage, sonst 1. Die besten stehen oben.
-   - Ist an einem seiner Urlaubstage schon Urlaub eingetragen oder geplant (auch nur an einem Tag), verschwindet der Vorschlag, oben wie in der Liste darunter. Ein Ausrufezeichen heißt: mehr als dein Resturlaub (ohne Angesparten Urlaub); planen kannst du trotzdem.
+   - Ist an einem seiner Urlaubstage schon etwas eingetragen, auch geplanter Urlaub (auch nur an einem Tag), verschwindet der Vorschlag, oben wie in der Liste darunter. Ein Ausrufezeichen heißt: mehr als dein Rest an Erholungsurlaub (Angesparter Urlaub nicht mitgezählt); planen kannst du trotzdem.
 2. Ist die Urlaubsplanung an, tippst du auf einen Vorschlag. Dann öffnet sich das Blatt **Urlaub planen** mit genau diesen Tagen.
 
 ![Brückentage-Vorschlag angetippt: Blatt „Urlaub planen“ mit den vorgeschlagenen Tagen](bilder/urlaub-brueckentage.jpg)
