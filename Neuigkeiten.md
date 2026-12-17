@@ -2,6 +2,7 @@
 
 Was ist neu in der App? Für jede Version gibt es eine eigene Seite.
 
+- **[Version 20261217.0446](Neu-in-20261217.0446)**: Server (Docker): Gesundheitsprüfung des Containers.
 - **[Version 20261217.0352](Neu-in-20261217.0352)**: Laufende Stempeluhr auf allen Geräten, Android-Widget mit Pause, Weiter und „Soll um“, Benachrichtigung, solange die Uhr läuft (Android) und mehr.
 - **[Version 20261216.0028](Neu-in-20261216.0028)**: Live-Stand statt Übersicht, Monat und Jahr live, Angemeldete Geräte und mehr.
 - **[Version 20261213.2010](Neu-in-20261213.2010)**: Anmelden mit Benutzername oder E-Mail, E-Mails vom Server, Papierkorb: endgültig löschen und mehr.
