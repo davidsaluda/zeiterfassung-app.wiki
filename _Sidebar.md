@@ -2,7 +2,6 @@
 
 **Neuigkeiten**
 - [Version 20261219.1926](Neu-in-20261219.1926)
-- [Version 20261219.1810](Neu-in-20261219.1810)
 - [Version 20261217.1629](Neu-in-20261217.1629)
 - [Alle Versionen](Neuigkeiten)
 

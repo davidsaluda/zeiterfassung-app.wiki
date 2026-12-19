@@ -2,8 +2,7 @@
 
 Was ist neu in der App? Für jede Version gibt es eine eigene Seite.
 
-- **[Version 20261219.1926](Neu-in-20261219.1926)**: Start der Web-App hängt nicht mehr ohne Ende, Format der Daten.
-- **[Version 20261219.1810](Neu-in-20261219.1810)**: Quote-Ampel überall gleich, Tag-Spalte am Rechner, Hilfe und mehr.
+- **[Version 20261219.1926](Neu-in-20261219.1926)**: Quote-Ampel überall gleich, Start der Web-App hängt nicht mehr, Tag-Spalte am Rechner, Hilfe und mehr.
 - **[Version 20261217.1629](Neu-in-20261217.1629)**: Notiz mit einem Namen.
 - **[Version 20261217.0446](Neu-in-20261217.0446)**: Server (Docker): Gesundheitsprüfung des Containers.
 - **[Version 20261217.0352](Neu-in-20261217.0352)**: Laufende Stempeluhr auf allen Geräten, Android-Widget mit Pause, Weiter und „Soll um“, Benachrichtigung, solange die Uhr läuft (Android) und mehr.
