@@ -22,7 +22,7 @@ Wie jede Regel gilt die Änderung ab heute, ab einem Datum oder rückwirkend (si
 
 - **Quote** = Homeoffice-Zeit geteilt durch die ganze Arbeitszeit (Homeoffice plus Büro), minutengenau.
 - Die **Grenze** liegt ab Werk bei 80 %, änderbar unter **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Homeoffice** („HO-Grenze“).
-- Genau auf der Grenze ist erlaubt. Hat der Zeitraum eine [Quote-Ampel](#quote-ampel), hat der Ring ihre Farbe (grün, gelb oder rot). Sonst wird er erst über der Grenze rot. Der Pfeil am Ring zeigt die Grenze.
+- Genau auf der Grenze ist erlaubt. Hat der Zeitraum eine [Quote-Ampel](#quote-ampel), hat der Ring ihre Farbe (grün, gelb oder rot). Sonst wird er erst über der Grenze rot. Das Dreieck am Ring zeigt die Grenze.
 
 ![Kachel „Quote November“ mit 100 % Homeoffice: Der Ring hat die Farbe der Ampel (gelb)](bilder/quote-ueber-grenze.jpg)
 
@@ -52,7 +52,9 @@ Es gibt die Ampeln nur im Modus „mit Grenze“ und nur für den laufenden oder
 
 - **Grün, „Im Rahmen“:** Du brauchst keine Büro-Zeit mehr. Die App sagt „Keine Büro-Zeit mehr nötig“.
 - **Gelb, „Büro-Zeit nötig“:** Es ist noch Büro-Zeit nötig, damit die Quote am Ende des Zeitraums nicht über der Grenze liegt. Die App nennt die Stunden, die bis dahin noch im Büro nötig sind („Bis Monatsende noch 6:00 Std. im Büro nötig“). Mit dieser Büro-Zeit ist die Grenze noch zu halten.
-- **Rot, „Nicht zu halten“:** Auch mit Büro an allen restlichen Arbeitstagen ist die Grenze nicht mehr zu halten. Die App sagt dann „Auch mit Büro an allen restlichen Tagen über 80 % HO“. Gibt es keine Arbeitstage mehr, sagt sie „Über 80 % HO, keine Arbeitstage mehr in diesem Monat“ (beim Jahr: „in diesem Jahr“).
+- **Rot, „Nicht zu halten“:** Auch mit Büro an allen restlichen Arbeitstagen ist die Grenze nicht mehr zu halten, auch wenn das an eingetragenem Urlaub liegt. Die App sagt dann „Auch mit Büro an allen restlichen Tagen über 80 % HO“. Gibt es keine Arbeitstage mehr, sagt sie „Über 80 % HO, keine Arbeitstage mehr in diesem Monat“ (beim Jahr: „in diesem Jahr“).
+
+Die Farbe der Ampel gilt für das Ende des Zeitraums. Das Kästchen neben dem Ring („Gerade über/unter der 80-%-Grenze“) zeigt dagegen den Stand jetzt; bei gelber Ampel ist es gelb. Der Prognose-Kasten folgt der Ampel.
 
 Unter dem Satz stehen Zahlenzeilen:
 
@@ -78,7 +80,7 @@ Die frühere Warnkachel „Jahres-Prognose über … %“ auf dem Live-Stand gib
 
 Der Spielraum zeigt, wie viel Homeoffice-Zeit du noch dazunehmen kannst, ohne über die Grenze zu kommen, wenn du an den restlichen Tagen wie geplant (Soll) arbeitest. Es gibt ihn nur im Modus „mit Grenze“.
 
-Die Seite hat eine Kachel für den Monat und eine für das Jahr (Titel zum Beispiel **Jahr 2026**). Oben in jeder Kachel zeigt ein Ring die Quote bis heute, mit der Grenze als Marke, wie auf dem Live-Stand. Über der Grenze ist der Ring rot. Neben dem Ring steht **Gearbeitet**: die Zeit im Homeoffice und im Büro, also die Basis der Quote.
+Die Seite hat eine Kachel für den Monat und eine für das Jahr (Titel zum Beispiel **Jahr 2026**). Oben in jeder Kachel zeigt ein Ring die Quote bis heute, mit der Grenze als Marke, wie auf dem Live-Stand. Steht für den Zeitraum eine Quote-Ampel, hat der Ring ihre Farbe (bei gelber Ampel gelb), sonst ist er über der Grenze rot. Neben dem Ring steht **Gearbeitet**: die Zeit im Homeoffice und im Büro, also die Basis der Quote.
 
 Beide Kacheln nennen darunter, was du wissen willst. Ein „?“ erklärt die Zeile:
 
