@@ -54,7 +54,7 @@ Gleitzeit-Stand, Urlaub und Regeln genau einstellen: [Erste Schritte](Bedienung-
   - Dort wählst du Ort und Namen.
   - Vorgeschlagen wird ein Name mit **Zeiterfassung-** vorn.
 - **Gehen vergessen?** Läuft die Stempeluhr nach dem Ende der Regelarbeitszeit und hat sie vor diesem Ende begonnen, kommt eine Benachrichtigung, auch bei geschlossener App ([mehr](Bedienung-Zeiten-und-Stempeluhr#benachrichtigung-gehen-vergessen-android)).
-- **Oben im Kopf:** Am Handy stehen oben rechts **Suche**, **Synchronisieren** (Wolke: grün = alles synchron, rot = etwas zu tun) und das **Menü**. Darin stehen **Hell/Dunkel**, **Zum heutigen Tag** und **Hilfe zu …**.
+- **Oben im Kopf:** Am Handy stehen oben rechts **Suche**, **Synchronisieren** (Wolke: grün = alles synchron, gelb = wartet auf den nächsten Sync, rot = etwas zu tun) und das **Menü**. Darin stehen **Hell/Dunkel**, **Zum heutigen Tag** und **Hilfe zu …**.
 - **Zu tun** auf dem Live-Stand sagt, was fehlt: Sicherung, Attest, neue Version.
 - Seiten, die du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab.
 

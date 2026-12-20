@@ -29,7 +29,7 @@ Wer die App nur auf einem Gerät nutzt, braucht das nicht. Sichern musst du trot
   - Beim ersten Start öffnet „Ja, Daten holen“ dasselbe Blatt.
 - Die Seite besteht aus Kacheln. Oben steht die Kachel „Mit anderen Geräten synchronisieren“. Du siehst nur die Kacheln, die es in deiner Fassung gibt.
   - In der obersten Kachel stehen die Liste der Wege, das Passwort, der Schalter „Automatisch synchronisieren“ und **Jetzt synchronisieren**.
-  - Ist ein Speicherort eingerichtet, steht dort oben die Statuszeile mit **Jetzt synchronisieren**. Sie lautet „Alles auf dem Stand“, „Länger nicht synchronisiert“, „Bitte prüfen“ oder „Noch nicht synchronisiert“. Die Liste der Wege und die übrigen Speicherorte stehen dann unter **Anderen Speicherort einrichten**.
+  - Ist ein Speicherort eingerichtet, steht dort oben die Statuszeile mit **Jetzt synchronisieren**. Sie lautet „Alles auf dem Stand“, „Länger nicht synchronisiert“, „Wartet auf den nächsten Sync“ (gelb wie die Wolke), „Bitte prüfen“ oder „Noch nicht synchronisiert“. Die Liste der Wege und die übrigen Speicherorte stehen dann unter **Anderen Speicherort einrichten**.
   - Darunter hat jedes Thema seine Kachel: **Konflikte**, **Cloud-Ordner**, **Eigener Server als Speicherort**, **Im selben Netz**, **GitHub als Speicherort** und **Geräte koppeln**.
   - Eine Meldung steht in der Kachel, in der du etwas getan hast. Ein Fehler bei Adresse, Repo oder Ordner steht gleich unter dem Feld.
 - Ist noch kein Speicherort eingerichtet, stehen die Kacheln der Speicherorte (Cloud-Ordner, Server, Im selben Netz, GitHub) über der Kachel „Mit anderen Geräten synchronisieren“. Richte also erst einen Speicherort ein.
@@ -188,11 +188,11 @@ Ist der Schalter **Automatisch synchronisieren** an, synchronisiert die App von 
 
 | Fassung | Beim Öffnen | Nach einer Änderung | Beim Zurückkehren in die App | Sonst |
 |---|---|---|---|---|
-| Windows | sofort | sobald Rückgängig weg ist, spätestens nach 1 Minute | sofort, höchstens einmal je Minute | alle 15 Minuten, solange die App läuft. Mit eigenem Server prüft sie jede Minute die Liste der Ablage und gleicht ab, sobald ein anderes Gerät etwas abgelegt hat (GitHub: alle 15 Minuten) |
-| Android | sofort | sobald Rückgängig weg ist, spätestens nach 1 Minute | sofort, höchstens einmal je Minute | alle 15 Minuten, solange die App offen ist. Mit eigenem Server prüft sie jede Minute die Liste der Ablage und gleicht ab, sobald ein anderes Gerät etwas abgelegt hat (GitHub: alle 15 Minuten) |
-| Web-App von GitHub Pages (iPhone, iPad, Browser) | sofort | 5 Sekunden nach der letzten Änderung, sobald Rückgängig weg ist, und sofort, wenn du das Handy sperrst oder die App wechselst | sofort, höchstens einmal je Minute | alle 15 Minuten, nur solange sie offen ist |
-| Web-App vom eigenen Server (`/mobil/`) | sofort | 5 Sekunden nach der letzten Änderung, sobald Rückgängig weg ist, und sofort, wenn du das Handy sperrst oder die App wechselst | sofort, höchstens einmal je Minute | alle 15 Minuten, nur solange sie offen ist. Dazu hält sie bei sichtbarer Seite eine Anfrage beim Server offen und sieht so sofort, wenn ein anderes Gerät etwas abgelegt hat (ohne Verbindung dazu alle 90 Sekunden ein Blick auf die Liste der Ablage). Synchronisiert wird nur, wenn ein anderes Gerät etwas abgelegt hat |
-| Eigener Server | 1 Minute nach dem Start, beim Öffnen der Seite sofort | sobald Rückgängig weg ist, wenige Sekunden danach | sofort, höchstens einmal je Minute | alle 15 Minuten, rund um die Uhr. Legt ein anderes Gerät eine neue Datei ab, liest der Server sie nach wenigen Sekunden |
+| Windows | sofort | sobald Rückgängig weg ist, spätestens nach 1 Minute | sofort, höchstens einmal je Minute | alle 10 Minuten, solange die App läuft. Mit eigenem Server prüft sie jede Minute die Liste der Ablage und gleicht ab, sobald ein anderes Gerät etwas abgelegt hat (mit GitHub prüfen Windows, Android und der Server ebenfalls jede Minute, ein Blick auf die Liste des Repos) |
+| Android | sofort | sobald Rückgängig weg ist, spätestens nach 1 Minute | sofort, höchstens einmal je Minute | alle 10 Minuten, solange die App offen ist. Mit eigenem Server prüft sie jede Minute die Liste der Ablage und gleicht ab, sobald ein anderes Gerät etwas abgelegt hat (mit GitHub prüfen Windows, Android und der Server ebenfalls jede Minute, ein Blick auf die Liste des Repos) |
+| Web-App von GitHub Pages (iPhone, iPad, Browser) | sofort | 5 Sekunden nach der letzten Änderung, sobald Rückgängig weg ist, und sofort, wenn du das Handy sperrst oder die App wechselst | sofort, höchstens einmal je Minute | alle 10 Minuten, nur solange sie offen ist |
+| Web-App vom eigenen Server (`/mobil/`) | sofort | 5 Sekunden nach der letzten Änderung, sobald Rückgängig weg ist, und sofort, wenn du das Handy sperrst oder die App wechselst | sofort, höchstens einmal je Minute | alle 10 Minuten, nur solange sie offen ist. Dazu hält sie bei sichtbarer Seite eine Anfrage beim Server offen und sieht so sofort, wenn ein anderes Gerät etwas abgelegt hat (ohne Verbindung dazu alle 90 Sekunden ein Blick auf die Liste der Ablage). Synchronisiert wird nur, wenn ein anderes Gerät etwas abgelegt hat |
+| Eigener Server | 1 Minute nach dem Start, beim Öffnen der Seite sofort | sobald Rückgängig weg ist, wenige Sekunden danach | sofort, höchstens einmal je Minute | alle 10 Minuten, rund um die Uhr. Legt ein anderes Gerät eine neue Datei ab, liest der Server sie nach wenigen Sekunden |
 
 - **Warum erst nach Rückgängig:** Nach dem Speichern steht bis zu einer Minute **Rückgängig** bereit. So lange wartet das Synchronisieren, damit nichts hinausgeht, was du gleich zurücknimmst. Ist es vorbei, geht die Änderung nach wenigen Sekunden hinaus. Spätestens nach einer Minute schaut die App nach.
 - In der Web-App startet jede weitere Änderung die 5 Sekunden neu. Mehrere Änderungen hintereinander ergeben so einen Lauf. Steht noch **Rückgängig** bereit, wartet auch die Web-App, bis es weg ist.
@@ -202,7 +202,7 @@ Ist der Schalter **Automatisch synchronisieren** an, synchronisiert die App von 
 
 **Wenn es nicht klappt:**
 
-- Ist das Netz, der eigene Server, Google Drive oder GitHub gerade nicht erreichbar (zum Beispiel unterwegs), versucht die App es nach 1, 5 und 15 Minuten noch einmal. Danach versucht sie es alle 15 Minuten.
+- Ist das Netz, der eigene Server, Google Drive oder GitHub gerade nicht erreichbar (zum Beispiel unterwegs), versucht die App es nach 1, 5 und 15 Minuten noch einmal. Danach versucht sie es alle 10 Minuten.
   - Das gilt auch, wenn „Jetzt synchronisieren“ daran scheitert.
   - Kommt das Netz zurück, synchronisiert sie sofort.
   - Auch nach der nächsten Änderung und beim Zurückkehren in die App versucht sie es wieder.
@@ -227,7 +227,7 @@ Ist der Schalter **Automatisch synchronisieren** an, synchronisiert die App von 
 **Wie lange es dauert:**
 
 - Eine Änderung geht unter Windows, Android und am Server hinaus, sobald Rückgängig weg ist (spätestens nach 1 Minute). In der Web-App geht sie nach 5 Sekunden hinaus.
-- Das andere Gerät holt sie beim Öffnen oder Zurückkehren in die App sofort. Sonst holt es sie spätestens nach 15 Minuten, aber nur, solange die App dort läuft.
+- Das andere Gerät holt sie beim Öffnen oder Zurückkehren in die App sofort. Sonst holt es sie spätestens nach 10 Minuten, aber nur, solange die App dort läuft.
 - Windows und Android holen Änderungen vom eigenen Server binnen etwa einer Minute.
 - Beim Cloud-Ordner kommt die Zeit dazu, die das Programm des Cloud-Speichers zum Übertragen braucht.
 
@@ -249,7 +249,8 @@ Weitere Hinweise:
   - Grün heißt: Alles ist synchronisiert.
   - Rot heißt: Fehler, Konflikt, Anmeldung oder Passwort nötig. Antippen führt dann zur Seite **Synchronisieren**.
   - Ist deine Anmeldung beim Server abgelaufen, wird die Wolke rot, und die Seite bietet **Anmelden**.
-  - Neben der Wolke steht die Uhrzeit des letzten Synchronisierens. Ab einem Tag ist sie gelb und mit Datum. Bei sehr großer Schrift fällt sie weg.
+  - Gelb heißt: Die Automatik ist an, der letzte Sync ist länger als 15 Minuten her, und die App ist seit mindestens einer Minute sichtbar. Der nächste Sync läuft bald. Rot hat Vorrang.
+  - Der Stand steht im Namen des Knopfs, keine Uhrzeit neben der Wolke.
 - Der Schalter **Automatisch synchronisieren** geht beim Einrichten eines Speicherorts (Cloud-Ordner, eigener Server, GitHub) von selbst an, außer du hast ihn vorher selbst ausgeschaltet. Aus: nur noch von Hand mit **Jetzt synchronisieren** oder der Wolke.
 - Die Statuszeile oben in der Kachel zeigt, wann zuletzt synchronisiert wurde („zuletzt vor 5 Min.“, ab einem Tag mit Datum und Uhrzeit, zum Beispiel am 22.11.2026, 14:05), wie viele Geräte dabei sind (dieses mitgezählt) und wie viele Geräte gelesen und Änderungen übernommen wurden.
 

@@ -242,10 +242,10 @@ Danach läuft es von selbst:
 - nach Änderungen (die Web-App auch sofort beim Sperren des Handys)
 - beim Öffnen
 - beim Zurückkehren in die App, höchstens einmal je Minute
-- sonst alle 15 Minuten (Windows und Android prüfen den eigenen Server jede Minute)
+- sonst alle 10 Minuten (Windows und Android prüfen den eigenen Server und GitHub jede Minute und gleichen sofort ab, wenn sich etwas geändert hat)
 - nach einem Fehlschlag, der von selbst vergeht, nach 1, 5 und 15 Minuten, danach wieder im normalen Takt
 
-Neben dem Sync-Symbol steht die Uhrzeit des letzten Synchronisierens. Die Web-App synchronisiert nur, solange sie offen ist. Eilt es, tippe auf das Sync-Symbol oben oder auf **Jetzt synchronisieren**.
+Die Wolke zeigt keine Uhrzeit mehr; Grün, Gelb (wartet auf den nächsten Sync) und Rot sind unter [Wann synchronisiert wird](Synchronisieren#wann-synchronisiert-wird) erklärt. Die Web-App synchronisiert nur, solange sie offen ist. Eilt es, tippe auf das Sync-Symbol oben oder auf **Jetzt synchronisieren**.
 
 Alles Schritt für Schritt:
 

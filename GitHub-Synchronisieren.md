@@ -191,7 +191,7 @@ Fehler beim Verbinden stehen am Feld (Repo oder Token), in der Kachel „GitHub 
 | „Ein anderes Gerät benutzt eine neuere Version der App …“ | Dieses Gerät aktualisieren. |
 | „Dieses Repo ist öffentlich.“ | Beim Verbinden: Die App verbindet nicht. Bei einer älteren Verbindung: Jeder kann die verschlüsselten Dateien abrufen. Bei GitHub unter **Settings → General → Danger Zone** auf privat stellen, dann erneut **Mit GitHub verbinden**. |
 | **Jetzt synchronisieren** ist grau | Erst das Sync-Passwort festlegen und mit GitHub verbinden. |
-| Änderung kommt auf einem Gerät nicht an | Die App dort schließen und wieder öffnen oder **Jetzt synchronisieren**. Im Hintergrund kommt sie spätestens nach 15 Minuten an. Die Web-App synchronisiert nur, solange sie offen ist. |
+| Änderung kommt auf einem Gerät nicht an | Die App dort schließen und wieder öffnen oder **Jetzt synchronisieren**. Im Hintergrund kommt sie spätestens nach 10 Minuten an. Die Web-App synchronisiert nur, solange sie offen ist. |
 
 ![Meldung: „GitHub lehnt das Token ab oder es darf in dieses Repo nicht schreiben.“](bilder/github-meldung-token.jpg)
 
