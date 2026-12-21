@@ -2,6 +2,7 @@
 
 Was ist neu in der App? Für jede Version gibt es eine eigene Seite.
 
+- **[Version 20261221.2016](Neu-in-20261221.2016)**: Gehen vergessen nach … einstellbar.
 - **[Version 20261221.1526](Neu-in-20261221.1526)**: Tempo, Hilfe und Wiki, Zeitumstellung (Herbst) und mehr.
 - **[Version 20261220.1944](Neu-in-20261220.1944)**: Synchronisieren alle 10 Minuten, Sync-Symbol (Wolke), Seite Synchronisieren und mehr.
 - **[Version 20261219.1926](Neu-in-20261219.1926)**: Quote-Ampel überall gleich, Start der Web-App hängt nicht mehr, Tag-Spalte am Rechner, Hilfe und mehr.

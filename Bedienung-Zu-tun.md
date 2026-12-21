@@ -30,7 +30,7 @@ Jeder Eintrag hat eine Stufe (rot = „Dringend“, gelb = „Bald erledigen“,
 | gelb | „Stempeluhr vergessen?“: Am letzten Arbeitstag ist nichts eingetragen | **Nachtragen** |
 | rot | Ein Eintrag überschneidet sich mit der laufenden Stempeluhr (kommt per Synchronisieren von einem anderen Gerät) | **Tag ändern**, sonst lehnt **Gehen** die doppelte Zeit ab |
 | rot | Auf zwei Geräten lief eine Stempeluhr, eine musste beim Synchronisieren weichen: „Stempeluhr ab 08:00 Uhr (Homeoffice) beim Synchronisieren beendet, nicht gebucht …“ Es gilt das frühere Kommen. Der Eintrag bleibt, bis du die Zeit nachgetragen hast oder ihn unter [Daten prüfen](Bedienung-Daten-und-Sync#daten-prüfen) ignorierst | **Tag ändern** |
-| rot | Die Stempeluhr läuft seit gestern oder über 10 Stunden | **Gehen nachtragen** (siehe [Gehen vergessen](Bedienung-Zeiten-und-Stempeluhr#gehen-vergessen)) |
+| rot | Die Stempeluhr läuft seit gestern oder über 10 Stunden. Dahin kommst du auch nach **Später** bei der letzten Frage „Gehen vergessen?“. Buchst du **Gehen**, verschwindet der Hinweis von selbst | **Gehen nachtragen** (siehe [Gehen vergessen](Bedienung-Zeiten-und-Stempeluhr#gehen-vergessen)) |
 | rot | Krank länger als 3 Tage, Attest fehlt (auch für eine Phase aus dem Vorjahr) | **Attest eintragen** |
 | gelb, ab 14 Tagen rot | Angesparter Urlaub verfällt: Der Hinweis kommt 90 Tage vorher, nennt das Datum und die Resttage und gilt je Herkunftsjahr | **Urlaub planen** |
 | gelb, ab 2 Wochen rot | Resturlaub läuft bald ab (31.03. bei Angestellten, 30.06. bei Beamten Bayern, bei „Eigene Frist“ dein Tag), ab 6 Wochen vorher, auch über den Jahreswechsel | **Urlaub planen** (siehe [Resturlaub und Fristen](Bedienung-Urlaub#resturlaub-und-fristen)) |

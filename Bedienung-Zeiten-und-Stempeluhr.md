@@ -114,7 +114,7 @@ Am Handy steht die **Stempel-Taste** in der Mitte der unteren Leiste. Ihr Symbol
 
 ![Handy: nach Gehen mit der Stempel-Taste die Leiste „Gehen um … Uhr gebucht · … Std.“ mit Rückgängig](bilder/stempel-taste-rueckgaengig.jpg)
 
-- **Läuft die Uhr seit gestern**, bucht die Taste nicht mit „jetzt“, sondern öffnet das Blatt der Stempeluhr mit dem Hinweis „„Gehen“ vergessen?“ (mit „Stempeluhr über Mitternacht erlauben“ erst, wenn sie über 10 Stunden läuft). Dort trägst du ein, wann du aufgehört hast (siehe [Gehen vergessen](#gehen-vergessen)).
+- **Läuft die Uhr seit gestern**, bucht die Taste nicht mit „jetzt“, sondern öffnet das Blatt der Stempeluhr mit dem Hinweis „„Gehen“ vergessen?“ (mit „Stempeluhr über Mitternacht erlauben“ erst, wenn sie länger als die eingestellte Dauer läuft, ab Werk 09:55). Dort trägst du ein, wann du aufgehört hast (siehe [Gehen vergessen](#gehen-vergessen)).
 - **Pause von heute:** Die Taste bucht **Weiter**, nicht ein neues Kommen. Der Ort vor der Pause bleibt (siehe [Pause machen](#pause-machen)).
 - **Stempeluhr aus:** Die Taste öffnet „Heute eintragen“.
 
@@ -122,7 +122,32 @@ Am Rechner stempelst du mit **Kommen** und **Gehen** in der Hauptkachel des Live
 
 ## Gehen vergessen
 
-Hast du vergessen, **Gehen** zu drücken, fragt die App nach. Das passiert, wenn die Uhr seit einem früheren Tag läuft, seit mehr als 10 Stunden oder nach dem Ende der Regelarbeitszeit (ab Werk 20:00), wenn sie vor diesem Ende begann. Kommst du erst nach 20:00, fragt die App nicht. Die Zeit danach zählt als Kappzeit. Dann steht im Blatt „Nach 20:00 Uhr (Ende der Regelarbeitszeit) zählt jede weitere Minute als Kappzeit.“ Abschalten kannst du diese Erinnerung unter **Einstellungen → Arbeitszeit und Regeln**, Gruppe **Pause und Kappzeit**, mit **Nach der Regelarbeitszeit an Gehen erinnern**. Die Frage kommt beim Öffnen der App und bei jedem Zurückkehren in die App, bis du gebucht oder **Später** gewählt hast. Über einem anderen offenen Blatt erscheint sie nicht.
+Hast du vergessen, **Gehen** zu drücken, fragt die App nach. Sie öffnet dann das Blatt **Gehen vergessen?**, in dem du die echte Zeit einträgst. Es gibt drei Auslöser. Trifft einer zu, fragt die App:
+
+- **Die Uhr läuft seit einem früheren Tag.** Das gilt sofort, auch nach wenigen Minuten.
+- **Die Uhr läuft länger als die eingestellte Dauer.** Ab Werk sind das 9 Stunden und 55 Minuten (09:55). Genau die Dauer zählt noch nicht, erst die Minute danach.
+- **Die Uhr läuft nach dem Ende der Regelarbeitszeit** (ab Werk 20:00), wenn sie vor diesem Ende begann. Kommst du erst nach 20:00, fragt die App nicht. Die Zeit danach zählt als Kappzeit. Im Blatt steht dann „Nach 20:00 Uhr (Ende der Regelarbeitszeit) zählt jede weitere Minute als Kappzeit.“
+
+### Wann die App fragt
+
+Die Frage kommt beim Öffnen der App und bei jedem Zurückkehren in die App. Bei offener App prüft sie auch laufend und fragt, sobald einer der Auslöser zutrifft. Auf der Seite Stempeluhr und über einem anderen offenen Blatt fragt sie nicht. In der Demo und bei abgeschalteter Stempeluhr fragt sie ebenfalls nicht.
+
+Bei der Dauer 09:55 fragt die App **zweimal**:
+
+1. **Erste Frage um 09:55.** Sie kommt, sobald die Uhr länger als 09:55 läuft. So bleibt dir noch Zeit, bevor die Tagesgrenze von 10:00 netto greift.
+2. **Letzte Frage kurz nach 10:00.** Auch wenn du bei der ersten Frage **Später** gewählt hast, fragt die App einmal noch.
+
+**Später** gilt je Frage. Wählst du **Später** bei der letzten Frage, fragt die App auf diesem Gerät nicht mehr, bis du sie neu öffnest. Der Hinweis bleibt dann nur unter [Zu tun](Bedienung-Zu-tun) stehen: „Gehen nachtragen“. Sobald du **Gehen** buchst, verschwindet er dort von selbst.
+
+Stellst du die Dauer auf 10:00 oder höher, gibt es nur eine Frage.
+
+### Die Dauer einstellen
+
+Die Dauer stellst du unter **Einstellungen → Arbeitszeit und Regeln** ein, Gruppe **Pause und Kappzeit**, im Feld **Gehen vergessen nach (Stunden)**. Erlaubt sind 0:01 bis 24:00, ab Werk steht dort 09:55. Das Feld gehört zum Modul **Stempeluhr**. Ist das Modul aus, siehst du es nicht. Es gilt wie die anderen Regeln ab einem Datum und wandert beim Synchronisieren auf deine anderen Geräte.
+
+Daneben steht der Schalter **Nach der Regelarbeitszeit an Gehen erinnern**. Er schaltet nur den dritten Auslöser ab. Die Dauer und die Frage seit einem früheren Tag bleiben davon unberührt.
+
+Die Einstellung ändert nur, **wann die App fragt**. Sie ändert nichts an gebuchten Zeiten, an Pause, Kappzeit und Tagesgrenze. Die Benachrichtigung der Android-App hängt weiter am Ende der Regelarbeitszeit (siehe unten).
 
 So trägst du die echte Zeit nach:
 
@@ -136,7 +161,7 @@ So trägst du die echte Zeit nach:
 Die anderen Knöpfe:
 
 - **Mehr** öffnet das ausführliche Blatt der Stempeluhr mit Pause, Ort, Freigabe über 10 Stunden und **Laufende Zeit verwerfen**.
-- **Später** schließt das Blatt. Die App fragt dann auf diesem Gerät nicht mehr, bis du sie neu öffnest.
+- **Später** schließt das Blatt. Die App fragt bei dieser Frage nicht mehr, bis du sie neu öffnest. Bei Dauer unter 10:00 kommt nach 10:00 noch die letzte Frage (siehe oben).
 
 Ein leeres Feld nimmt die App nicht an, sonst würde sie bis „jetzt“ buchen. In der Demo fragt die App nicht. Solange die Uhr vergessen läuft, meldet auch [Zu tun](Bedienung-Zu-tun) „Gehen nachtragen“.
 
