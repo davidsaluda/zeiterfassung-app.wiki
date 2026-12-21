@@ -21,6 +21,7 @@ Mit der Stempeluhr buchst du deine Zeit, während du arbeitest: **Kommen** beim 
 ![Band oben bei laufender Stempeluhr](bilder/stempeluhr.jpg)
 
 4. Am Ende **Gehen (16:05)**, der Knopf nennt die Uhrzeit von jetzt und geht im Minutentakt mit. Das Blatt zeigt die Kommen-Zeit, Ende und Pause. Das Ende ist mit „jetzt“ vorbelegt (lässt du es stehen, gilt die Minute, in der du **Gehen** tippst), die Pause kommt aus deiner Pausenregel (siehe [Pause](#pause)). Beides kannst du ändern.
+   Die **Pause von Hand** trägst du als hh:mm ein (zum Beispiel 00:30) oder lässt sie leer. Etwas anderes, etwa „8,30“, lehnt das Blatt ab, statt es als 0 zu buchen.
 
 Die App rechnet **minutengenau und rundet nie**: Sekunden fallen bei Beginn und Ende weg. 08:00:50 bis 12:00:10 sind genau 4:00 Std. Das gilt für Tage ab 26.11.2026. Ältere Tage rechnet die App nicht um.
 
@@ -126,7 +127,7 @@ Hast du vergessen, **Gehen** zu drücken, fragt die App nach. Das passiert, wenn
 So trägst du die echte Zeit nach:
 
 1. Das Blatt **Gehen vergessen?** zeigt, seit wann die Uhr läuft, mit Tag, Uhrzeit und Ort (Homeoffice oder Büro).
-2. Im Feld **Gehen um** schlägt die App die Uhrzeit vor, zu der dein Tagessoll mit Pause erfüllt ist. Schon gebuchte Zeit des Tages zählt mit. Später als jetzt schlägt sie nie vor, bei einem früheren Tag höchstens 23:59. Lief die Uhr über Mitternacht und ist die Einstellung „über Mitternacht“ aus, gilt als Ende höchstens 23:59 am Tag des Beginns. An einem freien Tag ohne Soll bleibt das Feld leer. Trage die Uhrzeit ein, zu der du wirklich aufgehört hast. Mit der Einstellung „über Mitternacht“ steht dahinter das Datum, an dem diese Uhrzeit liegt.
+2. Im Feld **Gehen um** schlägt die App die Uhrzeit vor, zu der dein Tagessoll mit Pause erfüllt ist. Schon gebuchte Zeit des Tages zählt mit. Später als jetzt schlägt sie nie vor, bei einem früheren Tag höchstens 23:59. Lief die Uhr über Mitternacht und ist die Einstellung „über Mitternacht“ aus, gilt als Ende höchstens 23:59 am Tag des Beginns. An einem freien Tag ohne Soll bleibt das Feld leer. Trage die Uhrzeit ein, zu der du wirklich aufgehört hast. Bei einem früheren Tag steht dahinter das Datum, an dem diese Uhrzeit liegt. Mit der Einstellung „über Mitternacht“ kann das der Tag nach dem Beginn sein.
 
 ![Blatt „Gehen vergessen?“ mit Beginn vom Vortag und vorgeschlagener Uhrzeit im Feld „Gehen um“](bilder/gehen-vergessen.jpg)
 
@@ -146,7 +147,7 @@ Die Einstellung **Stempeluhr über Mitternacht erlauben** steht unter **Einstell
 - **Aus:** Das Ende liegt spätestens um 23:59 am Tag des Beginns. Läuft die Uhr über 0 Uhr, fragt die App beim nächsten Öffnen „Gehen vergessen?“. Du trägst dann das Ende ein (höchstens 23:59), automatisch bucht die App nichts. **Beginn korrigieren** geht nur, wenn die Uhr heute gestartet ist.
 - **An:** wie bisher. Du kannst nach Mitternacht gehen, gebucht wird auf den Tag des Beginns. Die Korrektur bezieht sich auf den Tag des Beginns.
 - Hast du früher schon über Mitternacht gestempelt, weist [Zu tun](Bedienung-Zu-tun) nach dem Update einmal darauf hin: „Die Stempeluhr endet jetzt spätestens um 23:59. Einstellen unter Arbeitszeit.“ Der Knopf **Einstellen** führt zur Einstellung.
-- **Zeitumstellung:** Die Uhr zählt die Zeit, die wirklich vergangen ist. In der Nacht auf die Sommerzeit sind 01:30 bis 03:30 eine Stunde, in der Nacht auf die Winterzeit drei Stunden. Kommen und Gehen zeigt die App so, wie die Uhr an der Wand sie zeigt. In Exporten steht an diesem Tag „Zeitumstellung“ (siehe [Formate](Bedienung-Exporte#formate)).
+- **Zeitumstellung:** Die Uhr zählt die Zeit, die wirklich vergangen ist. In der Nacht auf die Sommerzeit sind 01:30 bis 03:30 eine Stunde, in der Nacht auf die Winterzeit drei Stunden. Kommen und Gehen zeigt die App so, wie die Uhr an der Wand sie zeigt. In Exporten steht an diesem Tag „Zeitumstellung“ (siehe [Formate](Bedienung-Exporte#formate)). In der Herbstnacht zählt die doppelte Stunde mit, auch an einem Tag ohne Regelarbeitszeit.
 
 ## Kurzbefehle (Android)
 
@@ -338,6 +339,7 @@ Arbeitszeit = Gehen minus Kommen minus Pause.
 
 - Eine **Leiste** zeigt den Tag über die Regelarbeitszeit: Homeoffice und Büro in ihren Farben, Lücken schraffiert, die abgezogene Pflichtpause gestreift am Ende ihres Eintrags, Kappzeit grau. Eine Legende nennt die Teile.
 - Darunter steht als Text, woraus die Pause besteht (Lücke, Pause von Hand, Pflichtpause) und von welchem Eintrag sie abgeht.
+- Die **Pause von Hand** trägst du als hh:mm ein, zum Beispiel 00:30. Etwas anderes lehnt die App ab.
 - Keine Leiste haben Tage nur mit Stunden ohne Uhrzeiten, Tage vor dem 26.11.2026 und Tage, die mit anderen Regeln gespeichert wurden. Die Woche zeigt keine Leiste, ein Tipp auf den Tag öffnet sie.
 - **Uhr läuft:** Die Hauptkachel und das Blatt der Stempeluhr nennen, wann die Pflichtpause abgeht, zum Beispiel „Noch 00:42 bis zum Abzug von 30 min Pflichtpause“. Danach steht dort „30 min werden abgezogen, außer du machst Pause“.
 

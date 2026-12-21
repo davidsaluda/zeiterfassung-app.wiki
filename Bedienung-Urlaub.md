@@ -42,7 +42,7 @@ Angesparter Urlaub gilt nur für Beamte: in der App mit dem Dienstverhältnis **
 
 Wie lange ein Rest aus dem Vorjahr gilt, hängt vom Dienstverhältnis ab (**Einstellungen → Arbeitszeit und Regeln**, Kachel **Dienstverhältnis**):
 
-- **Angestellte:** Der Rest ist bis 31.03. des Folgejahres nutzbar (§ 7 BUrlG). Danach steht bei der Zahl „verfällt voraussichtlich“. Wirklich verfällt er nur, wenn der Arbeitgeber vorher auf die Frist hingewiesen hat. Weißt du, dass er erhalten bleibt, wählst du je Jahr **Resturlaub behalten**.
+- **Angestellte:** Der Rest ist bis 31.03. des Folgejahres nutzbar (§ 7 BUrlG). Danach steht in der Zeile „Verfallen (voraussichtlich)“. Wirklich verfällt er nur, wenn der Arbeitgeber vorher auf die Frist hingewiesen hat. Weißt du, dass er erhalten bleibt, wählst du je Jahr **Resturlaub behalten**.
 - **Beamte Bayern:** Die Frist endet am 30.06. Ist das Modul „Angesparter Urlaub“ an, spart die App den Rest am 30.06. von selbst an. Es gilt: höchstens die Hälfte des Anspruchs aus dem Vorjahr, abgerundet auf ganze Tage, und höchstens 15 Tage. Dein eingetragener Anspruch gilt, auch bei Teilzeit. Ein Konto, das du von Hand angelegt hast, zählt auf diese Grenze. Ist der Erholungsurlaub wegen Elternzeit gekürzt, zählt die Hälfte des gekürzten Anspruchs. Der übrige Rest verfällt. Das neue Konto ist ab 01.07. buchbar. Ohne das Modul verfällt der ganze Rest am 30.06.
 - **Eigene Frist** (andere Beamte, zum Beispiel im Bund oder in anderen Ländern): Du trägst die Frist selbst ein, als **TT.MM.** im Folgejahr. Ab Werk steht 31.03. da. Den 29.02. gibt es nicht. Mit dem Schalter **Rest nach der Frist ansparen** spart die App den Rest wie bei Beamten Bayern an (höchstens die Hälfte des Anspruchs aus dem Vorjahr, höchstens 15 Tage, nur mit dem Modul „Angesparter Urlaub“). Ohne den Schalter verfällt der Rest an der Frist sicher. „Resturlaub behalten“ gibt es hier nicht. Die Kappung der Gleitzeit ist ab Werk aus.
 - Das Dienstverhältnis und die Frist gelten ab dem 1.1. des gewählten Jahres.
@@ -94,6 +94,7 @@ Familientage gelten vor allem für Beamte, zum Beispiel in Bayern: Du tauschst 1
 
 - Ab Werk höchstens 10 Tage pro Jahr, änderbar unter **Einstellungen → Arbeitszeit und Regeln** („Familientage pro Jahr“).
 - Ein Familientag hat kein Soll, wie ein Urlaubstag.
+- Lehnt die App das Ein- oder Ausschalten der Familientage ab, springt der Schalter zurück.
 - Beantragen musst du die Tage weiterhin bei deiner Stelle.
 
 Brauchst du sie gar nicht, schalte das Modul „Familientage“ unter **Einstellungen → Module und Profile** ab.
@@ -241,6 +242,7 @@ Eigene Feiertage oder freie Tage, zum Beispiel einen Brückentag, den deine Stel
 
 1. Unter **Eigener Feiertag** das **Datum** und, wenn du willst, den **Name** eintragen. Ohne Namen heißt der Tag „Eigener freier Tag“.
 2. Wählen: **Nur 2026** oder **Jedes Jahr ab 2026** (mit dem Jahr der Kachel).
+   Das Datum nimmt die App nur als `JJJJ-MM-TT`. Der 01.05. heißt in jedem Jahr „Tag der Arbeit“; ein eigener jährlicher Feiertag an diesem Tag wird als Doppelung abgewiesen.
 
 ![Formular „Eigener Feiertag“ ausgefüllt (Datum, Name, „Nur 2026“) mit Knopf „Feiertag anlegen“](bilder/einstellungen-eigener-feiertag.jpg)
 

@@ -87,6 +87,8 @@ Gerechnet wird immer in Minuten. Die Kommazahl rundet kaufmännisch auf zwei Ste
 
 ## Regeln ändern
 
+Zahlenfelder nehmen ganze Zahlen. Kommazahlen und Wahrheitswerte lehnt die App mit einer Fehlermeldung ab, statt still zu kürzen.
+
 Hier stehen deine Regeln: Arbeitszeit, Homeoffice, Urlaub und mehr. Du findest sie unter **Einstellungen → Arbeitszeit und Regeln**.
 
 ![Einstellungen → Arbeitszeit und Regeln: Gruppen Arbeitszeit, Homeoffice, Urlaub und Gleittage, Kappung der Gleitzeit, Pause und Kappzeit, Hinweise](bilder/einstellungen-arbeitszeit.jpg)

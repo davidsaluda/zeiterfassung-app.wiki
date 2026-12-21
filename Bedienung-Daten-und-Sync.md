@@ -90,7 +90,7 @@ Du findest ihn unter **Daten → Sicherung**, Kachel **Prüfen**, Abschnitt **Ge
 
 - Bei jedem Eintrag steht, wann er entfernt wird („wird am 28.12.2026 entfernt“).
 - **Wiederherstellen** holt den Tag zurück. Ist der Tag inzwischen neu belegt, ändert die App nichts und sagt es. Verstößt der alte Stand gegen eine Regel (zum Beispiel die Zahl der Gleittage), holt die App ihn nicht zurück.
-- **Endgültig löschen** entfernt einen Eintrag sofort, nach einer Rückfrage. Das lässt sich nicht rückgängig machen. In Sicherungsdateien, die du vorher gemacht hast, steht er weiter.
+- **Endgültig löschen** entfernt einen Eintrag sofort, nach einer Rückfrage. Das lässt sich nicht rückgängig machen. In Sicherungsdateien, die du vorher gemacht hast, steht er weiter. Schlägt das Löschen fehl, nennt die Meldung den Tag mit Datum.
 - Nach 30 Tagen räumt die App den Eintrag selbst weg. Sie räumt einmal am Tag auf, auch wenn du nichts änderst. Höchstens 500 Einträge bleiben.
 - Nach der Nachtsicherung verdichtet die App die Datenbank, wenn viel Platz frei geworden ist. Das gibt Speicher zurück und ändert keine Daten.
 - Der Papierkorb liegt nur auf diesem Gerät. Er wird nicht synchronisiert und kommt nicht mit einer eingespielten Sicherung. Das Wiederherstellen eines Tages ist aber eine normale Änderung und wird synchronisiert.
@@ -128,7 +128,7 @@ Ein neues Handy und die Google-Sicherung: [Android: Sichern](Android#sichern) un
 
 Der Knopf **Daten prüfen** prüft alle deine Einträge. Du findest ihn unter **Daten → Sicherung**, Kachel **Prüfen**. Er ändert nichts. Er sucht:
 
-- Gehen vor Kommen, oder nur Kommen ohne Gehen
+- Gehen vor Kommen, nur Kommen ohne Gehen, Kommen nach 23:59, Gehen nach 48:00 oder eine Pause über 10 Stunden oder länger als der Eintrag
 - doppelt belegte Tage: eine ganztägige Art und dazu Arbeitszeit, oder zwei Fassungen nach dem Synchronisieren
 - Arbeitszeit, Urlaub, Gleittag oder Familientag an einem Feiertag oder eigenen freien Tag
 - Urlaub, Gleittag oder Familientag in einer Zeit ohne Stunden, etwa in der Elternzeit

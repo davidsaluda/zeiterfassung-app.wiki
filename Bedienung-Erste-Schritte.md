@@ -243,7 +243,7 @@ Auf dem leeren Live-Stand steht die Kachel „Erst einmal ausprobieren?“ mit *
 
 ## Rückgängig
 
-Kurz nach dem Speichern erscheint unten eine Leiste, zum Beispiel „Gespeichert.“, mit dem Knopf **Rückgängig**. Sie bleibt 15 Sekunden. Solange die Maus oder die Tastatur auf der Leiste ist, wartet sie. Danach bleibt sie noch 5 Sekunden, nach 55 Sekunden schließt sie immer. Am Rechner geht es auch mit **Strg+Z** (Mac: **⌘+Z**), wenn du nicht gerade in einem Feld schreibst.
+Kurz nach dem Speichern erscheint unten eine Leiste, zum Beispiel „Gespeichert.“, mit dem Knopf **Rückgängig**. Sie bleibt 15 Sekunden. Solange die Maus oder die Tastatur auf der Leiste ist, wartet sie. Danach bleibt sie noch 5 Sekunden, nach 55 Sekunden schließt sie immer. Verdeckt ein offenes Blatt die Leiste, wartet sie ebenfalls (höchstens bis 55 Sekunden). Nach dem Schließen des Blatts steht sie noch 15 Sekunden. Am Rechner geht es auch mit **Strg+Z** (Mac: **⌘+Z**), wenn du nicht gerade in einem Feld schreibst.
 
 ![Leiste „Rückgängig“ unten nach dem Speichern](bilder/rueckgaengig.jpg)
 

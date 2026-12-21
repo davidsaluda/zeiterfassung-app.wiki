@@ -6,7 +6,7 @@ Auf dem **Live-Stand** steht die Kachel **Zu tun**. Sie zeigt, was du erledigen 
 
 ![Hauptkachel ohne Kachel „Zu tun“, weil nichts offen ist](bilder/zutun-leer.jpg) ![Handy: Zahl der offenen Einträge am Symbol des Live-Stands in der unteren Leiste](bilder/zutun-zahl-am-symbol.jpg)
 
-Jeder Eintrag hat eine Stufe (rot = dringend, gelb = bald, Info = Hinweis), einen kurzen Text und einen Knopf, der zur passenden Stelle führt. Rote Einträge stehen oben.
+Jeder Eintrag hat eine Stufe (rot = „Dringend“, gelb = „Bald erledigen“, sonst „Hinweis“), einen kurzen Text und einen Knopf, der zur passenden Stelle führt. Rote Einträge stehen oben.
 
 - Rote und gelbe Einträge stehen auf dem Live-Stand direkt unter der Hauptkachel.
 - Reine Hinweise (Info) stehen an ihrem Platz in der Folge der Kacheln. Stehen oben schon rote oder gelbe Einträge, heißt die Kachel **Hinweise**, sonst **Zu tun**.
@@ -17,7 +17,7 @@ Jeder Eintrag hat eine Stufe (rot = dringend, gelb = bald, Info = Hinweis), eine
 |---|---|---|
 | gelb, später rot | Daten noch nie gesichert | **Jetzt sichern**. Ab wann, stellst du ein (siehe unten). |
 | gelb, später rot | Letzte Sicherung ist zu alt | **Jetzt sichern**. Ab wann, stellst du ein (siehe unten). |
-| rot | Die Nachtsicherung ist fehlgeschlagen (auch mit eingerichtetem Synchronisieren, die Web-App hat keine Nachtsicherung) | **Zur Sicherung** |
+| rot | Die Nachtsicherung oder die Probe der Sicherung ist fehlgeschlagen (auch mit eingerichtetem Synchronisieren, die Web-App hat keine Nachtsicherung) | **Zur Sicherung** |
 | rot | Die Gerätedatei war beschädigt und wurde neu angelegt (30 Tage lang): Passwort, Synchronisieren und Anmeldungen neu einrichten | **Zum Synchronisieren** |
 | rot | Zum Synchronisieren fehlt das Passwort | **Passwort eingeben** |
 | rot | Der Server will eine neue Anmeldung | **Anmelden** |

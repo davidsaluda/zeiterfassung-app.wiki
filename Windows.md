@@ -47,7 +47,7 @@ Gleitzeit-Stand, Urlaub und Regeln genau einstellen: [Erste Schritte](Bedienung-
 
   ![Die Seitenleiste mit dem Eintrag Hilfe](bilder/symbolleiste-hilfe.jpg)
 
-- **Oben im Kopf** stehen rechts **Suche**, **Synchronisieren** (wenn eingerichtet; Wolke: grün = alles synchron, gelb = wartet auf den nächsten Sync, rot = etwas zu tun), **Hell/Dunkel** und **Heute** (öffnet den heutigen Tag). Sie stehen auf jeder Seite an denselben Plätzen.
+- **Oben im Kopf** stehen rechts **Suche**, **Synchronisieren** (wenn eingerichtet; Wolke: grün = alles synchron, gelb = wartet auf den nächsten Sync, rot = etwas zu tun), **Helle/Dunkle Darstellung** und **Heute** (öffnet den heutigen Tag). Sie stehen auf jeder Seite an denselben Plätzen.
 - **Zu tun** auf dem Live-Stand sagt, was fehlt: Sicherung, Attest, neue Version.
 - Seiten, die du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab.
 

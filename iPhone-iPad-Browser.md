@@ -66,8 +66,8 @@ Danach gleich das [Sichern](#sichern) einrichten. Gleitzeit-Stand, Urlaub und Re
 
 - **Oben im Kopf:** Am Handy stehen oben rechts **Suche**, **Synchronisieren** und das **Menü**.
   - Die Wolke bei **Synchronisieren** ist grün, wenn alles synchron ist, gelb, wenn sie auf den nächsten Sync wartet, und rot, wenn etwas zu tun ist. Eine Uhrzeit steht nicht daneben.
-  - Im Menü stehen **Hell/Dunkel**, **Zum heutigen Tag** und **Hilfe zu …**.
-  - Am Rechner stehen oben rechts **Suche**, **Synchronisieren**, **Hell/Dunkel** und **Heute**. Die Hilfe steht dort in der Seitenleiste.
+  - Im Menü stehen **Helle/Dunkle Darstellung**, **Zum heutigen Tag** und **Hilfe zu …**.
+  - Am Rechner stehen oben rechts **Suche**, **Synchronisieren**, **Helle/Dunkle Darstellung** und **Heute**. Die Hilfe steht dort in der Seitenleiste.
 - **Zu tun** auf dem Live-Stand sagt, was fehlt.
 - Seiten, die du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab.
 

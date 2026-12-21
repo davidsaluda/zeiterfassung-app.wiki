@@ -23,8 +23,8 @@ Du hast einen eigenen Server mit der Zeiterfassung ([Server (Docker)](Server-Doc
 
    ![Kachel „Eigener Server als Speicherort“: Der Server verlangt eine Anmeldung](bilder/sync-server-anmeldung.jpg)
 
-7. Schritt „Sync-Passwort eingeben“: Trage dasselbe Sync-Passwort ein wie am Server (mindestens 12 Zeichen), dann **Weiter**. Auf allen Geräten und am Server gilt dasselbe Passwort ([Sync-Passwort](Synchronisieren#sync-passwort)). Der Schritt heißt „Sync-Passwort festlegen“, solange am Server noch keine Sync-Datei liegt. Dann gibst du das Passwort zweimal ein.
-   - Der Schritt heißt „Sync-Passwort festlegen“, solange am Server noch keine Sync-Datei liegt.
+7. Schritt „Sync-Passwort eingeben“: Trage dasselbe Sync-Passwort ein wie am Server (mindestens 12 Zeichen), dann **Weiter**. Auf allen Geräten und am Server gilt dasselbe Passwort ([Sync-Passwort](Synchronisieren#sync-passwort)).
+   - Der Schritt heißt „Sync-Passwort festlegen“, solange am Server noch keine Sync-Datei liegt. Dann gibst du das Passwort zweimal ein.
    - Er entfällt, wenn schon ein Passwort festgelegt ist, zum Beispiel das Passwort der Sicherung.
    - Ein älteres, kürzeres Passwort gilt weiter, wenn es zu vorhandenen Sync-Dateien passt.
    - Am Desktop und am Server geht das auch in der vollen Kachel mit **Passwort festlegen**. Unter Android legst du es dort nicht fest, sondern unter **Daten → Sicherung**, Kachel „Sichern“, Abschnitt „Passwort der Sicherung“, mit **Passwort festlegen**.

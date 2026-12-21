@@ -37,7 +37,7 @@ Diese Tabelle zeigt, welches Format wofür gut ist:
 |---|---|---|
 | **Monat** | PDF, Excel, CSV | Alle Tage eines Monats mit Homeoffice, Büro und Ist. PDF zum Ausdrucken und Ablegen, Excel und CSV für eine Tabellenkalkulation oder andere Programme. |
 | **Homeoffice-Übersicht** | PDF, Excel | Die Jahreswerte für die Steuererklärung: Quote, Tage im Homeoffice und im Büro, Stunden, Abwesenheiten (siehe [Homeoffice-Übersicht](#homeoffice-übersicht)). |
-| **Kalender (Abwesenheiten)** | .ics für ein Jahr oder alle Jahre, dazu **in Kalender übernehmen** | Ganztägige Termine im Kalender deines Geräts für Erholungsurlaub, Angesparter Urlaub (getrennte Termine), Gleittage, Krank (auch mit Attest), Familientag, Elternzeit, Freizeitausgleich, Sonderurlaub, Kind krank und Dienstbefreiung (ganzer Tag). Nicht darin stehen „Krank im Dienst“, stundenweise Dienstbefreiung (zum Beispiel ein Feuerwehreinsatz von 2:00 Std.) und deine Notizen. |
+| **Kalender (Abwesenheiten)** | .ics für ein Jahr (**ICS 2026**) oder alle Jahre (**ICS alle Jahre**), dazu **2026 in Kalender übernehmen** | Ganztägige Termine im Kalender deines Geräts für Erholungsurlaub, Angesparter Urlaub (getrennte Termine), Gleittage, Krank (auch mit Attest), Familientag, Elternzeit, Freizeitausgleich, Sonderurlaub, Kind krank und Dienstbefreiung (ganzer Tag). Nicht darin stehen „Krank im Dienst“, stundenweise Dienstbefreiung (zum Beispiel ein Feuerwehreinsatz von 2:00 Std.) und deine Notizen. |
 | **Alle erfassten Tage** | CSV | Alle Tage aller Jahre mit Datum, Art und Stunden, zum Beispiel für eine eigene Auswertung. |
 | **Monatsnachweis** | PDF, Word | Der Nachweis für deinen Arbeitgeber (eigene Seite, siehe [Monatsnachweis](#monatsnachweis)). Word gibt es nur hier. |
 | **Jahresrückblick** | PDF | Der Knopf **Jahres-PDF** steht auf **Homeoffice → Jahr** (ohne Homeoffice: **Jahr**), nur mit dem Modul „Export: PDF“. Auf der Export-Seite gibt es ihn nicht (siehe [Jahresrückblick](Bedienung-Homeoffice-Quote#jahresrückblick)). |
@@ -70,6 +70,8 @@ Das gilt für alle Dateien:
   - Die Aufforderung „Bitte ändern oder leeren.“ zeigt nur die App.
 - **Zeitumstellung:** Reicht die Zeit eines Tages über die Zeitumstellung, steht der Hinweis „Zeitumstellung“ in der Monatsdatei (PDF, Excel), im Monatsnachweis und in der CSV des Monats (Spalte **hinweis**). Dann ergibt Kommen bis Gehen minus Pause eine Stunde mehr oder weniger als die Stunden.
 - **Sicher:** CSV- und Excel-Dateien sind gegen Formeln und Steuerzeichen geschützt. Eine Tabellenkalkulation führt darin nichts aus.
+- **Ungültige Zahlen:** Ist ein Wert keine Zahl (nan, inf), bleibt die Excel-Zelle leer.
+- **Pause:** Ohne Pause steht 00:00 in Export und Monatsbericht.
 - **Zeitformat:** Stunden stehen im Zeitformat deiner Einstellung, „7:30“ oder „7,50“ (siehe [Zeitformat](Bedienung-Einstellungen#zeitformat)).
 - **Gedruckt** wird immer schlicht und hell, egal ob die App hell oder dunkel ist.
 

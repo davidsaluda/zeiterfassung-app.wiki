@@ -98,6 +98,7 @@ Jede Person sieht ihre Geräte selbst unter **Einstellungen → Geräte und Anme
 - Gibt es für einen Namen 50 Fehlversuche (aus allen Adressen zusammen), kommt die Person nur noch von bekannten Adressen hinein. Bekannt ist eine Adresse, von der sie sich in den letzten 30 Tagen angemeldet hat, oder ein Browser, mit dem sie schon angemeldet war. Aus anderen Netzen (etwa unterwegs im Mobilnetz) geht es erst nach der Wartezeit.
 - Hat eine Person noch kein Passwort („Passwort offen“), zählt auch die Anmeldung eines Geräts als Fehlversuch, genau wie ein falsches Passwort.
 - Das Konto verrät sich dabei nicht: Meldung, Sperre und Rechenzeit sind bei jedem Konto gleich. Auch die Anmeldeseite zeigt ein offenes Konto nicht an. „Passwort festlegen“ erscheint erst nach dem gültigen Einmal-Code.
+- Sperrst du eine Person, werden auch ihre offenen Links aus Mails ungültig. Eine zurückgestellte Uhr verlängert Sperren und Wartezeiten nicht.
 - Den gültigen Code hält keine Sperre auf. Ein falscher Code zählt als Fehlversuch.
 - Das Anlegen vieler Personen von einer Adresse aus wird gebremst.
 - **Anmeldesperren ansehen und aufheben:** Unter **Personen verwalten**, Abschnitt **Anmeldesperren**, steht jede gesperrte Person mit „gesperrt bis“ und der Art der Sperre. **Sperre aufheben** löst nach der Rückfrage die Sperren aller Namen der Person. Sie kann sich sofort wieder anmelden. Gesperrte unbekannte Namen und Adressen zeigt die App nur als Anzahl. Sperren einzelner Adressen bleiben und enden von selbst.

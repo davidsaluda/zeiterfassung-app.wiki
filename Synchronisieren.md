@@ -11,7 +11,7 @@ Wer die App nur auf einem Gerät nutzt, braucht das nicht. Sichern musst du trot
 | **GitHub** (eigenes privates Repo) | Windows, Android, Web-App von GitHub Pages, eigener Server | Geräte an verschiedenen Orten, kein eigener Server | [Über GitHub](GitHub-Synchronisieren) |
 | **Eigener Server** | Windows, Android, Web-App vom eigenen Server | du hast einen eigenen Server mit der Zeiterfassung (Docker, zum Beispiel auf einer NAS) | [Mit dem eigenen Server](Server-Docker-Synchronisieren) |
 | **Cloud-Ordner** | Windows, Android | alle Geräte sehen denselben Ordner (zum Beispiel Google Drive, iCloud Drive, OneDrive) | [Cloud-Ordner](#cloud-ordner) |
-| **Per Code koppeln** | Windows, Android | beide Geräte im selben WLAN oder VPN, ohne Konto | [Koppeln per Code](#koppeln-per-code) |
+| **Per Code mit einem anderen Gerät** | Windows, Android | beide Geräte im selben WLAN oder VPN, ohne Konto | [Koppeln per Code](#koppeln-per-code) |
 | **Dieses Gerät als Speicherort** | Windows, Android | die anderen Geräte im selben WLAN oder VPN synchronisieren direkt mit diesem | [Speicherort im eigenen Netz](#speicherort-im-eigenen-netz) |
 | **Sync-Dateien von Hand** | Web-App | ohne GitHub und ohne Server, Dateien selbst austauschen | [Web-App: Dateien von Hand](#web-app-dateien-von-hand) |
 
@@ -142,7 +142,7 @@ Mit dem Schalter **Dieses Gerät als Speicherort** in der Kachel **Im selben Net
    ![Schalter „Dieses Gerät als Speicherort“ eingeschaltet, mit Adresse](bilder/sync-speicherort-netz.jpg)
 
    Fragt die App **Ist das dein Heimnetz?**, und du bist gerade zu Hause (oder in deinem VPN): **Ja, mein Heimnetz** tippen. Die Freigabe öffnet sich nur in einem Netz, das du so bestätigt hast. In einem fremden WLAN bleibt sie zu.
-4. Auf den anderen Geräten diese Adresse in der Kachel „Eigener Server als Speicherort“ eintragen (die IP, keinen Gerätenamen) und **Adresse speichern**.
+4. Auf den anderen Geräten diese Adresse in der Kachel „Eigener Server als Speicherort“ eintragen (die IP, keinen Gerätenamen) und **Adresse speichern**. Der Port muss zwischen 1 und 65535 liegen.
 
 - Erreichbar sind nur die verschlüsselten Sync-Dateien, nicht die App.
 - Lesen und schreiben darf nur ein Gerät, das den Schlüssel des Sync-Passworts kennt. Das ist ein Gerät, das vorher gekoppelt wurde oder dasselbe Passwort hat. Fremde im Netz bekommen eine Abweisung.
@@ -298,6 +298,8 @@ In der Liste steht je Gerät „gleicher Stand wie dieses Gerät“, „hinkt se
 - Hinkt ein Gerät seit mehr als 7 Tagen hinterher, meldet auch [Zu tun](Bedienung-Zu-tun) das. Die Meldung ist gelb, nennt keinen Namen und lässt sich mit „Nicht mehr zeigen“ ausblenden. Welches Gerät es ist, zeigt diese Liste.
 - Grundlage sind nur Zeiten, Versionen und Namen aus den Sync-Dateien. Es gibt keine Inhalte und keine zusätzliche Verbindung.
 - Gehen die Uhren der Geräte verschieden, kann die Grenze um die Differenz abweichen.
+- Steht in einer Sync-Datei eine Zeit in der Zukunft, weil die Uhr eines Geräts falsch ging und zurückgestellt wurde, hält das die Automatik nicht an. Eine abgebrochene Antwort zählt als Netzfehler, nicht als ungültige Datei.
+- Ist die eigene Datei im Ziel beschädigt, legt die App sie beim nächsten Synchronisieren neu ab.
 
 ## Liste der Geräte
 

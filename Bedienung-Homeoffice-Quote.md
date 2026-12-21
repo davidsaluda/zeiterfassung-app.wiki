@@ -14,7 +14,7 @@ Was für dich gilt, stellst du hier ein:
 - **Kein Homeoffice:** Nur ein Zeitfeld (Büro). Quote, Spielraum und Homeoffice-Übersicht sind ausgeblendet. Der Bereich Homeoffice heißt dann „Jahr“.
 - **Nur Homeoffice:** Nur ein Zeitfeld (Homeoffice), keine Quote und kein Spielraum. Die Homeoffice-Übersicht bleibt.
 
-Ab Werk gilt der Modus deiner Vorlage vom ersten Start: „mit Grenze“ bei „Mit Homeoffice-Grenze“ und „Büro + Homeoffice“, „ohne Grenze“ bei „Nur Zeiterfassung“. 100 % im Feld für die Grenze stellt auch auf „ohne Grenze“, 0 % auf „kein Homeoffice“.
+Ab Werk gilt der Modus deiner Vorlage vom ersten Start: „mit Grenze“ bei „Mit Homeoffice-Grenze“ und „Büro + Homeoffice“, „ohne Grenze“ bei „Nur Zeiterfassung“, „kein Homeoffice“ bei „Nur Büro“ und „nur Homeoffice“ bei „Nur Homeoffice“. 100 % im Feld für die Grenze stellt auch auf „ohne Grenze“, 0 % auf „kein Homeoffice“.
 
 Wie jede Regel gilt die Änderung ab heute, ab einem Datum oder rückwirkend (siehe [Ab wann Regeln gelten](Bedienung-Einstellungen#ab-wann-regeln-gelten)). Schon eingetragene Zeiten bleiben erhalten.
 

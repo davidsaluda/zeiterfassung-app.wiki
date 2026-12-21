@@ -54,7 +54,7 @@ Gleitzeit-Stand, Urlaub und Regeln genau einstellen: [Erste Schritte](Bedienung-
   - Dort wählst du Ort und Namen.
   - Vorgeschlagen wird ein Name mit **Zeiterfassung-** vorn.
 - **Gehen vergessen?** Läuft die Stempeluhr nach dem Ende der Regelarbeitszeit und hat sie vor diesem Ende begonnen, kommt eine Benachrichtigung, auch bei geschlossener App ([mehr](Bedienung-Zeiten-und-Stempeluhr#benachrichtigung-gehen-vergessen-android)).
-- **Oben im Kopf:** Am Handy stehen oben rechts **Suche**, **Synchronisieren** (Wolke: grün = alles synchron, gelb = wartet auf den nächsten Sync, rot = etwas zu tun) und das **Menü**. Darin stehen **Hell/Dunkel**, **Zum heutigen Tag** und **Hilfe zu …**.
+- **Oben im Kopf:** Am Handy stehen oben rechts **Suche**, **Synchronisieren** (Wolke: grün = alles synchron, gelb = wartet auf den nächsten Sync, rot = etwas zu tun) und das **Menü**. Darin stehen **Helle/Dunkle Darstellung**, **Zum heutigen Tag** und **Hilfe zu …**.
 - **Zu tun** auf dem Live-Stand sagt, was fehlt: Sicherung, Attest, neue Version.
 - Seiten, die du nicht brauchst, schaltest du unter **Einstellungen → Module und Profile** ab.
 
@@ -112,7 +112,7 @@ Die App zielt auf Android 17. Dort sperrt Android jede Verbindung im eigenen Net
 Die App fragt nicht beim Start, sondern erst, wenn du einen dieser Wege nutzt:
 
 - **Eigener Server** mit einer Adresse im eigenen Netz,
-- **Per Code koppeln**,
+- **Per Code mit einem anderen Gerät**,
 - **Dieses Gerät als Speicherort**.
 
 Sie fragt auch, wenn das Synchronisieren mit deinem Server scheitert und das Recht fehlt. Das kann passieren, wenn der Name deines Servers zu Hause auf eine Adresse im eigenen Netz zeigt.
