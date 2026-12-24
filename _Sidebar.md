@@ -1,9 +1,9 @@
 **[Zeiterfassung](Home)**
 
 **Neuigkeiten**
+- [Version 20261224.1434](Neu-in-20261224.1434)
 - [Version 20261221.2016](Neu-in-20261221.2016)
 - [Version 20261221.1526](Neu-in-20261221.1526)
-- [Version 20261220.1944](Neu-in-20261220.1944)
 - [Alle Versionen](Neuigkeiten)
 
 **[Welcher Weg passt zu mir?](Home#welcher-weg-passt-zu-mir)**

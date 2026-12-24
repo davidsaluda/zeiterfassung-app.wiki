@@ -2,6 +2,7 @@
 
 Was ist neu in der App? Für jede Version gibt es eine eigene Seite.
 
+- **[Version 20261224.1434](Neu-in-20261224.1434)**: „Gehen vergessen?“ als eigenes Modul.
 - **[Version 20261221.2016](Neu-in-20261221.2016)**: Gehen vergessen nach … einstellbar.
 - **[Version 20261221.1526](Neu-in-20261221.1526)**: Tempo, Hilfe und Wiki, Zeitumstellung (Herbst) und mehr.
 - **[Version 20261220.1944](Neu-in-20261220.1944)**: Synchronisieren alle 10 Minuten, Sync-Symbol (Wolke), Seite Synchronisieren und mehr.

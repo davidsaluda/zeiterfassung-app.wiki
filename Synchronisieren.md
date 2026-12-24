@@ -291,6 +291,7 @@ Weitere Hinweise:
   - Ist die Ampel gelb, steht das auch oben in der Kachel: „Synchronisiert, aber nicht alle Geräte auf dem Stand“ statt „Alles auf dem Stand“.
 - Weicht der Stand ab, ohne dass ein Gerät hinkt, steht „Noch nicht alle Geräte auf demselben Stand. Das gleicht sich beim nächsten Synchronisieren an.“
 - Ist der Stand eines Geräts noch unbekannt, steht „Der Stand eines Geräts ist unbekannt: Seine Sync-Datei ist hier noch nicht gelesen.“
+- Nach einem App-Update muss das Gerät einmal synchronisieren, dann verschwindet der Hinweis „ältere App-Version“. Dabei legt es einmal eine neue Sync-Datei ab, auch ohne geänderte Daten.
 - Beides ist nicht grün. Nach dem nächsten Synchronisieren gleicht sich das meist an.
 
 In der Liste steht je Gerät „gleicher Stand wie dieses Gerät“, „hinkt seit …“ oder „Stand weicht noch ab“.

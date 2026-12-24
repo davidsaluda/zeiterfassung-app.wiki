@@ -54,7 +54,7 @@ Alle Geräte, die zusammen synchronisieren, brauchen dieselbe Version. Nutzt ein
 ![Kachel „Zu tun“: Ein anderes Gerät nutzt schon eine neuere Version](bilder/fragen-andere-version.jpg)
 
 **Ein Gerät „hinkt hinterher“.**
-Auf der Seite „Synchronisieren“ zeigt **Stand der Geräte**, ob alle Geräte denselben Stand haben. Hinkt eines, öffne die App dort und wähle **Jetzt synchronisieren**. Hinkt es seit mehr als 7 Tagen hinterher, meldet es auch [Zu tun](Bedienung-Zu-tun), ohne Namen. Welches Gerät es ist, zeigt Stand der Geräte. Siehe [Stand der Geräte](Synchronisieren#stand-der-geräte).
+Auf der Seite „Synchronisieren“ zeigt **Stand der Geräte**, ob alle Geräte denselben Stand haben. Hinkt eines, öffne die App dort und wähle **Jetzt synchronisieren**. Hinkt es seit mehr als 7 Tagen hinterher, meldet es auch [Zu tun](Bedienung-Zu-tun), ohne Namen. Welches Gerät es ist, zeigt Stand der Geräte. Meldet die Karte „ältere App-Version“, öffne die App auf diesem Gerät nach dem Update und wähle einmal **Jetzt synchronisieren**, dann verschwindet der Hinweis. Siehe [Stand der Geräte](Synchronisieren#stand-der-geräte).
 
 **Der Knopf „Rückgängig“ ist verschwunden.**
 Die Leiste **Rückgängig** bleibt 15 Sekunden. Rückgängig geht nur für den letzten Schritt, auch nach **Laufende Zeit verwerfen**. Danach änderst du den Tag von Hand. Siehe [Rückgängig](Bedienung-Erste-Schritte#rückgängig).

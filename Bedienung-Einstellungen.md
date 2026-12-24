@@ -105,7 +105,7 @@ Das sind die Werte ab Werk:
 | Pausenregel | über 06:00 Std. 00:30 Pause |
 | Regelarbeitszeit | an, 06:00 bis 20:00 (Zeit davor und danach ist Kappzeit) |
 | Tagesgrenze (Stunden netto) | an, 10:00 |
-| Nach der Regelarbeitszeit an Gehen erinnern | an (nur mit dem Modul Stempeluhr) |
+| Nach der Regelarbeitszeit an Gehen erinnern | an (nur mit den Modulen Stempeluhr und Gehen vergessen?) |
 | Homeoffice | nach deiner Vorlage (siehe [Homeoffice-Modus](Bedienung-Homeoffice-Quote#homeoffice-modus)), Grenze 80 % |
 | Urlaubstage pro Jahr | 30 |
 | Zusatzurlaub | keiner (siehe [Zusatzurlaub](Bedienung-Urlaub#zusatzurlaub-z-b-bei-schwerbehinderung)) |
@@ -259,7 +259,7 @@ Hier wählst du, welche Teile der App du siehst. Du findest es unter **Einstellu
 
 - Jeder Reiter ist ein Modul. Diese Schalter gibt es:
   - Zu tun
-  - Woche, Monat, Stempeluhr, Gleitzeit-Konto, Freizeitkonto und Freizeitausgleich
+  - Woche, Monat, Stempeluhr, Gehen vergessen?, Gleitzeit-Konto, Freizeitkonto und Freizeitausgleich
   - Spielraum (nur mit HO-Grenze), Jahr
   - Urlaub, Gleittage, Familientage, Angesparter Urlaub, Urlaubsplanung, Krankmeldungen, Sonderurlaub, Kind krank, Dienstbefreiung
   - Monatsnachweis, Export, die Export-Formate (PDF, Excel und Word beim Monatsnachweis, CSV, Kalender), Homeoffice-Übersicht
